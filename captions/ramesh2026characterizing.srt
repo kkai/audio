@@ -1,0 +1,360 @@
+1
+00:00:00,000 --> 00:00:02,420
+How much do you really wear your headphones?
+
+2
+00:00:02,840 --> 00:00:07,700
+I'm Kai Kunze, and this is a paper I worked on, in about six minutes.
+
+3
+00:00:08,060 --> 00:00:13,000
+What you're hearing is an AI copy of my voice, possibly on headphones.
+
+4
+00:00:13,380 --> 00:00:16,800
+Before we start, make two guesses about yourself.
+
+5
+00:00:17,300 --> 00:00:20,460
+First, how many minutes did you listen yesterday?
+
+6
+00:00:20,920 --> 00:00:25,640
+And second, how many days in the last month did you not listen at all?
+
+7
+00:00:25,900 --> 00:00:27,900
+I find the second one harder.
+
+8
+00:00:27,900 --> 00:00:31,640
+It's not easy to remember the days when you didn't do something.
+
+9
+00:00:32,100 --> 00:00:34,100
+There's a reason we wanted to know.
+
+10
+00:00:34,739 --> 00:00:39,980
+Researchers, and I'm one of them, are building earphones that do more than play sound.
+
+11
+00:00:40,220 --> 00:00:44,960
+They can measure your pulse, or follow your training, or keep an eye on an illness.
+
+12
+00:00:45,480 --> 00:00:50,100
+Many of these ideas assume that you have the things in your ears for much of the day.
+
+13
+00:00:50,640 --> 00:00:53,460
+Earphones are everywhere, so that sounds reasonable.
+
+14
+00:00:53,740 --> 00:00:57,040
+But hardly anyone had checked it over a longer time.
+
+15
+00:00:57,040 --> 00:01:02,820
+You could ask people. We did that too, but what people say about their own habits is
+
+16
+00:01:02,820 --> 00:01:06,780
+often wrong. So we also used something that was already there.
+
+17
+00:01:07,120 --> 00:01:12,020
+If you have an iPhone, its health app has probably been keeping a record of how long
+
+18
+00:01:12,020 --> 00:01:15,660
+you listen, and how loud. You may never have looked at it.
+
+19
+00:01:18,520 --> 00:01:22,220
+Three hundred and thirty adults answered our questions, mostly in Germany,
+
+20
+00:01:22,440 --> 00:01:23,920
+and many of them quite young.
+
+21
+00:01:24,160 --> 00:01:26,920
+The average age was just under twenty-nine.
+
+22
+00:01:26,920 --> 00:01:32,420
+Ninety of them also gave us their records, anonymously, and we looked at the years from
+
+23
+00:01:32,420 --> 00:01:34,480
+twenty twenty to twenty twenty-four.
+
+24
+00:01:34,960 --> 00:01:39,900
+The averages go up. In twenty twenty, it was thirty-seven minutes a day.
+
+25
+00:01:40,100 --> 00:01:43,040
+In twenty twenty-four, it was sixty-four minutes.
+
+26
+00:01:43,500 --> 00:01:45,920
+Most of that rise came by twenty twenty-two.
+
+27
+00:01:46,760 --> 00:01:50,500
+After that there's a small dip, and then it's back at about the same level.
+
+28
+00:01:50,700 --> 00:01:55,560
+An hour a day, then. For somebody who wants to build a health monitor for the ear,
+
+29
+00:01:55,840 --> 00:01:57,240
+that sounds like good news.
+
+30
+00:01:57,480 --> 00:01:59,800
+But an average can hide a lot.
+
+31
+00:02:00,080 --> 00:02:03,040
+An hour a day could be an hour every day.
+
+32
+00:02:03,240 --> 00:02:07,780
+It could also be a long train ride on Monday, and then nothing until Thursday.
+
+33
+00:02:08,259 --> 00:02:11,940
+So, take a typical person in this group, in twenty twenty-four.
+
+34
+00:02:12,320 --> 00:02:16,060
+On what share of the days did they listen to nothing at all?
+
+35
+00:02:20,360 --> 00:02:25,300
+Forty-eight percent. For the person in the middle of the group, almost half of the days
+
+36
+00:02:25,300 --> 00:02:28,040
+are empty. And people differ a lot.
+
+37
+00:02:28,300 --> 00:02:32,360
+For a quarter of them, it's about three days out of four, or more.
+
+38
+00:02:32,600 --> 00:02:35,360
+And the days with sound aren't all alike.
+
+39
+00:02:35,800 --> 00:02:40,280
+At the weekend, people started listening less often, but once they'd started,
+
+40
+00:02:40,620 --> 00:02:42,480
+they seem to have kept going for longer.
+
+41
+00:02:43,000 --> 00:02:46,380
+There's another gap, and I find it the more important one.
+
+42
+00:02:46,600 --> 00:02:50,680
+We asked how people feel about wearing headphones when they're with others.
+
+43
+00:02:51,300 --> 00:02:53,660
+Fifty-eight percent said they avoid it.
+
+44
+00:02:53,920 --> 00:02:56,280
+Another third do it only now and then.
+
+45
+00:02:56,620 --> 00:03:00,860
+So if you want to build earphones that help people with their conversations,
+
+46
+00:03:00,860 --> 00:03:06,700
+and there are such ideas, then the earphones may well be in a pocket just when the conversation
+
+47
+00:03:06,700 --> 00:03:12,080
+starts. People also had two feelings about headphones that sound like opposites.
+
+48
+00:03:12,520 --> 00:03:16,300
+About half said that headphones make them feel cut off from others.
+
+49
+00:03:16,600 --> 00:03:19,360
+More than half said that headphones shield them.
+
+50
+00:03:19,920 --> 00:03:21,820
+You'd think those are two different groups.
+
+51
+00:03:22,060 --> 00:03:23,840
+They're largely the same people.
+
+52
+00:03:24,180 --> 00:03:27,580
+Those who felt cut off also tended to feel protected.
+
+53
+00:03:29,280 --> 00:03:30,820
+And then there's the volume.
+
+54
+00:03:31,240 --> 00:03:36,440
+The World Health Organization says that eighty decibels is fine for up to forty hours
+
+55
+00:03:36,440 --> 00:03:40,640
+a week. Every three decibels more cuts that time in half.
+
+56
+00:03:40,980 --> 00:03:43,980
+The people in our group mostly stayed below that.
+
+57
+00:03:44,260 --> 00:03:47,860
+Only four percent of all the weeks we looked at were over the limit.
+
+58
+00:03:48,420 --> 00:03:51,140
+That's reassuring, but look at it per person.
+
+59
+00:03:51,700 --> 00:03:55,780
+Thirty-five of the ninety went over the limit in at least one week.
+
+60
+00:03:55,920 --> 00:04:00,680
+So it's rare, and at the same time it's something that happens to quite a few people.
+
+61
+00:04:01,100 --> 00:04:06,520
+The under twenty-fives also listened louder than those between twenty-five and thirty-four.
+
+62
+00:04:06,920 --> 00:04:09,940
+We saw no clear difference in how long they listened.
+
+63
+00:04:10,880 --> 00:04:13,500
+Now, what can this record not tell you?
+
+64
+00:04:13,700 --> 00:04:17,519
+It only knows what the phone knows, and it only counts sound.
+
+65
+00:04:17,860 --> 00:04:22,280
+If you wear your headphones just to keep the noise out, that may not show up at all.
+
+66
+00:04:22,460 --> 00:04:27,280
+If you listen on a work laptop, or on a friend's old stereo headphones plugged into
+
+67
+00:04:27,280 --> 00:04:29,480
+a plane, that day can look empty.
+
+68
+00:04:29,780 --> 00:04:34,740
+We counted every gap as "not listening", so the real numbers are probably higher.
+
+69
+00:04:35,120 --> 00:04:39,560
+The volume is measured well for Apple's own headphones and those from Beats,
+
+70
+00:04:39,740 --> 00:04:43,040
+and less well for others. Then there's the group.
+
+71
+00:04:43,280 --> 00:04:47,740
+The ninety are people with an iPhone, mostly from around a German university,
+
+72
+00:04:47,860 --> 00:04:50,100
+who were willing to share their health data.
+
+73
+00:04:50,360 --> 00:04:53,260
+Only seventeen of them were older than thirty-four.
+
+74
+00:04:53,600 --> 00:04:59,980
+And the years start in twenty twenty, just as the pandemic began, when a lot of people's
+
+75
+00:04:59,980 --> 00:05:03,680
+days changed. We can see that listening went up.
+
+76
+00:05:03,840 --> 00:05:10,260
+We can't say why. If you build things for the ear, I'd take one practical lesson from
+
+77
+00:05:10,260 --> 00:05:13,020
+this. Plan for the empty days.
+
+78
+00:05:13,620 --> 00:05:18,420
+A device that needs you to wear it all the time will have holes in its data,
+
+79
+00:05:18,420 --> 00:05:20,380
+and they're probably not random.
+
+80
+00:05:20,920 --> 00:05:25,660
+Going by what people told us, many of them will be there when you're with others.
+
+81
+00:05:26,060 --> 00:05:29,320
+And if you have an iPhone, you can look up your own record.
+
+82
+00:05:29,560 --> 00:05:33,400
+Open the Health app, and search for headphone audio levels.
+
+83
+00:05:33,600 --> 00:05:36,640
+Then compare it with your two guesses from the beginning.
+
+84
+00:05:37,360 --> 00:05:43,960
+The paper has a long title: "Characterizing In-the-Wild Personal Listening Device Use
+
+85
+00:05:43,960 --> 00:05:46,960
+to Inform Earable Application Design".
+
+86
+00:05:47,480 --> 00:05:52,940
+Supraja Ramesh led the work, at the Karlsruhe Institute of Technology, with colleagues
+
+87
+00:05:52,940 --> 00:05:56,440
+from Bath, Cambridge, Freiburg and Clausthal.
+
+88
+00:05:56,700 --> 00:06:01,340
+It came out in July twenty twenty-six as a preprint, on arXiv.
+
+89
+00:06:01,480 --> 00:06:03,220
+You'll find the link in the notes.
+
+90
+00:06:03,540 --> 00:06:04,580
+Thanks for listening.
+

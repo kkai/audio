@@ -1,0 +1,324 @@
+1
+00:00:00,000 --> 00:00:01,960
+Do we blink together when we talk?
+
+2
+00:00:02,360 --> 00:00:07,020
+I'm Kai Kunze, and this is a paper I worked on, in about six minutes.
+
+3
+00:00:07,480 --> 00:00:10,820
+What you're hearing is an AI copy of my voice.
+
+4
+00:00:11,220 --> 00:00:13,160
+Let's put you in the study first.
+
+5
+00:00:13,440 --> 00:00:14,800
+You come in with a friend.
+
+6
+00:00:15,120 --> 00:00:17,340
+We give each of you a pair of glasses.
+
+7
+00:00:17,700 --> 00:00:22,920
+They look ordinary, but there are small electrodes around the nose, and a motion sensor
+
+8
+00:00:22,920 --> 00:00:29,220
+in the frame. Then you get a job: plan a four-course meal together, using only ingredients
+
+9
+00:00:29,220 --> 00:00:30,740
+that neither of you likes.
+
+10
+00:00:30,960 --> 00:00:34,260
+You have five minutes. Then a second job.
+
+11
+00:00:34,500 --> 00:00:39,280
+Plan one day of a holiday, doing only things that neither of you enjoys.
+
+12
+00:00:39,560 --> 00:00:42,860
+Another five minutes. There's one more twist.
+
+13
+00:00:43,140 --> 00:00:46,520
+For one of the two conversations, you sit face to face.
+
+14
+00:00:46,720 --> 00:00:49,000
+For the other, you sit back to back.
+
+15
+00:00:49,220 --> 00:00:52,560
+You can hear your friend, but you can't see them at all.
+
+16
+00:00:54,240 --> 00:00:58,740
+While you argue about the menu, the glasses are listening to your eyes.
+
+17
+00:00:58,960 --> 00:01:02,760
+When you blink, the electrical signal around your eye jumps.
+
+18
+00:01:03,080 --> 00:01:07,060
+It's bigger than for any other eye movement, so it's easy to pick up.
+
+19
+00:01:07,240 --> 00:01:09,940
+And the motion sensor notices when you nod.
+
+20
+00:01:10,520 --> 00:01:14,280
+So why would anyone care about blinks and nods?
+
+21
+00:01:14,560 --> 00:01:18,640
+Because when people talk, they tend to fall into step with each other.
+
+22
+00:01:19,040 --> 00:01:23,740
+Earlier research has linked that kind of synchrony to feeling more positive about the
+
+23
+00:01:23,740 --> 00:01:28,620
+other person. Usually you need cameras or a motion capture lab to measure it.
+
+24
+00:01:28,860 --> 00:01:32,660
+We wanted to know whether glasses you can buy in a shop would be enough.
+
+25
+00:01:33,220 --> 00:01:36,500
+Forty-two people took part, in twenty-one pairs.
+
+26
+00:01:37,160 --> 00:01:41,960
+Ten pairs spoke English, ten spoke Japanese, and one pair spoke Chinese.
+
+27
+00:01:42,540 --> 00:01:44,860
+We analysed eighteen of those pairs.
+
+28
+00:01:45,500 --> 00:01:49,940
+Now, there's a trap here. Everybody blinks, all the time.
+
+29
+00:01:50,260 --> 00:01:54,260
+Take any two people, and some of their blinks will line up by accident.
+
+30
+00:01:54,440 --> 00:01:56,800
+So how do you know it's more than chance?
+
+31
+00:01:57,280 --> 00:01:59,360
+We built fake conversations.
+
+32
+00:01:59,820 --> 00:02:04,260
+Take your signal from the first conversation, and your friend's signal from the second
+
+33
+00:02:04,260 --> 00:02:09,460
+one. Same two people, same way of blinking, but they weren't talking to each other in
+
+34
+00:02:09,460 --> 00:02:13,700
+that moment. If the real conversation lines up better than the fake one,
+
+35
+00:02:13,980 --> 00:02:15,820
+something is going on between you.
+
+36
+00:02:16,060 --> 00:02:18,280
+And here is your chance to guess.
+
+37
+00:02:18,640 --> 00:02:21,240
+Do the real conversations beat the fake ones?
+
+38
+00:02:21,240 --> 00:02:26,280
+And if they do, is the effect stronger when you can see each other, or when you're back
+
+39
+00:02:26,280 --> 00:02:32,120
+to back? First question: yes.
+
+40
+00:02:32,460 --> 00:02:36,900
+In real conversations, blinks lined up more than in the fake ones.
+
+41
+00:02:37,180 --> 00:02:42,720
+The effect was strongest for rhythms of about two to five seconds, which is roughly
+
+42
+00:02:42,720 --> 00:02:44,480
+how often people blink anyway.
+
+43
+00:02:45,180 --> 00:02:48,180
+Nods lined up as well, a little less clearly.
+
+44
+00:02:48,960 --> 00:02:53,180
+Second question. We expected face to face to win.
+
+45
+00:02:53,360 --> 00:02:55,900
+If I can see you, I can follow you.
+
+46
+00:02:56,220 --> 00:02:59,100
+That was our hypothesis, and it was wrong.
+
+47
+00:02:59,380 --> 00:03:03,700
+For most rhythms, it made no difference whether people could see each other.
+
+48
+00:03:04,020 --> 00:03:06,840
+And where there was a difference, it went the other way.
+
+49
+00:03:07,160 --> 00:03:12,840
+At a rhythm of around one second, blinks lined up more when people sat back to back.
+
+50
+00:03:13,180 --> 00:03:15,260
+More, without seeing each other.
+
+51
+00:03:15,820 --> 00:03:17,820
+So what could explain that?
+
+52
+00:03:18,160 --> 00:03:22,360
+The paper says it plainly: we don't have a full explanation.
+
+53
+00:03:22,660 --> 00:03:26,040
+We offer two guesses. One is breathing.
+
+54
+00:03:26,460 --> 00:03:31,340
+People who sit next to each other and talk may fall into the same breathing rhythm,
+
+55
+00:03:31,520 --> 00:03:32,820
+and the blinks could follow.
+
+56
+00:03:33,300 --> 00:03:38,440
+The other is attention. If you can't see your friend, you have to listen harder.
+
+57
+00:03:38,860 --> 00:03:44,580
+Maybe two people who listen that closely end up blinking at the same points in the conversation.
+
+58
+00:03:44,900 --> 00:03:46,820
+We tested neither of these.
+
+59
+00:03:46,820 --> 00:03:50,300
+Let me also tell you what this study can't say.
+
+60
+00:03:50,560 --> 00:03:52,900
+We didn't count single blinks.
+
+61
+00:03:53,060 --> 00:03:58,020
+We compared the raw signals from the glasses, and blinks are the strongest thing in
+
+62
+00:03:58,020 --> 00:04:02,140
+the eye signal. That's a reasonable shortcut, but it is a shortcut.
+
+63
+00:04:02,560 --> 00:04:08,100
+The same goes for nods. One second is also faster than people normally blink.
+
+64
+00:04:08,360 --> 00:04:13,800
+So please don't picture two people blinking away once a second, in perfect time.
+
+65
+00:04:14,160 --> 00:04:18,440
+It could be a few slow blinks that happen together, or short bursts.
+
+66
+00:04:18,820 --> 00:04:24,360
+It's eighteen pairs, mostly university students, with an average age of twenty-three.
+
+67
+00:04:24,820 --> 00:04:29,460
+And the paper doesn't show that pairs who blinked together liked each other more.
+
+68
+00:04:29,680 --> 00:04:32,740
+That link comes from other people's work on movement.
+
+69
+00:04:33,120 --> 00:04:34,720
+Our data doesn't answer it.
+
+70
+00:04:34,900 --> 00:04:37,300
+What I'd like you to keep is this.
+
+71
+00:04:37,840 --> 00:04:43,020
+Two people talked for five minutes, and a pair of ordinary-looking glasses could pick
+
+72
+00:04:43,020 --> 00:04:44,300
+up that they were in step.
+
+73
+00:04:44,620 --> 00:04:47,660
+And being able to see each other wasn't the reason.
+
+74
+00:04:48,080 --> 00:04:52,440
+The next time you're on the phone with someone, you could ask yourself what your eyes
+
+75
+00:04:52,440 --> 00:04:56,020
+are doing. We don't know. We never tested phone calls.
+
+76
+00:04:56,180 --> 00:05:01,440
+But back to back, with only a voice to go on, people still fell into step.
+
+77
+00:05:02,020 --> 00:05:04,980
+The paper is called "Blink as you Sync".
+
+78
+00:05:05,380 --> 00:05:11,040
+Aman Gupta and Finn Strivens led the work, together with Benjamin Tag, Jamie Ward and
+
+79
+00:05:11,040 --> 00:05:16,800
+me. It came out in twenty nineteen, at the International Symposium on Wearable Computers.
+
+80
+00:05:16,940 --> 00:05:18,620
+You'll find the link in the notes.
+
+81
+00:05:18,860 --> 00:05:19,780
+Thanks for listening.
+

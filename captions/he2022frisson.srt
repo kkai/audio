@@ -1,0 +1,356 @@
+1
+00:00:00,000 --> 00:00:01,600
+Can you pass on goosebumps?
+
+2
+00:00:02,220 --> 00:00:06,820
+I'm Kai Kunze, and this is a paper I worked on, in about six minutes.
+
+3
+00:00:07,120 --> 00:00:10,420
+What you're hearing is an AI copy of my voice.
+
+4
+00:00:10,660 --> 00:00:13,260
+Think of a piece of music that gets you.
+
+5
+00:00:13,460 --> 00:00:18,120
+There's a moment, maybe when the voices come in, or when the harmony goes somewhere
+
+6
+00:00:18,120 --> 00:00:21,580
+you didn't expect. And something runs down your neck.
+
+7
+00:00:21,580 --> 00:00:24,380
+It lasts a few seconds, and then it's gone.
+
+8
+00:00:24,720 --> 00:00:27,060
+That feeling has a name: frisson.
+
+9
+00:00:27,320 --> 00:00:31,980
+It's French for shiver. Some people get it often, and some never do.
+
+10
+00:00:32,119 --> 00:00:35,620
+And if it happens to you in a concert hall, nobody notices.
+
+11
+00:00:35,980 --> 00:00:38,140
+The person next to you has no idea.
+
+12
+00:00:38,400 --> 00:00:41,640
+You can't exactly tap them on the shoulder in the middle of Chopin.
+
+13
+00:00:41,900 --> 00:00:44,020
+So we asked an odd question.
+
+14
+00:00:44,220 --> 00:00:46,120
+What if they could feel it too?
+
+15
+00:00:46,940 --> 00:00:49,080
+For that, you need three things.
+
+16
+00:00:49,120 --> 00:00:54,000
+You have to detect a shiver, you have to cause one, and you have to connect the two.
+
+17
+00:00:54,220 --> 00:00:55,580
+Let's start with detecting.
+
+18
+00:00:55,580 --> 00:01:00,840
+You wear a wristband that measures your pulse, and how well your skin conducts electricity,
+
+19
+00:01:00,860 --> 00:01:03,020
+which goes up a little when you get excited.
+
+20
+00:01:03,280 --> 00:01:08,020
+We played people music that's known for giving chills, and gave them a button to press
+
+21
+00:01:08,020 --> 00:01:12,980
+whenever they felt one. Then a program learned what the body does around those button
+
+22
+00:01:12,980 --> 00:01:17,900
+presses. In tests on people it had never seen, it was right about eighty-six percent
+
+23
+00:01:17,900 --> 00:01:22,020
+of the time. It was better at catching shivers than at staying quiet, though.
+
+24
+00:01:22,020 --> 00:01:26,800
+When there was no shiver, it still raised the alarm in about one case out of four.
+
+25
+00:01:27,160 --> 00:01:30,020
+Keep that in mind. Next, causing one.
+
+26
+00:01:30,220 --> 00:01:34,960
+We built a neckband with two small cooling elements, which sit on the back of your neck.
+
+27
+00:01:35,100 --> 00:01:38,860
+They switch on for a few seconds, and you get a short pulse of cold.
+
+28
+00:01:39,200 --> 00:01:44,360
+We tried it on fifteen people without any music, and fourteen said it gave them something
+
+29
+00:01:44,360 --> 00:01:49,000
+like a shiver. Of course, we'd told them what we were looking for, and cold on your
+
+30
+00:01:49,000 --> 00:01:50,560
+neck is cold on your neck.
+
+31
+00:01:50,560 --> 00:01:52,860
+So it can feel like frisson.
+
+32
+00:01:53,080 --> 00:01:56,900
+If it is frisson is another matter, and we'll come back to that.
+
+33
+00:01:57,260 --> 00:01:58,920
+And then we connected them.
+
+34
+00:01:59,100 --> 00:02:03,940
+In June twenty twenty-one, forty-eight people came to a concert in the symphony hall
+
+35
+00:02:03,940 --> 00:02:09,979
+in Kawasaki, in Japan. Beethoven, Chopin, and a new piece in which the audience's own
+
+36
+00:02:09,979 --> 00:02:11,840
+heartbeats were turned into sound.
+
+37
+00:02:12,180 --> 00:02:13,760
+Everybody wore the wristband.
+
+38
+00:02:14,020 --> 00:02:17,280
+Half of them, twenty-four people, also wore the neckband.
+
+39
+00:02:17,520 --> 00:02:19,220
+Picture yourself in that half.
+
+40
+00:02:19,440 --> 00:02:22,920
+The pianist is playing. The person next to you gets a chill.
+
+41
+00:02:23,240 --> 00:02:27,060
+Their wristband picks it up, and the neckbands around them switch on.
+
+42
+00:02:27,400 --> 00:02:32,600
+Cold runs down your neck. If that makes you shiver as well, your own wristband picks
+
+43
+00:02:32,600 --> 00:02:36,660
+it up, and it travels on. Like a wave, through the rows.
+
+44
+00:02:37,040 --> 00:02:41,840
+So here's your guess. After the concert, we asked everyone two things.
+
+45
+00:02:42,060 --> 00:02:44,320
+Did you have more chills than usual?
+
+46
+00:02:44,640 --> 00:02:47,780
+And did you feel connected to the people around you?
+
+47
+00:02:48,060 --> 00:02:51,240
+Which of the two went up for the people with the neckbands?
+
+48
+00:02:54,520 --> 00:03:01,520
+The chills, a bit. Among the people with neckbands, thirteen out of twenty-four said
+
+49
+00:03:01,520 --> 00:03:03,420
+they'd had more chills than usual.
+
+50
+00:03:03,940 --> 00:03:06,960
+Among those without, it was ten out of twenty-four.
+
+51
+00:03:06,960 --> 00:03:09,560
+That's a difference of three people.
+
+52
+00:03:09,900 --> 00:03:15,140
+It points the way we hoped, but it's small, and I wouldn't build a theory on it.
+
+53
+00:03:15,540 --> 00:03:18,300
+And connection? That didn't go up.
+
+54
+00:03:18,540 --> 00:03:23,540
+On a scale from one to seven, the people with neckbands gave it three point five.
+
+55
+00:03:23,780 --> 00:03:26,500
+The people without gave it four point two.
+
+56
+00:03:26,720 --> 00:03:31,160
+So if anything it was lower, though the difference could well be chance.
+
+57
+00:03:32,600 --> 00:03:38,560
+Why? One reason is that people chose their own seats, and their own group.
+
+58
+00:03:38,880 --> 00:03:43,520
+The ones without neckbands happened to sit next to more people they already knew.
+
+59
+00:03:43,820 --> 00:03:47,380
+And of course you feel more connected when you're sitting next to your friends.
+
+60
+00:03:47,800 --> 00:03:51,720
+So we can't tell what the neckbands did, one way or the other.
+
+61
+00:03:52,180 --> 00:03:57,120
+If you read the paper, you'll see that our conclusion puts this more strongly than the
+
+62
+00:03:57,120 --> 00:03:59,160
+numbers do. Go with the numbers.
+
+63
+00:03:59,960 --> 00:04:02,560
+There was one more hint in the body data.
+
+64
+00:04:03,200 --> 00:04:08,140
+In the first two parts of the concert, the quick reactions of the skin were more alike
+
+65
+00:04:08,140 --> 00:04:10,060
+among people who shared their chills.
+
+66
+00:04:10,320 --> 00:04:16,019
+But a slower signal went the other way in the third part, and after we removed the noisy
+
+67
+00:04:16,019 --> 00:04:20,940
+recordings, there were only between nine and sixteen people left in each comparison.
+
+68
+00:04:21,240 --> 00:04:23,840
+So that's a reason to do another study.
+
+69
+00:04:24,020 --> 00:04:29,220
+It's not an answer. What stayed interesting is what people told us afterwards.
+
+70
+00:04:29,960 --> 00:04:35,140
+One listener said that real chills come from being moved by the music, and that these
+
+71
+00:04:35,140 --> 00:04:36,660
+ones just came from the cold.
+
+72
+00:04:36,960 --> 00:04:39,740
+Still, they found the concert more stimulating.
+
+73
+00:04:40,320 --> 00:04:44,820
+Another was surprised to notice that somebody nearby was having a moment,
+
+74
+00:04:44,820 --> 00:04:48,120
+and got curious about what that person had just heard.
+
+75
+00:04:48,440 --> 00:04:53,120
+So maybe the neckband didn't copy a feeling from one person to another.
+
+76
+00:04:53,480 --> 00:04:58,820
+Maybe it passed on a message: somebody near you was just touched by this.
+
+77
+00:04:59,220 --> 00:05:02,040
+Listen. There were practical problems too.
+
+78
+00:05:02,520 --> 00:05:04,920
+Seven people found the neckband uncomfortable.
+
+79
+00:05:05,580 --> 00:05:10,120
+And we chose not to ask people to press a button during the concert, because that would
+
+80
+00:05:10,120 --> 00:05:15,000
+have spoiled the music. So we don't know how often the system was right that evening.
+
+81
+00:05:15,420 --> 00:05:20,120
+Near the end, the paper asks a question, and I'd like to leave you with it.
+
+82
+00:05:20,620 --> 00:05:26,220
+Sharing something this private can be empowering, and it can also be dangerous.
+
+83
+00:05:26,580 --> 00:05:31,680
+If technology can decide when we feel something, where do we draw the line?
+
+84
+00:05:32,020 --> 00:05:36,600
+Do we need to draw one? The paper is called "Frisson Waves".
+
+85
+00:05:37,060 --> 00:05:42,720
+Yan He led the work, with a large team from Keio University, the Cleveland Institute
+
+86
+00:05:42,720 --> 00:05:45,140
+of Music, and Goldsmiths in London.
+
+87
+00:05:45,360 --> 00:05:50,420
+It came out in twenty twenty-two, in the journal IMWUT.
+
+88
+00:05:50,760 --> 00:05:52,400
+You'll find the link in the notes.
+
+89
+00:05:52,820 --> 00:05:53,660
+Thanks for listening.
+

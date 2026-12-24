@@ -1,0 +1,352 @@
+1
+00:00:00,000 --> 00:00:04,780
+Could you feel that somebody's angry, from nothing but a buzz in your hand?
+
+2
+00:00:05,060 --> 00:00:09,600
+I'm Kai Kunze, and this is a paper I worked on, in about six minutes.
+
+3
+00:00:09,940 --> 00:00:13,100
+What you're hearing is an AI copy of my voice.
+
+4
+00:00:13,360 --> 00:00:19,580
+Here's a small task. Put a finger on the table, or on your leg, and tap out "angry".
+
+5
+00:00:19,980 --> 00:00:25,540
+You've got a few seconds. All right.
+
+6
+00:00:25,840 --> 00:00:35,700
+Now do "sad". I can't see you, but I'd guess that the second one was slower,
+
+7
+00:00:35,700 --> 00:00:38,140
+and maybe you weren't sure what to do.
+
+8
+00:00:38,460 --> 00:00:40,640
+You've just done half of this study.
+
+9
+00:00:41,280 --> 00:00:47,020
+When we talk about feelings at a distance, we use words, faces and voices.
+
+10
+00:00:47,500 --> 00:00:52,140
+A phone can also buzz, but we mostly use that to say: look here.
+
+11
+00:00:52,860 --> 00:00:56,000
+Touch is different when people are in the same room.
+
+12
+00:00:56,280 --> 00:00:59,120
+A hand on your shoulder can say quite a lot.
+
+13
+00:00:59,699 --> 00:01:05,600
+So we asked if some of that gets through a plain vibration, without any word or picture
+
+14
+00:01:05,600 --> 00:01:09,120
+to go with it. The equipment is simple.
+
+15
+00:01:09,380 --> 00:01:11,640
+It's a small box with two cables.
+
+16
+00:01:12,000 --> 00:01:16,460
+On one end there's a tiny recorder, which picks up whatever you do to it.
+
+17
+00:01:16,700 --> 00:01:19,380
+You can tap it, rub it, or press it.
+
+18
+00:01:19,800 --> 00:01:24,800
+On the other end is something round that you hold in your hand, and it plays back what
+
+19
+00:01:24,800 --> 00:01:26,680
+you've just done, as a vibration.
+
+20
+00:01:27,560 --> 00:01:33,800
+Seven people took part. Each of them recorded four feelings: joy, anger,
+
+21
+00:01:34,080 --> 00:01:38,300
+sadness and relaxation. They had ten seconds for each.
+
+22
+00:01:38,620 --> 00:01:43,520
+They'd had a few minutes to practise, and three of them already knew the device well.
+
+23
+00:01:43,760 --> 00:01:46,580
+But nobody told them how to do anger.
+
+24
+00:01:46,920 --> 00:01:49,540
+That gave us twenty-eight little recordings.
+
+25
+00:01:50,340 --> 00:01:54,620
+Then the same seven people came back to the other end of the cable.
+
+26
+00:01:55,100 --> 00:01:59,700
+They held the round thing, with noise in their headphones, so that they couldn't hear
+
+27
+00:01:59,700 --> 00:02:05,760
+it buzz. They felt all twenty-eight, in a random order, and for each one they had to
+
+28
+00:02:05,760 --> 00:02:10,240
+say: is this joy, anger, sadness or relaxation?
+
+29
+00:02:10,919 --> 00:02:14,220
+If you just guess, you're right one time in four.
+
+30
+00:02:14,620 --> 00:02:19,700
+So how well did they do? And which feeling do you think was the easiest?
+
+31
+00:02:23,019 --> 00:02:26,400
+Joy came out on top, just ahead of anger.
+
+32
+00:02:26,400 --> 00:02:30,320
+People got joy right seventy-one percent of the time.
+
+33
+00:02:30,320 --> 00:02:36,240
+Anger had sixty-five, relaxation fifty-one, and sadness forty-seven.
+
+34
+00:02:36,240 --> 00:02:40,740
+So all four were above guessing, and none of them was certain.
+
+35
+00:02:40,740 --> 00:02:43,320
+The mistakes are worth a look too.
+
+36
+00:02:43,320 --> 00:02:48,160
+When anger was mistaken for something, it was nearly always for joy.
+
+37
+00:02:48,580 --> 00:02:51,200
+If you think of your own tapping, that makes sense.
+
+38
+00:02:51,460 --> 00:02:53,080
+Both are quick and strong.
+
+39
+00:02:53,380 --> 00:02:55,440
+But it didn't work the other way round.
+
+40
+00:02:55,760 --> 00:02:58,120
+Joy was rarely taken for anger.
+
+41
+00:02:58,460 --> 00:03:02,140
+And sadness was taken for anger more than a third of the time.
+
+42
+00:03:02,300 --> 00:03:04,240
+We can't really explain that one.
+
+43
+00:03:04,920 --> 00:03:10,260
+We looked at the shape of the recordings that people recognised best, and joy tended
+
+44
+00:03:10,260 --> 00:03:12,440
+to be steady, almost like a beat.
+
+45
+00:03:13,020 --> 00:03:15,980
+Anger was just as dense, but more broken up.
+
+46
+00:03:16,600 --> 00:03:21,280
+Sadness had long stretches of nothing, with a few small touches in between.
+
+47
+00:03:21,640 --> 00:03:24,280
+And relaxation was hardly there at all.
+
+48
+00:03:25,780 --> 00:03:29,360
+And then there are the single recordings, which I like best.
+
+49
+00:03:29,820 --> 00:03:33,640
+One person made a recording for joy that nobody recognised.
+
+50
+00:03:34,060 --> 00:03:37,680
+Not one of the seven. That includes the person who'd made it.
+
+51
+00:03:37,880 --> 00:03:42,120
+They held their own joy in their hand, and didn't know what it was.
+
+52
+00:03:42,460 --> 00:03:47,580
+The next recording from that same person was anger, and all seven got it right.
+
+53
+00:03:48,420 --> 00:03:50,860
+There's a pattern across people as well.
+
+54
+00:03:51,220 --> 00:03:56,080
+Those who were good at reading the vibrations of others also made recordings that others
+
+55
+00:03:56,080 --> 00:04:00,700
+could read. We wondered if there's something like a haptic empathy behind it,
+
+56
+00:04:00,800 --> 00:04:02,200
+and that became the title.
+
+57
+00:04:02,640 --> 00:04:06,940
+Maybe some people have an ear for this, or rather a hand for it.
+
+58
+00:04:07,360 --> 00:04:12,600
+It's a nice thought, but it rests on seven people, and with seven points on a chart,
+
+59
+00:04:12,800 --> 00:04:16,000
+you should enjoy a pattern like that and not trust it yet.
+
+60
+00:04:16,820 --> 00:04:19,480
+That's also the main problem with the whole study.
+
+61
+00:04:19,740 --> 00:04:25,400
+It's seven people. All of them were students at the same school, at Keio University
+
+62
+00:04:25,400 --> 00:04:27,880
+in Japan, and all of them were Chinese.
+
+63
+00:04:28,320 --> 00:04:32,140
+We did that on purpose, to keep cultural differences out of it.
+
+64
+00:04:32,280 --> 00:04:37,040
+But it means that we can't say if somebody from Brazil, or somebody who's seventy,
+
+65
+00:04:37,040 --> 00:04:39,440
+would tap out joy in the same way.
+
+66
+00:04:40,060 --> 00:04:43,440
+They also judged their own recordings along with the others.
+
+67
+00:04:43,660 --> 00:04:46,160
+We checked what happens if you leave those out.
+
+68
+00:04:46,540 --> 00:04:50,000
+Joy and anger are then level, at seventy-four percent.
+
+69
+00:04:50,719 --> 00:04:52,880
+Sadness goes down to about forty.
+
+70
+00:04:53,360 --> 00:04:56,300
+That's still better than guessing, but not by a lot.
+
+71
+00:04:56,620 --> 00:04:59,340
+And there were only four answers to choose from.
+
+72
+00:04:59,760 --> 00:05:03,020
+If your phone buzzed out of nowhere, you wouldn't get a list.
+
+73
+00:05:03,220 --> 00:05:08,020
+You'd have to work out that it's a feeling at all, and then which one, out of all the
+
+74
+00:05:08,020 --> 00:05:11,500
+feelings there are. That's much harder than what we tested.
+
+75
+00:05:12,060 --> 00:05:15,080
+So don't expect to send your love in a buzz tomorrow.
+
+76
+00:05:15,480 --> 00:05:18,040
+But I'd like you to keep one thing from this.
+
+77
+00:05:18,380 --> 00:05:21,240
+These people had no agreed code.
+
+78
+00:05:21,560 --> 00:05:26,900
+With ten seconds of tapping or rubbing, they got something across more often than you'd
+
+79
+00:05:26,900 --> 00:05:31,860
+expect from guessing. The joy that people recognised was often a strong,
+
+80
+00:05:32,240 --> 00:05:36,900
+steady beat. The sadness they recognised had long pauses in it.
+
+81
+00:05:37,380 --> 00:05:40,920
+If you're sitting next to somebody, you can run the study yourself.
+
+82
+00:05:41,180 --> 00:05:45,460
+Tap a feeling on their arm, ask first of course, and see what they say.
+
+83
+00:05:46,120 --> 00:05:52,320
+The paper is called "Haptic Empathy: Conveying Emotional Meaning through Vibrotactile
+
+84
+00:05:52,320 --> 00:05:57,740
+Feedback". Yulan Ju and Dingding Zheng led the work, at Keio University,
+
+85
+00:05:57,740 --> 00:06:02,400
+with Danny Hynds, George Chernyshov, Kouta Minamizawa and me.
+
+86
+00:06:02,780 --> 00:06:08,760
+It came out in twenty twenty-one, at the CHI conference, as a short paper on early results.
+
+87
+00:06:08,960 --> 00:06:10,620
+You'll find the link in the notes.
+
+88
+00:06:10,940 --> 00:06:11,920
+Thanks for listening.
+

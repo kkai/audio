@@ -1,0 +1,356 @@
+1
+00:00:00,000 --> 00:00:02,880
+What if the manual knew which step you're on?
+
+2
+00:00:03,200 --> 00:00:07,700
+I'm Kai Kunze, and this is one of my papers, in about six minutes.
+
+3
+00:00:08,140 --> 00:00:11,580
+What you're hearing is an AI copy of my voice.
+
+4
+00:00:11,980 --> 00:00:14,940
+You've probably put a shelf together at some point.
+
+5
+00:00:15,140 --> 00:00:19,980
+You have a screw in one hand and a board in the other, and the instructions are on the
+
+6
+00:00:19,980 --> 00:00:26,340
+floor. So you put something down, pick up the paper, find the place, and by then you've
+
+7
+00:00:26,340 --> 00:00:27,920
+forgotten which screw it was.
+
+8
+00:00:28,540 --> 00:00:32,580
+Now swap the shelf for a measuring machine that's taller than you are.
+
+9
+00:00:32,880 --> 00:00:35,820
+Parts of it glide on a thin cushion of air.
+
+10
+00:00:36,020 --> 00:00:40,800
+If you touch the surface they glide on, the machine may have to be recalibrated,
+
+11
+00:00:41,000 --> 00:00:46,100
+and that takes hours. The full manual has more than eight hundred pages.
+
+12
+00:00:46,620 --> 00:00:49,260
+This was a study at Zeiss, in Germany.
+
+13
+00:00:49,540 --> 00:00:54,360
+The people in it repair machines like that for a living, and most of them had been doing
+
+14
+00:00:54,360 --> 00:00:55,940
+it for more than ten years.
+
+15
+00:00:56,580 --> 00:01:01,440
+Eighteen of them did three jobs on a machine they didn't know, as part of their normal
+
+16
+00:01:01,440 --> 00:01:06,740
+work. An older model, which a customer had returned, so nothing terrible could happen.
+
+17
+00:01:07,760 --> 00:01:10,360
+Each of them worked in three different ways.
+
+18
+00:01:10,780 --> 00:01:15,040
+For one job, they had a paper manual, cut down to the pages they needed.
+
+19
+00:01:15,300 --> 00:01:20,760
+For another, they wore glasses with a small display, and saw the same instructions in
+
+20
+00:01:20,760 --> 00:01:23,320
+front of their eyes, one step at a time.
+
+21
+00:01:23,480 --> 00:01:25,720
+To go on, they said "next".
+
+22
+00:01:25,940 --> 00:01:30,720
+And for the third job, they wore the same glasses, but the system was watching.
+
+23
+00:01:30,960 --> 00:01:34,500
+When a step was done, the next page came up by itself.
+
+24
+00:01:34,720 --> 00:01:39,000
+If they picked up the wrong tool, or skipped something, a warning appeared.
+
+25
+00:01:39,180 --> 00:01:41,220
+They could still use their voice, too.
+
+26
+00:01:41,580 --> 00:01:44,900
+I have to tell you a secret about that third system.
+
+27
+00:01:45,340 --> 00:01:51,700
+It didn't exist. Close by, one person watched and gave signals, and another one sat
+
+28
+00:01:51,700 --> 00:01:53,580
+at a computer and pressed the buttons.
+
+29
+00:01:54,080 --> 00:01:59,180
+In our field this is called a Wizard of Oz study, after the man behind the curtain.
+
+30
+00:01:59,440 --> 00:02:01,900
+The voice control was the wizard as well.
+
+31
+00:02:02,120 --> 00:02:05,040
+It sounds like cheating, but there's a good reason.
+
+32
+00:02:05,280 --> 00:02:10,560
+Building a computer that really understands what a technician is doing is very hard.
+
+33
+00:02:10,919 --> 00:02:13,460
+First, you want to know if it would be worth it.
+
+34
+00:02:13,600 --> 00:02:16,980
+So you test the perfect version, played by a human.
+
+35
+00:02:17,200 --> 00:02:23,620
+And now you can guess. We looked at two things: how long a job took, and how many mistakes
+
+36
+00:02:23,620 --> 00:02:28,220
+people made. The glasses that know what you're doing, did they win on time,
+
+37
+00:02:28,440 --> 00:02:34,560
+on mistakes, or on both? On time.
+
+38
+00:02:35,000 --> 00:02:40,660
+A job took twenty-two minutes on average with paper, and fourteen and a half with the
+
+39
+00:02:40,660 --> 00:02:42,520
+glasses that turned their own pages.
+
+40
+00:02:42,860 --> 00:02:47,200
+The glasses with voice control were in the middle, at nineteen and a half.
+
+41
+00:02:47,780 --> 00:02:53,120
+That's faster than paper, but people differed so much that this gap could be chance.
+
+42
+00:02:53,420 --> 00:02:57,480
+For the same reason, I wouldn't take any of these minutes too exactly.
+
+43
+00:02:57,880 --> 00:03:00,560
+With the mistakes, it's a different picture.
+
+44
+00:03:01,200 --> 00:03:04,780
+All together, people made forty-eight mistakes with paper.
+
+45
+00:03:05,120 --> 00:03:07,940
+With the voice-controlled glasses, it was thirty-one.
+
+46
+00:03:08,320 --> 00:03:10,600
+And with the clever ones, twenty-nine.
+
+47
+00:03:11,060 --> 00:03:16,020
+So nearly all of the improvement was there already, before the system knew anything.
+
+48
+00:03:16,510 --> 00:03:20,700
+It seems to come from having the right step where you can easily see it.
+
+49
+00:03:21,040 --> 00:03:24,420
+Watching what people do added almost nothing to that.
+
+50
+00:03:24,620 --> 00:03:27,380
+It did help people to get out of a mistake.
+
+51
+00:03:27,640 --> 00:03:32,520
+That took about half as long as with paper, but we're talking about less than half a
+
+52
+00:03:32,520 --> 00:03:35,460
+minute, so it's not why the whole job was faster.
+
+53
+00:03:35,780 --> 00:03:40,100
+The paper also doesn't test if the difference in mistakes could be chance.
+
+54
+00:03:41,720 --> 00:03:45,200
+There's one technician I still find the most interesting.
+
+55
+00:03:45,640 --> 00:03:47,500
+He was the fastest of them all.
+
+56
+00:03:47,700 --> 00:03:53,520
+He did one job in nine minutes, without a single mistake, and he did it with the voice
+
+57
+00:03:53,520 --> 00:03:58,480
+control. While he was working on one step, he'd already skipped ahead to look at the
+
+58
+00:03:58,480 --> 00:04:01,680
+next ones. The clever system isn't made for that.
+
+59
+00:04:01,960 --> 00:04:05,880
+By itself, it shows you the page for what you're doing at that moment.
+
+60
+00:04:06,180 --> 00:04:11,340
+He was slower with it. It was a different job, so you can't compare the two directly.
+
+61
+00:04:11,820 --> 00:04:13,840
+But it fits with something else we saw.
+
+62
+00:04:14,300 --> 00:04:18,140
+The people who were already good seemed to get the least out of it.
+
+63
+00:04:18,380 --> 00:04:23,540
+I think that matters today, now that so many tools try to guess what we need next.
+
+64
+00:04:23,980 --> 00:04:27,860
+Help that follows you step by step is good if you're a bit lost.
+
+65
+00:04:28,080 --> 00:04:31,100
+If you know where you're going, it can stand in your way.
+
+66
+00:04:31,700 --> 00:04:33,660
+The feelings were mixed as well.
+
+67
+00:04:34,160 --> 00:04:38,100
+Fifteen of the eighteen said that the clever system improved their work.
+
+68
+00:04:38,240 --> 00:04:40,500
+It was also the most popular of the three.
+
+69
+00:04:40,960 --> 00:04:44,700
+But clearly fewer picked it as their favourite than said it helped.
+
+70
+00:04:45,020 --> 00:04:49,720
+Many thought they'd been faster with the voice control, even though on average the opposite
+
+71
+00:04:49,720 --> 00:04:55,040
+was true. We couldn't say if that's just because it was new, or if people don't like
+
+72
+00:04:55,040 --> 00:04:56,760
+it when a machine decides for them.
+
+73
+00:04:57,320 --> 00:04:59,520
+So what should you be careful with?
+
+74
+00:04:59,980 --> 00:05:05,020
+First, the wizard. We used people so that the system would work perfectly.
+
+75
+00:05:05,340 --> 00:05:10,200
+A real one would make errors, and a wrong warning can cost time and trust.
+
+76
+00:05:10,500 --> 00:05:13,600
+So you should read these results as the best case.
+
+77
+00:05:13,880 --> 00:05:19,820
+Second, each person did every job only once, and the jobs weren't equally long.
+
+78
+00:05:20,480 --> 00:05:23,220
+And third, you should know who was involved.
+
+79
+00:05:23,820 --> 00:05:27,120
+Zeiss made the displays, and one of the authors worked there.
+
+80
+00:05:27,320 --> 00:05:32,520
+What I'd take from it is a question to ask before you add intelligence to something.
+
+81
+00:05:32,840 --> 00:05:37,820
+How much would you gain by just putting the right information in the right place?
+
+82
+00:05:38,440 --> 00:05:41,480
+Here, for the mistakes, that was almost all of it.
+
+83
+00:05:41,720 --> 00:05:45,920
+For the time, most of the gain only came with the clever system.
+
+84
+00:05:46,180 --> 00:05:48,940
+So it depends on what you're trying to fix.
+
+85
+00:05:49,280 --> 00:05:52,460
+The paper is called "Does Context Matter?"
+
+86
+00:05:52,700 --> 00:05:59,220
+I wrote it with Florian Wagner, Ersun Kartal, Ernesto Morales Kluge and Paul Lukowicz.
+
+87
+00:05:59,420 --> 00:06:03,480
+It came out in two thousand and nine, at the Pervasive Computing conference.
+
+88
+00:06:03,820 --> 00:06:05,440
+You'll find the link in the notes.
+
+89
+00:06:05,840 --> 00:06:06,660
+Thanks for listening.
+
