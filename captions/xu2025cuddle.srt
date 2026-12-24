@@ -1,0 +1,336 @@
+1
+00:00:00,000 --> 00:00:01,900
+Would you hug a flying robot?
+
+2
+00:00:02,320 --> 00:00:07,800
+This is Read Me a Paper, I'm Kai Kunze, and my voice here is an AI copy.
+
+3
+00:00:08,060 --> 00:00:13,620
+The robot in question is silver, it's a metre long, and it swims through the air.
+
+4
+00:00:13,800 --> 00:00:16,360
+You're standing in a room with black walls.
+
+5
+00:00:16,680 --> 00:00:18,880
+Something comes floating towards you.
+
+6
+00:00:19,060 --> 00:00:24,420
+It looks like a small whale made of shiny foil, with a tail and two fins,
+
+7
+00:00:24,700 --> 00:00:27,500
+and the fins go slowly up and down.
+
+8
+00:00:27,980 --> 00:00:32,600
+You've been told that the robot moves by itself, and that you're free to explore it.
+
+9
+00:00:32,840 --> 00:00:36,200
+Nobody says how. Then it does six things.
+
+10
+00:00:36,440 --> 00:00:39,540
+It flies up to you. It passes over your head.
+
+11
+00:00:39,680 --> 00:00:42,300
+It takes off from the floor and lands again.
+
+12
+00:00:42,600 --> 00:00:48,880
+It circles around you, it spins above you, and once it stands upright in the air and
+
+13
+00:00:48,880 --> 00:00:56,300
+waves with one fin. Most flying robots that are meant to be around people are drones
+
+14
+00:00:56,300 --> 00:01:01,140
+with propellers. They're loud, they make wind, and the blades can hurt you.
+
+15
+00:01:01,360 --> 00:01:05,560
+Earlier studies found that people can be afraid of them or stressed by them,
+
+16
+00:01:05,700 --> 00:01:09,080
+and that putting a guard around the propeller doesn't always help.
+
+17
+00:01:09,260 --> 00:01:12,160
+That makes it hard to imagine one in your living room.
+
+18
+00:01:12,480 --> 00:01:14,380
+Our robot works differently.
+
+19
+00:01:14,800 --> 00:01:19,780
+The body is a soft balloon filled with helium, so it doesn't need propellers to stay
+
+20
+00:01:19,780 --> 00:01:24,100
+up. Two tiny motors move the fins, and that pushes it forward.
+
+21
+00:01:24,340 --> 00:01:26,500
+The whole thing weighs seventy grams.
+
+22
+00:01:26,960 --> 00:01:31,920
+A small weight slides back and forth inside the belly, and that's how it points its
+
+23
+00:01:31,920 --> 00:01:35,340
+nose up or down. It also had to fit through a door.
+
+24
+00:01:35,760 --> 00:01:40,900
+Similar robots existed before, but they were several metres long, because a litre of
+
+25
+00:01:40,900 --> 00:01:43,060
+helium only lifts about one gram.
+
+26
+00:01:43,640 --> 00:01:48,900
+Ours is seventy-eight centimetres wide with the fins out, and forty-five with the fins
+
+27
+00:01:48,900 --> 00:01:51,800
+down. Twenty-four people came to meet it.
+
+28
+00:01:52,180 --> 00:01:54,620
+None of them had ever met a robot like this.
+
+29
+00:01:54,620 --> 00:01:59,200
+We filmed what they did, and we asked them how they felt before and after.
+
+30
+00:01:59,420 --> 00:02:04,200
+So now you can guess. Remember, there was no instruction to touch anything.
+
+31
+00:02:04,500 --> 00:02:07,760
+How many of the twenty-four reached out and touched it?
+
+32
+00:02:11,280 --> 00:02:14,860
+Twenty-two. Many of them did more than touch it.
+
+33
+00:02:15,060 --> 00:02:20,740
+They stroked it, they patted it on the head, they held it carefully, as if to protect
+
+34
+00:02:20,740 --> 00:02:23,900
+it. Two people put their cheek against it.
+
+35
+00:02:23,900 --> 00:02:28,600
+Three gave it a hug. One gave it a high five, on the fin.
+
+36
+00:02:28,860 --> 00:02:32,000
+And they talked about it as if somebody was in there.
+
+37
+00:02:32,360 --> 00:02:36,060
+One person said it seemed to want some physical contact.
+
+38
+00:02:36,420 --> 00:02:39,500
+When it bumped into someone, they thought it was complaining.
+
+39
+00:02:40,020 --> 00:02:44,200
+Another one said it was showing off its abilities, like a little baby.
+
+40
+00:02:44,600 --> 00:02:46,940
+Somebody else compared it to a drone.
+
+41
+00:02:47,420 --> 00:02:51,260
+If my drone broke, this person said, I'd just get a new one.
+
+42
+00:02:51,260 --> 00:02:55,680
+But if this floating robot broke, "I would feel heartbroken."
+
+43
+00:02:56,399 --> 00:03:01,740
+Afterwards, twenty-one of the twenty-four rated their mood as more pleasant than before.
+
+44
+00:03:01,980 --> 00:03:06,340
+And in the interviews, twenty said that they felt calm or relaxed.
+
+45
+00:03:06,620 --> 00:03:12,100
+We'd also asked them before and after how stirred up they felt, and there the difference
+
+46
+00:03:12,100 --> 00:03:13,880
+was small and could be chance.
+
+47
+00:03:14,380 --> 00:03:18,060
+Several were reminded of an aquarium, or of the deep sea.
+
+48
+00:03:18,300 --> 00:03:20,200
+It didn't work for everyone, though.
+
+49
+00:03:20,200 --> 00:03:22,860
+Four people avoided it at some point.
+
+50
+00:03:23,060 --> 00:03:27,880
+One of them felt that it came at them a little aggressively, and said that if a real
+
+51
+00:03:27,880 --> 00:03:31,220
+whale was coming, they'd also lean back and let it pass.
+
+52
+00:03:31,460 --> 00:03:37,000
+It isn't silent, either. When it was spinning above people's heads, many of them rated
+
+53
+00:03:37,000 --> 00:03:42,060
+it as noisy. And that move confused some of them, because they didn't know what it was
+
+54
+00:03:42,060 --> 00:03:47,520
+supposed to mean. There's something I haven't told you yet.
+
+55
+00:03:47,520 --> 00:03:50,300
+The robot wasn't moving by itself.
+
+56
+00:03:50,720 --> 00:03:53,460
+One of us was steering it with a remote control.
+
+57
+00:03:53,680 --> 00:03:56,240
+That's a common method in this kind of research.
+
+58
+00:03:56,480 --> 00:04:00,180
+It's called Wizard of Oz, after the man behind the curtain.
+
+59
+00:04:00,420 --> 00:04:05,000
+It lets you find out how people react before you've built the clever part.
+
+60
+00:04:05,100 --> 00:04:08,120
+But it means that the clever part is still missing.
+
+61
+00:04:08,480 --> 00:04:12,420
+This robot can't yet decide on its own when to come closer.
+
+62
+00:04:12,720 --> 00:04:16,240
+The people in the study were between twenty-two and thirty-five.
+
+63
+00:04:16,760 --> 00:04:20,200
+We don't know what children would do with it, or older people.
+
+64
+00:04:20,700 --> 00:04:25,800
+Everybody met it for one session, so we can't say if you'd still stroke it after a month.
+
+65
+00:04:25,980 --> 00:04:28,800
+There was no drone in the room to compare it with.
+
+66
+00:04:28,940 --> 00:04:33,960
+And we didn't test what it was that people liked: the shape, the slow fins,
+
+67
+00:04:34,200 --> 00:04:36,100
+or the fact that it looks like an animal.
+
+68
+00:04:36,480 --> 00:04:38,400
+There are practical problems as well.
+
+69
+00:04:38,780 --> 00:04:41,780
+Air conditioning or a fan can disturb its flight.
+
+70
+00:04:42,060 --> 00:04:45,800
+And over time the helium leaks out, so you have to top it up.
+
+71
+00:04:46,240 --> 00:04:48,500
+People had plenty of ideas for it.
+
+72
+00:04:48,680 --> 00:04:52,880
+It could keep you company while you do the chores, or wake you up gently.
+
+73
+00:04:53,180 --> 00:04:57,980
+We tried two ideas ourselves, again with somebody at the remote control.
+
+74
+00:04:58,380 --> 00:05:03,660
+In one of them, the robot led a person through a building, and when they came to the
+
+75
+00:05:03,660 --> 00:05:06,120
+stairs, it simply flew over them.
+
+76
+00:05:06,860 --> 00:05:12,800
+So, if somebody tells you that a robot needs a face or a voice before people warm to
+
+77
+00:05:12,800 --> 00:05:14,920
+it, you can tell them about this one.
+
+78
+00:05:14,920 --> 00:05:20,820
+It's a foil balloon with two fins, and nearly everybody put a hand on it without being
+
+79
+00:05:20,820 --> 00:05:27,620
+asked. The paper is called "Cuddle-Fish: Exploring a Soft Floating Robot with Flapping
+
+80
+00:05:27,620 --> 00:05:29,500
+Wings for Physical Interactions".
+
+81
+00:05:30,460 --> 00:05:35,920
+Mingyang Xu led the work at Keio University in Japan, with eleven co-authors,
+
+82
+00:05:36,080 --> 00:05:41,340
+and I'm one of them. It was published in twenty twenty-five, at the Augmented Humans
+
+83
+00:05:41,340 --> 00:05:44,420
+conference. You can find it through the link in the notes.
+
+84
+00:05:44,920 --> 00:05:47,020
+Thanks for listening, and see you next time.
+

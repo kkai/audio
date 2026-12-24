@@ -1,0 +1,340 @@
+1
+00:00:00,000 --> 00:00:04,520
+How do two people run together when only one of them can see the path?
+
+2
+00:00:04,940 --> 00:00:11,260
+I'm Kai Kunze. You're hearing an AI copy of my voice, and in the next six minutes we're
+
+3
+00:00:11,260 --> 00:00:13,460
+going for a run in a park in Tokyo.
+
+4
+00:00:13,760 --> 00:00:17,240
+It's a Sunday morning in summer, and it's hot.
+
+5
+00:00:17,600 --> 00:00:20,660
+You're new here, and you've volunteered as a guide.
+
+6
+00:00:21,040 --> 00:00:22,800
+First there's a short training.
+
+7
+00:00:23,220 --> 00:00:28,300
+The volunteers pair up, one of them puts on a blindfold, and the other one practises
+
+8
+00:00:28,300 --> 00:00:29,880
+guiding them through the park.
+
+9
+00:00:30,640 --> 00:00:34,040
+After that you meet your partner, a visually impaired runner.
+
+10
+00:00:34,360 --> 00:00:38,260
+You each hold one end of a short piece of rope, called a tether.
+
+11
+00:00:38,420 --> 00:00:42,840
+And off you go, side by side, for a loop of about two kilometres.
+
+12
+00:00:43,500 --> 00:00:46,180
+There are families on the path, and other joggers.
+
+13
+00:00:46,460 --> 00:00:49,680
+What do you say? And what do you do with your hand?
+
+14
+00:00:51,380 --> 00:00:55,280
+A lot of research on this topic tries to replace the guide.
+
+15
+00:00:55,640 --> 00:01:00,700
+People have built drones that you can follow by their sound, or cameras that warn you
+
+16
+00:01:00,700 --> 00:01:04,580
+about obstacles, so that visually impaired people can run alone.
+
+17
+00:01:04,860 --> 00:01:09,980
+But many of them prefer to run with somebody, and they do it because it's safer,
+
+18
+00:01:09,980 --> 00:01:12,280
+and also because they enjoy the company.
+
+19
+00:01:12,580 --> 00:01:18,280
+So we wanted to understand what goes on between the two people before anyone builds
+
+20
+00:01:18,280 --> 00:01:21,580
+technology for them. Six pairs took part.
+
+21
+00:01:21,980 --> 00:01:26,740
+One pair had never run together before, and another had been doing it for ten years.
+
+22
+00:01:27,240 --> 00:01:30,380
+We followed them with a body camera, and we interviewed them.
+
+23
+00:01:30,740 --> 00:01:33,060
+Some of the talking is what you'd expect.
+
+24
+00:01:33,520 --> 00:01:36,320
+Left turn in five metres. Stop.
+
+25
+00:01:36,660 --> 00:01:38,020
+There are children up ahead.
+
+26
+00:01:38,460 --> 00:01:40,120
+The runners do it as well.
+
+27
+00:01:40,440 --> 00:01:43,120
+One of them asked, "Didn't we miss a left turn?"
+
+28
+00:01:43,580 --> 00:01:46,200
+How much to say is a tricky thing.
+
+29
+00:01:46,500 --> 00:01:51,420
+One experienced guide sticks to the bare minimum, because some people get nervous from
+
+30
+00:01:51,420 --> 00:01:55,320
+hearing everything. Then there's talk that isn't about safety.
+
+31
+00:01:55,700 --> 00:02:01,160
+The runner says it's really hot today, and that the cicadas are so loud you can't even
+
+32
+00:02:01,160 --> 00:02:02,920
+hear if the dog park is busy.
+
+33
+00:02:03,100 --> 00:02:07,640
+So the person who can't see the park is describing it to the one who can.
+
+34
+00:02:07,880 --> 00:02:11,800
+And there's chatting, about food, or family, or books.
+
+35
+00:02:12,240 --> 00:02:17,440
+One runner likes a guide who chats, because it's fun, and because the voice gives away
+
+36
+00:02:17,440 --> 00:02:20,520
+where the guide is. The rope talks too.
+
+37
+00:02:20,520 --> 00:02:26,180
+A guide can pull it gently, to steer the runner around a rough patch, while the conversation
+
+38
+00:02:26,180 --> 00:02:30,480
+just carries on. But it also says things you don't mean to say.
+
+39
+00:02:30,700 --> 00:02:35,100
+If you're a nervous guide, your arm goes stiff, and the runner notices.
+
+40
+00:02:35,520 --> 00:02:38,880
+One of them told us that the rope then feels very heavy.
+
+41
+00:02:39,300 --> 00:02:43,460
+That makes it harder to run, and the two of you get even more out of step.
+
+42
+00:02:44,060 --> 00:02:49,540
+Now try to guess. One runner, who'd been out with the same guide for three years,
+
+43
+00:02:49,900 --> 00:02:53,500
+told us about what may have been the best run they can remember.
+
+44
+00:02:53,980 --> 00:02:56,800
+What do you think was happening between the two of them?
+
+45
+00:03:00,120 --> 00:03:07,040
+Very little. The paper has it as an example of silence, when nobody talks and nobody
+
+46
+00:03:07,040 --> 00:03:11,620
+pulls. The runner said, "it felt like I was running on my own."
+
+47
+00:03:11,780 --> 00:03:14,100
+The rope was completely free.
+
+48
+00:03:14,630 --> 00:03:18,580
+And then: "You can move alone but know you are together."
+
+49
+00:03:18,920 --> 00:03:20,880
+We saw this in the park as well.
+
+50
+00:03:21,200 --> 00:03:26,660
+Two people run side by side without a word, and the rope swings loosely between them.
+
+51
+00:03:27,120 --> 00:03:31,280
+Long stretches of silence came up in only two of the six pairs.
+
+52
+00:03:31,620 --> 00:03:34,660
+Those were the two that had been running together for years.
+
+53
+00:03:35,000 --> 00:03:39,900
+It takes a lot of trust, because you have to be sure that the other one will speak up
+
+54
+00:03:39,900 --> 00:03:45,820
+when it matters. Hence the title of the paper: speech is silver, silence is golden.
+
+55
+00:03:47,160 --> 00:03:50,380
+We were curious whether you could measure something like that.
+
+56
+00:03:50,560 --> 00:03:54,060
+So two pairs ran a lap with sensors on their wrists.
+
+57
+00:03:54,340 --> 00:03:58,980
+One was the pair with the ten years, and the other had run together only now and then.
+
+58
+00:03:59,260 --> 00:04:02,900
+The arm movements matched well in both pairs, about equally.
+
+59
+00:04:03,220 --> 00:04:06,300
+For the heartbeat, most of the measures looked alike too.
+
+60
+00:04:06,540 --> 00:04:11,280
+But one of them, which other researchers have linked to stress and to a shared state
+
+61
+00:04:11,280 --> 00:04:15,080
+of flow, ran more in parallel in the pair with the ten years.
+
+62
+00:04:15,540 --> 00:04:19,160
+It's tempting to say that you can see the friendship in the heartbeat.
+
+63
+00:04:19,480 --> 00:04:23,940
+But it's two pairs and nine minutes of data, on a very hot day.
+
+64
+00:04:24,240 --> 00:04:27,940
+The difference could be chance, so please take it as a first look.
+
+65
+00:04:28,660 --> 00:04:30,720
+The rest needs some care too.
+
+66
+00:04:31,100 --> 00:04:34,760
+These were twelve people who'd come to a running event and volunteered.
+
+67
+00:04:35,220 --> 00:04:39,880
+Nobody on our team lives with a visual impairment, so we discussed our interpretation
+
+68
+00:04:39,880 --> 00:04:43,220
+with runners and guides until everyone agreed on it.
+
+69
+00:04:43,460 --> 00:04:47,380
+And we didn't build any of the technology that might help these pairs.
+
+70
+00:04:47,660 --> 00:04:49,360
+There are ideas in the paper.
+
+71
+00:04:49,660 --> 00:04:52,700
+New guides could practise in virtual reality first.
+
+72
+00:04:52,920 --> 00:04:57,120
+A wristband could give you a small nudge when your partner would like to hear more from
+
+73
+00:04:57,120 --> 00:05:02,300
+you. And the two could give each other feedback after the run, which we rarely saw happen.
+
+74
+00:05:02,520 --> 00:05:04,940
+The paper doesn't test any of that.
+
+75
+00:05:04,940 --> 00:05:10,140
+If you ever guide someone, there's a sentence in here from one of the runners that may
+
+76
+00:05:10,140 --> 00:05:13,340
+help you. "For guides, don't be afraid."
+
+77
+00:05:13,640 --> 00:05:18,720
+Things like falling happen, he said, and it's better to enjoy it and have fun running
+
+78
+00:05:18,720 --> 00:05:23,400
+together. Given what a stiff arm does to the rope, that's practical advice.
+
+79
+00:05:24,100 --> 00:05:28,940
+You'll find the paper under the title "Speech is Silver, Silence is Golden:
+
+80
+00:05:29,680 --> 00:05:34,320
+Analyzing Micro-communication Strategies between Visually Impaired Runners and their
+
+81
+00:05:34,320 --> 00:05:40,180
+Guides". Giulia Barbareschi and Tarika Kumar led it together, with Christopher Changmok
+
+82
+00:05:40,180 --> 00:05:42,440
+Kim, George Chernyshov and me.
+
+83
+00:05:42,680 --> 00:05:48,720
+It was published in twenty twenty-four at CHI, a large conference on how people and
+
+84
+00:05:48,720 --> 00:05:51,640
+computers work together. The link's in the notes.
+
+85
+00:05:51,920 --> 00:05:53,120
+Thanks for running along.
+

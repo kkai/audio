@@ -1,0 +1,348 @@
+1
+00:00:00,000 --> 00:00:03,640
+Can an audience that doesn't exist make a concert better?
+
+2
+00:00:04,040 --> 00:00:10,080
+I'm Kai Kunze, this is an AI copy of my voice, and you're about to hear a paper I worked
+
+3
+00:00:10,080 --> 00:00:16,120
+on, in about six minutes. You sit down on a swivel chair, and we put a virtual reality
+
+4
+00:00:16,120 --> 00:00:19,140
+headset on you. There's a sensor on your hand.
+
+5
+00:00:19,600 --> 00:00:25,340
+Then the music starts. It's a piano, playing solo, for about five minutes.
+
+6
+00:00:25,900 --> 00:00:28,980
+Around you it's dark, and things are growing.
+
+7
+00:00:28,980 --> 00:00:34,540
+There are patches of tall, thin grass, and the blades rise and sink.
+
+8
+00:00:34,940 --> 00:00:40,260
+Above them float white balls that look like dandelions, and they swell and shrink.
+
+9
+00:00:40,580 --> 00:00:43,420
+If you're in the first group, that's all you get.
+
+10
+00:00:43,820 --> 00:00:45,500
+Nobody tells you what it means.
+
+11
+00:00:45,760 --> 00:00:49,320
+If you're in the second group, you've seen a short video before.
+
+12
+00:00:49,740 --> 00:00:52,260
+It explains that this is the audience.
+
+13
+00:00:52,600 --> 00:00:57,400
+At a real classical concert, fifty people had worn sensors on their fingers.
+
+14
+00:00:57,960 --> 00:01:00,280
+Each dandelion is somebody's pulse.
+
+15
+00:01:00,600 --> 00:01:06,280
+Each patch of grass is somebody's skin, because skin conducts electricity a little better
+
+16
+00:01:06,280 --> 00:01:11,120
+when you're excited. So you're sitting among people who heard this music before you.
+
+17
+00:01:12,660 --> 00:01:17,160
+Why do this at all? A concert in a headset can feel lonely.
+
+18
+00:01:17,440 --> 00:01:21,800
+You can fill the hall with computer-made people, but in earlier studies,
+
+19
+00:01:21,800 --> 00:01:26,340
+some viewers found those disturbing, and they looked at them instead of the stage.
+
+20
+00:01:26,740 --> 00:01:30,440
+We hoped that something abstract could give you the feeling of company.
+
+21
+00:01:30,760 --> 00:01:33,020
+But there's a second question behind that.
+
+22
+00:01:33,300 --> 00:01:38,480
+In medicine, a pill with nothing in it can make people feel better, because they believe
+
+23
+00:01:38,480 --> 00:01:40,880
+in it. That's the placebo effect.
+
+24
+00:01:41,200 --> 00:01:43,480
+Something similar happens with technology.
+
+25
+00:01:44,060 --> 00:01:49,040
+Tell people that a game has a clever AI that adapts to them, even if that isn't true,
+
+26
+00:01:49,220 --> 00:01:51,380
+and they can feel more drawn into it.
+
+27
+00:01:51,820 --> 00:01:57,160
+So if our audience made of grass and dandelions works, is it because of the data?
+
+28
+00:01:57,160 --> 00:01:59,820
+Or because of the story we tell about it?
+
+29
+00:02:00,060 --> 00:02:03,480
+To find out, everybody heard the music four times.
+
+30
+00:02:03,820 --> 00:02:08,820
+Once with nothing to see. Once with the data from the people who had listened to this
+
+31
+00:02:08,820 --> 00:02:12,480
+piece. Once with real data from a different performance.
+
+32
+00:02:12,720 --> 00:02:17,700
+And once with a fake. For that one, a computer made up random numbers.
+
+33
+00:02:17,980 --> 00:02:22,360
+There was no heart and no skin behind it, and it didn't follow the music.
+
+34
+00:02:22,880 --> 00:02:26,440
+Forty-four people took part, twenty-two in each group.
+
+35
+00:02:26,760 --> 00:02:30,300
+The second group had been told that the shapes were the real audience.
+
+36
+00:02:30,700 --> 00:02:33,300
+We didn't tell them that one version was made up.
+
+37
+00:02:33,600 --> 00:02:37,240
+Now you can guess. Think of the people who had seen the video.
+
+38
+00:02:37,580 --> 00:02:42,600
+Which version gave them the most pleasure: the matching audience, the wrong audience,
+
+39
+00:02:42,700 --> 00:02:48,960
+or the random numbers? The random numbers.
+
+40
+00:02:49,540 --> 00:02:55,300
+In that group, the fake was rated as more pleasant and more exciting than the real audience,
+
+41
+00:02:55,500 --> 00:02:58,340
+and also more than the one from the other performance.
+
+42
+00:02:59,120 --> 00:03:02,300
+Nineteen of the twenty-two spoke well of it afterwards.
+
+43
+00:03:03,060 --> 00:03:08,820
+One said that everyone seemed quite active, and "it made me feel a bit more active as
+
+44
+00:03:08,820 --> 00:03:11,220
+well". But there was nobody there.
+
+45
+00:03:11,640 --> 00:03:14,220
+The paper's explanation is speed.
+
+46
+00:03:14,220 --> 00:03:19,520
+The random numbers made the grass and the dandelions move faster than the real data
+
+47
+00:03:19,520 --> 00:03:25,720
+did. The idea is this: if you believe that you're looking at people, fast means that
+
+48
+00:03:25,720 --> 00:03:26,980
+they're having a great time.
+
+49
+00:03:27,160 --> 00:03:34,540
+And then you join in. In the group without the explanation, people saw the same thing,
+
+50
+00:03:34,760 --> 00:03:38,760
+and in the interviews nine of them found the fake version too much.
+
+51
+00:03:39,020 --> 00:03:42,020
+They talked about pressure, and about being distracted.
+
+52
+00:03:42,750 --> 00:03:46,580
+One felt very small, as if in some apocalyptic scenery.
+
+53
+00:03:46,580 --> 00:03:51,040
+And most of the group were confused about what the shapes were supposed to be.
+
+54
+00:03:52,000 --> 00:03:53,940
+Their questionnaires were kinder.
+
+55
+00:03:54,420 --> 00:03:58,640
+There, this group felt more involved with the fake than with the real audience.
+
+56
+00:03:58,680 --> 00:04:03,780
+And on pleasure and excitement, any difference between the two groups in how they took
+
+57
+00:04:03,780 --> 00:04:09,640
+the fake could be chance. The explanation also made a difference beyond the fake.
+
+58
+00:04:10,060 --> 00:04:13,440
+The group that knew the story felt more involved overall.
+
+59
+00:04:13,880 --> 00:04:18,660
+When there was something to see, they also felt more strongly that they were there together
+
+60
+00:04:18,660 --> 00:04:23,100
+with others. Could people tell the right audience from the wrong one?
+
+61
+00:04:23,600 --> 00:04:29,420
+Mostly not. In both groups, a large majority found it hard to describe any difference.
+
+62
+00:04:29,820 --> 00:04:32,900
+A few people who knew this kind of data did better.
+
+63
+00:04:33,080 --> 00:04:37,180
+And one person said about the fake that it just felt very random.
+
+64
+00:04:38,000 --> 00:04:42,620
+So what's still open? We don't know if it works when you're told the truth.
+
+65
+00:04:42,940 --> 00:04:46,880
+In medicine, a placebo can help even if people know it's one.
+
+66
+00:04:47,060 --> 00:04:49,860
+Whether that's so for a concert, we didn't test.
+
+67
+00:04:50,160 --> 00:04:54,000
+We also didn't take the real data and simply make it livelier.
+
+68
+00:04:54,140 --> 00:04:57,320
+That would be a good way to see how much the movement does.
+
+69
+00:04:57,680 --> 00:05:02,680
+The people in the study were between twenty-one and thirty-five, and they heard one
+
+70
+00:05:02,680 --> 00:05:05,480
+piece of piano music, about five minutes long.
+
+71
+00:05:05,960 --> 00:05:09,140
+There's also one result that we can't really explain.
+
+72
+00:05:09,640 --> 00:05:14,920
+In the group without the explanation, eight people liked the data from the wrong performance
+
+73
+00:05:14,920 --> 00:05:18,160
+best. Its speed seemed to suit the music.
+
+74
+00:05:18,500 --> 00:05:20,820
+Why exactly, the paper leaves open.
+
+75
+00:05:21,260 --> 00:05:26,340
+You could read all this as a recipe: skip the sensors, invent an audience,
+
+76
+00:05:26,520 --> 00:05:31,620
+and tell a good story. And the paper does say that designers could use the effect on
+
+77
+00:05:31,620 --> 00:05:35,080
+purpose. But it's also a reason to ask questions.
+
+78
+00:05:35,080 --> 00:05:40,140
+If an app shows you other people's heartbeats, and you feel close to them,
+
+79
+00:05:40,400 --> 00:05:44,660
+that feeling is real. It doesn't tell you whether the heartbeats are.
+
+80
+00:05:45,000 --> 00:05:49,540
+And if you build something like this, try it with made-up data as well.
+
+81
+00:05:49,780 --> 00:05:52,340
+Otherwise you won't know what your sensors add.
+
+82
+00:05:53,000 --> 00:05:56,100
+The paper is called "A Placebo Concert".
+
+83
+00:05:56,800 --> 00:06:02,480
+Xiaru Meng led the work at Keio University, with Yulan Ju, Christopher Changmok Kim,
+
+84
+00:06:02,900 --> 00:06:08,280
+Yan He, Giulia Barbareschi, Kouta Minamizawa, Matthias Hoppe and me.
+
+85
+00:06:08,620 --> 00:06:13,340
+It came out in twenty twenty-five, at the CHI conference in Yokohama.
+
+86
+00:06:13,520 --> 00:06:15,180
+You'll find the link in the notes.
+
+87
+00:06:15,500 --> 00:06:16,480
+Thanks for listening.
+

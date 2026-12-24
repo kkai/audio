@@ -1,0 +1,320 @@
+1
+00:00:00,000 --> 00:00:03,940
+Would you feel less sick on a roller coaster if you saw less of it?
+
+2
+00:00:04,380 --> 00:00:09,680
+I'm Kai Kunze, and for the next five minutes or so I'll tell you about a paper I worked
+
+3
+00:00:09,680 --> 00:00:12,520
+on. My voice here is an AI copy.
+
+4
+00:00:13,260 --> 00:00:18,120
+You're in a music studio. It's soundproof, so nothing will distract you.
+
+5
+00:00:18,340 --> 00:00:24,400
+You put on a virtual reality headset, and you're on a roller coaster in a dinosaur park.
+
+6
+00:00:24,780 --> 00:00:26,920
+The ride takes four and a half minutes.
+
+7
+00:00:27,240 --> 00:00:29,420
+If it gets too much, you can stop.
+
+8
+00:00:30,000 --> 00:00:32,940
+Under the headset, you're wearing a pair of glasses.
+
+9
+00:00:33,440 --> 00:00:35,000
+There are no lenses in them.
+
+10
+00:00:35,500 --> 00:00:41,240
+Instead, there's a thin film that can switch between clear and milky, a bit like a bathroom
+
+11
+00:00:41,240 --> 00:00:46,540
+window. In front of your eyes we've cut an opening in the film, a flat oval.
+
+12
+00:00:46,780 --> 00:00:51,160
+So when the film turns milky, you still see what's straight ahead.
+
+13
+00:00:51,460 --> 00:00:54,140
+What disappears is the edge of your view.
+
+14
+00:00:55,700 --> 00:00:58,860
+In the full version, you control it with your eyes.
+
+15
+00:00:59,300 --> 00:01:04,680
+Look at one spot and hold still for three and a half seconds, and the edges turn milky.
+
+16
+00:01:05,260 --> 00:01:07,280
+Move your eyes, and they clear up again.
+
+17
+00:01:07,740 --> 00:01:11,440
+Two small sensors in the frame notice whether your eyes are moving.
+
+18
+00:01:11,700 --> 00:01:17,260
+They send out infrared light, and the eyelid, the white of the eye and the iris each
+
+19
+00:01:17,260 --> 00:01:20,340
+reflect it differently. Why would that help?
+
+20
+00:01:20,880 --> 00:01:24,580
+One common explanation for motion sickness is a mismatch.
+
+21
+00:01:24,580 --> 00:01:28,920
+What you feel and what you see don't agree about how you're moving.
+
+22
+00:01:29,260 --> 00:01:35,020
+About one in three people get sick easily, and in extreme conditions most of us do.
+
+23
+00:01:35,540 --> 00:01:40,380
+Earlier studies in virtual reality found that a narrower view can make it better.
+
+24
+00:01:40,860 --> 00:01:44,080
+Usually, the software does that, by shrinking the picture.
+
+25
+00:01:44,520 --> 00:01:49,900
+We wanted something you can wear, so that one day it might also work outside the headset.
+
+26
+00:01:50,080 --> 00:01:55,720
+On a train, for example. Nineteen people took the ride, most of them in their twenties.
+
+27
+00:01:56,160 --> 00:02:00,300
+Nearly all of them said they knew motion sickness, from light to strong.
+
+28
+00:02:00,620 --> 00:02:02,620
+There were three kinds of glasses.
+
+29
+00:02:03,160 --> 00:02:06,040
+One was an empty frame, with no film at all.
+
+30
+00:02:06,280 --> 00:02:09,699
+One had the film stuck on milky, for the whole ride.
+
+31
+00:02:09,919 --> 00:02:14,480
+And one was the clever version, which switches when you hold your eyes still.
+
+32
+00:02:14,480 --> 00:02:20,180
+Before and after each ride, people filled in a standard questionnaire about sixteen
+
+33
+00:02:20,180 --> 00:02:22,760
+symptoms, from sweating to nausea.
+
+34
+00:02:23,040 --> 00:02:26,160
+Between rides, they had twenty-five minutes to recover.
+
+35
+00:02:26,960 --> 00:02:30,000
+Which glasses would you pick, if your stomach could decide?
+
+36
+00:02:30,400 --> 00:02:34,440
+The empty frame, the one that's always milky, or the one that switches?
+
+37
+00:02:38,140 --> 00:02:41,180
+For nausea, the simple one came out best.
+
+38
+00:02:41,679 --> 00:02:44,880
+With the empty frame, nausea went up the most.
+
+39
+00:02:45,140 --> 00:02:51,020
+With the switching glasses it went up less, and with the film that stayed milky it hardly
+
+40
+00:02:51,020 --> 00:02:57,160
+went up at all. These differences in nausea could still be chance, though only just.
+
+41
+00:02:57,520 --> 00:03:02,460
+It's the same with the feeling of a heavy head, except that there the switching glasses
+
+42
+00:03:02,460 --> 00:03:06,480
+did best. The clearest result was about concentration.
+
+43
+00:03:07,040 --> 00:03:12,220
+After the ride with the empty frame, people found it harder to concentrate than before.
+
+44
+00:03:12,740 --> 00:03:16,840
+With the milky film, in both versions, that hardly changed.
+
+45
+00:03:17,240 --> 00:03:22,600
+For most of the other symptoms on the list, the empty frame also had the worst average,
+
+46
+00:03:22,840 --> 00:03:24,980
+but those differences could be chance.
+
+47
+00:03:25,320 --> 00:03:28,180
+So why bother with the switching at all?
+
+48
+00:03:28,520 --> 00:03:31,100
+Because there's a price for seeing less.
+
+49
+00:03:31,380 --> 00:03:35,020
+If you hide half the world, the ride might get boring.
+
+50
+00:03:35,600 --> 00:03:40,740
+So people also answered fifteen questions about how much they felt drawn into it.
+
+51
+00:03:40,980 --> 00:03:45,980
+We compared the empty frame with the switching glasses, and found no clear difference
+
+52
+00:03:45,980 --> 00:03:50,340
+on any of the questions. The small ups and downs could be chance.
+
+53
+00:03:50,640 --> 00:03:54,620
+We didn't ask these questions about the film that's always milky.
+
+54
+00:03:54,820 --> 00:03:57,900
+So I can't tell you if that one spoils the fun.
+
+55
+00:03:59,380 --> 00:04:03,640
+And the train? We tried that too, in a very small way.
+
+56
+00:04:04,310 --> 00:04:09,280
+Two people who get very sick on their way to work wore the glasses for a train ride
+
+57
+00:04:09,280 --> 00:04:11,680
+of twenty minutes, with the edges milky.
+
+58
+00:04:12,040 --> 00:04:16,360
+Both said they felt less sick, and both wanted to use them regularly.
+
+59
+00:04:17,060 --> 00:04:21,360
+One of them also found the glasses a little distracting when the film was clear.
+
+60
+00:04:21,680 --> 00:04:25,200
+This kind of film never gets quite as clear as a normal lens.
+
+61
+00:04:25,520 --> 00:04:29,180
+Please take that as two people telling us about their commute.
+
+62
+00:04:29,610 --> 00:04:35,040
+The main study was a virtual roller coaster, in a quiet room, for less than five minutes.
+
+63
+00:04:35,320 --> 00:04:40,020
+We didn't test cars or ships, and we didn't test what happens after an hour.
+
+64
+00:04:40,360 --> 00:04:43,240
+The riders were between twenty-one and thirty.
+
+65
+00:04:43,680 --> 00:04:46,880
+Anyone who was short-sighted had to wear contact lenses.
+
+66
+00:04:47,180 --> 00:04:50,660
+And what we have is what people said about how they felt.
+
+67
+00:04:50,660 --> 00:04:52,760
+We didn't measure it in their bodies.
+
+68
+00:04:53,040 --> 00:04:58,640
+It's also a prototype. There's a small circuit board with batteries, and a cable that
+
+69
+00:04:58,640 --> 00:05:00,220
+runs from the glasses to it.
+
+70
+00:05:00,520 --> 00:05:02,360
+You'd get some looks on the train.
+
+71
+00:05:02,820 --> 00:05:07,980
+If you get sick easily, there's one thing in here you can remember without buying anything.
+
+72
+00:05:08,460 --> 00:05:11,600
+In this study, the edge of the view seemed to matter.
+
+73
+00:05:12,180 --> 00:05:16,100
+People could keep looking at the ride in front of them, and with the sides hidden,
+
+74
+00:05:16,380 --> 00:05:18,760
+they found it easier to concentrate afterwards.
+
+75
+00:05:19,400 --> 00:05:23,220
+We haven't tested whether your hands or a hood would do the same job.
+
+76
+00:05:23,220 --> 00:05:29,573
+Qing Zhang led this work at Keio University, with Hiroo Yamamura, Holger Baldauf,
+
+77
+00:05:29,573 --> 00:05:34,140
+Dingding Zheng, Kanyu Chen, Junichi Yamaoka and me.
+
+78
+00:05:34,440 --> 00:05:38,800
+The paper is called "Tunnel Vision", and it came out in twenty twenty-one,
+
+79
+00:05:38,800 --> 00:05:42,620
+at the International Symposium on Wearable Computers.
+
+80
+00:05:42,780 --> 00:05:45,680
+The link is in the notes. Thanks for listening.
+

@@ -1,0 +1,336 @@
+1
+00:00:00,000 --> 00:00:02,780
+What if your umbrella lit up when you got excited?
+
+2
+00:00:03,200 --> 00:00:08,080
+My name is Kai Kunze, and the voice you're hearing is an AI copy of mine.
+
+3
+00:00:08,360 --> 00:00:13,900
+For the next six minutes, it's about a paper I worked on, and about walking in the rain.
+
+4
+00:00:14,700 --> 00:00:17,620
+It's a wet evening, and it's already dark.
+
+5
+00:00:17,920 --> 00:00:21,120
+We hand you an umbrella with a rather thick handle.
+
+6
+00:00:21,400 --> 00:00:23,680
+You don't have to do anything special with it.
+
+7
+00:00:23,980 --> 00:00:27,640
+Walk around for five minutes, or stand still if you prefer.
+
+8
+00:00:27,940 --> 00:00:33,360
+Just keep holding it. While you do, the handle is reading your hand.
+
+9
+00:00:33,620 --> 00:00:39,000
+Two small metal contacts, one under your thumb and one under your index finger,
+
+10
+00:00:39,340 --> 00:00:42,360
+measure how well your skin conducts electricity.
+
+11
+00:00:42,900 --> 00:00:48,480
+That changes when you sweat, even a tiny bit, and you sweat a little more when something
+
+12
+00:00:48,480 --> 00:00:53,780
+stirs you up. Under your middle finger there's a light sensor that follows your pulse.
+
+13
+00:00:54,220 --> 00:00:59,900
+Then you look up. Thin fibres that carry light run through the cloth above your head,
+
+14
+00:00:59,900 --> 00:01:05,220
+and they glow. Every twenty seconds, a computer checks your skin signal.
+
+15
+00:01:05,360 --> 00:01:10,460
+If there's more going on than before, the umbrella turns red and flashes quickly.
+
+16
+00:01:10,600 --> 00:01:14,520
+If there's less, it turns blue and flashes slowly.
+
+17
+00:01:14,800 --> 00:01:19,120
+So, roughly, the umbrella shows you how stirred up you are.
+
+18
+00:01:20,220 --> 00:01:25,540
+Why would you want that? It's hard to notice your own feelings while you're having them.
+
+19
+00:01:26,119 --> 00:01:30,820
+People who meditate practise it, for example by paying attention to their breath.
+
+20
+00:01:31,140 --> 00:01:36,660
+We were after something similar: take a signal from inside the body, and show it on
+
+21
+00:01:36,660 --> 00:01:39,480
+the outside, so that you have a moment to look at it.
+
+22
+00:01:39,640 --> 00:01:44,800
+And an umbrella is already in your hand on exactly the kind of evening when you may
+
+23
+00:01:44,800 --> 00:01:50,560
+not feel great. Before anyone went out in the rain, there were two tests indoors.
+
+24
+00:01:50,560 --> 00:01:56,540
+In the first one, eight people held the handle and listened to sudden scary noises,
+
+25
+00:01:56,540 --> 00:01:58,900
+to check that it would pick up the fright.
+
+26
+00:01:59,420 --> 00:02:04,160
+In the second, eighteen people held the umbrella while it glowed in plain blue,
+
+27
+00:02:04,160 --> 00:02:10,320
+and in plain red. Most of them connected red with stress and blue with being relaxed.
+
+28
+00:02:10,800 --> 00:02:12,220
+One man felt the opposite.
+
+29
+00:02:12,560 --> 00:02:17,580
+When he was young, in New Zealand, he was afraid of taking the rubbish out at night,
+
+30
+00:02:17,720 --> 00:02:20,460
+across a dark road with a blue street light.
+
+31
+00:02:21,060 --> 00:02:23,580
+Red reminded him of the bars in Tokyo.
+
+32
+00:02:24,080 --> 00:02:29,380
+Then came the rain. Twenty-one people walked with the umbrella four times.
+
+33
+00:02:29,700 --> 00:02:33,300
+Once it stayed dark. Once the lights were random.
+
+34
+00:02:33,740 --> 00:02:36,600
+Once they followed the person, as I've described.
+
+35
+00:02:36,840 --> 00:02:38,700
+The paper calls that the mirror.
+
+36
+00:02:38,900 --> 00:02:45,220
+And once the speed was turned around, so that red flashed slowly and blue flashed quickly.
+
+37
+00:02:45,620 --> 00:02:49,600
+Before and after each walk, people rated how they felt.
+
+38
+00:02:50,040 --> 00:02:53,480
+How stirred up are you? How pleasant is it?
+
+39
+00:02:53,700 --> 00:02:56,280
+And how much do you feel in control?
+
+40
+00:02:56,840 --> 00:03:03,460
+Your turn. When the umbrella mirrors you, do you calm down, or does it wind you up?
+
+41
+00:03:03,800 --> 00:03:06,440
+And does the walk get any nicer?
+
+42
+00:03:09,640 --> 00:03:16,120
+It winds you up. After five minutes under the dark umbrella, people felt calmer than
+
+43
+00:03:16,120 --> 00:03:18,980
+before, by about one point on the scale.
+
+44
+00:03:19,600 --> 00:03:24,240
+After five minutes with the mirror, they were about one point more stirred up.
+
+45
+00:03:24,520 --> 00:03:27,800
+With the speed turned around, that didn't happen.
+
+46
+00:03:28,200 --> 00:03:30,240
+There, the rating hardly moved.
+
+47
+00:03:30,520 --> 00:03:35,760
+The random lights landed in between, and the gap between them and the mirror could be
+
+48
+00:03:35,760 --> 00:03:40,380
+chance. So some of this may simply come from having lights above your head.
+
+49
+00:03:40,760 --> 00:03:47,080
+And was it nicer? On how pleasant people felt, the four umbrellas came out much the
+
+50
+00:03:47,080 --> 00:03:49,880
+same. Any differences there could be chance.
+
+51
+00:03:50,360 --> 00:03:52,820
+The third rating was about control.
+
+52
+00:03:53,320 --> 00:03:58,060
+After walking with the dark umbrella, people felt more in control than before,
+
+53
+00:03:58,300 --> 00:04:02,980
+by almost two points. With the mirror, that gain was nearly gone.
+
+54
+00:04:03,220 --> 00:04:08,620
+So an umbrella that shows you your own signals didn't make people feel more in charge
+
+55
+00:04:08,620 --> 00:04:11,260
+of themselves, at least not in five minutes.
+
+56
+00:04:12,820 --> 00:04:15,720
+Did they notice that it was really about them?
+
+57
+00:04:16,480 --> 00:04:20,579
+They'd been told that there were sensors in the handle, but they had to work out the
+
+58
+00:04:20,579 --> 00:04:26,020
+rest. With the random lights, sixteen of the twenty-one said that this had nothing to
+
+59
+00:04:26,020 --> 00:04:31,460
+do with their feelings. With the mirror, fourteen said it showed part of what they felt.
+
+60
+00:04:31,860 --> 00:04:34,480
+Another six said something else about the mirror.
+
+61
+00:04:34,620 --> 00:04:38,120
+They felt influenced by it, more than represented.
+
+62
+00:04:38,720 --> 00:04:43,500
+And one of the twenty-one described the mirror like this: "I felt like the umbrella
+
+63
+00:04:43,500 --> 00:04:46,140
+knew the energy flowing inside of me."
+
+64
+00:04:46,360 --> 00:04:50,440
+They had changed the lights, and then the lights changed them again.
+
+65
+00:04:50,940 --> 00:04:53,360
+They said it felt a bit like a spiral.
+
+66
+00:04:54,240 --> 00:04:56,360
+Now for what we can't tell you.
+
+67
+00:04:56,620 --> 00:05:02,240
+This was one short walk per setting, with twenty-one people between twenty-one and forty.
+
+68
+00:05:02,620 --> 00:05:07,720
+The paper doesn't follow anyone over weeks, so we don't know what happens when the umbrella
+
+69
+00:05:07,720 --> 00:05:13,200
+is no longer new. Skin sensors are also sensitive to movement, and some of the skin
+
+70
+00:05:13,200 --> 00:05:15,480
+recordings from the walks couldn't be used.
+
+71
+00:05:15,700 --> 00:05:18,660
+And I've only told you what people said about themselves.
+
+72
+00:05:19,220 --> 00:05:21,520
+The heart and skin measurements are in the paper.
+
+73
+00:05:21,980 --> 00:05:23,860
+Then there's the matter of colours.
+
+74
+00:05:24,240 --> 00:05:29,180
+We chose red for excited and blue for calm, and that suited most people.
+
+75
+00:05:29,580 --> 00:05:31,900
+It didn't suit the man with the rubbish bins.
+
+76
+00:05:32,280 --> 00:05:37,440
+So if you ever build something that shows people their own feelings, be ready for it
+
+77
+00:05:37,440 --> 00:05:39,220
+to change those feelings, too.
+
+78
+00:05:39,660 --> 00:05:42,360
+Decide first which way you'd like them to go.
+
+79
+00:05:42,580 --> 00:05:46,800
+In this study, turning the flashing around was enough to make a difference.
+
+80
+00:05:47,160 --> 00:05:52,900
+You can read all of it in "Affective Umbrella", by Kanyu Chen, who led the work,
+
+81
+00:05:53,260 --> 00:05:58,640
+and seven co-authors, from Keio University in Japan and Goldsmiths in London.
+
+82
+00:05:58,940 --> 00:06:04,340
+It was presented in Glasgow in twenty twenty-three, at the Augmented Humans conference.
+
+83
+00:06:04,680 --> 00:06:06,320
+I've put the link in the notes.
+
+84
+00:06:06,600 --> 00:06:07,600
+Thanks for listening.
+

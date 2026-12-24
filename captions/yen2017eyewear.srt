@@ -1,0 +1,324 @@
+1
+00:00:00,000 --> 00:00:05,260
+Can an electric current make you smile, and would you feel any happier for it?
+
+2
+00:00:05,500 --> 00:00:10,700
+I'm Kai Kunze, or rather, you're hearing an AI copy of my voice.
+
+3
+00:00:10,900 --> 00:00:14,240
+This is a paper I worked on, in about six minutes.
+
+4
+00:00:14,760 --> 00:00:17,120
+Picture a busy room at a conference.
+
+5
+00:00:17,460 --> 00:00:21,700
+There's a student competition going on, and you've stopped at one of the tables.
+
+6
+00:00:22,200 --> 00:00:26,340
+Somebody asks if they can stick four round pads on your face.
+
+7
+00:00:26,560 --> 00:00:31,700
+On each side, one goes high on the cheek, and one further back, near the ear.
+
+8
+00:00:31,900 --> 00:00:37,320
+They're about three centimetres across, and each has a thin cable hanging down from
+
+9
+00:00:37,320 --> 00:00:43,380
+it. Then you get a virtual reality headset, so all you can see is what's on the screen
+
+10
+00:00:43,380 --> 00:00:46,180
+in front of your eyes. A video starts.
+
+11
+00:00:46,520 --> 00:00:48,680
+It shows a face that's smiling.
+
+12
+00:00:48,920 --> 00:00:52,700
+And while you watch, something pulls at your own cheeks.
+
+13
+00:00:53,020 --> 00:00:57,260
+The pads belong to a method called electric muscle stimulation.
+
+14
+00:00:57,260 --> 00:01:02,680
+Normally your brain sends a signal down a nerve, and the muscle tightens.
+
+15
+00:01:02,980 --> 00:01:07,500
+Here, a small box sends the signal instead, through the skin.
+
+16
+00:01:08,000 --> 00:01:13,280
+The pads sit over two branches of the nerve that moves your face, the ones that go to
+
+17
+00:01:13,280 --> 00:01:18,480
+the cheek. If they're in the right place, the corners of your mouth should go up without
+
+18
+00:01:18,480 --> 00:01:24,500
+you doing anything. Now, why would anybody build this?
+
+19
+00:01:24,500 --> 00:01:29,260
+There's an old idea in psychology, called the James-Lange theory.
+
+20
+00:01:29,600 --> 00:01:33,720
+It says that the body can come first, and the feeling follows.
+
+21
+00:01:34,120 --> 00:01:36,760
+You don't only smile because you're happy.
+
+22
+00:01:36,960 --> 00:01:40,140
+You may also feel happier because you're smiling.
+
+23
+00:01:40,620 --> 00:01:45,940
+If that's right, then a device that makes you smile more during the day might lift your
+
+24
+00:01:45,940 --> 00:01:50,140
+mood a little. Other people had tried to get at this in a different way.
+
+25
+00:01:50,660 --> 00:01:56,840
+Two researchers, Tsujita and Rekimoto, built household devices that want a smile from
+
+26
+00:01:56,840 --> 00:01:58,560
+you before they do their job.
+
+27
+00:01:58,760 --> 00:02:02,740
+To turn off the alarm clock in the morning, you had to smile at it.
+
+28
+00:02:03,140 --> 00:02:06,700
+That's still your own smile, though, even if you're not in the mood.
+
+29
+00:02:06,940 --> 00:02:10,919
+We wanted to see what happens when the smile comes from outside.
+
+30
+00:02:11,420 --> 00:02:14,380
+The plan for the competition was a game for two.
+
+31
+00:02:14,380 --> 00:02:20,820
+One player wears the pads and the headset, and gets a smirk, a smile, or a big smile.
+
+32
+00:02:21,060 --> 00:02:24,420
+The other player has to guess which of the three it is.
+
+33
+00:02:24,680 --> 00:02:26,420
+It didn't work out that way.
+
+34
+00:02:26,980 --> 00:02:31,640
+Finding the right spot on a face takes time, and there were only one or two minutes
+
+35
+00:02:31,640 --> 00:02:34,480
+for each visitor. So the game was dropped.
+
+36
+00:02:35,140 --> 00:02:41,000
+Instead, everybody watched three videos of faces, from a light smile up to laughing,
+
+37
+00:02:41,220 --> 00:02:44,420
+and each video came with its own strength of current.
+
+38
+00:02:44,860 --> 00:02:46,920
+Twenty-three people tried it.
+
+39
+00:02:47,160 --> 00:02:52,740
+So have a guess. In how many of them did the current produce a proper smile,
+
+40
+00:02:52,740 --> 00:02:54,840
+in three different strengths?
+
+41
+00:02:58,040 --> 00:03:01,080
+In eight. About one in three.
+
+42
+00:03:01,440 --> 00:03:06,340
+With fourteen others, the right muscles moved, but it was more of a twitch.
+
+43
+00:03:06,660 --> 00:03:09,640
+You could see that something was happening in the cheeks.
+
+44
+00:03:09,940 --> 00:03:12,980
+You couldn't tell the small smile from the big one.
+
+45
+00:03:13,200 --> 00:03:16,380
+And with one person, nothing happened at all.
+
+46
+00:03:17,000 --> 00:03:19,540
+People's comments went in both directions.
+
+47
+00:03:20,120 --> 00:03:24,000
+One said that with this system, it was easier for them to smile.
+
+48
+00:03:24,500 --> 00:03:26,100
+Another one called it tricky.
+
+49
+00:03:26,520 --> 00:03:31,480
+They did feel that they were smiling more when the muscles moved, but the stimulation
+
+50
+00:03:31,480 --> 00:03:33,600
+also made them feel uneasy.
+
+51
+00:03:34,380 --> 00:03:38,240
+And then there's a third comment, and it points at a real difficulty.
+
+52
+00:03:38,580 --> 00:03:42,920
+This person said it was hard to tell what had made them smile.
+
+53
+00:03:43,300 --> 00:03:48,840
+Was it the current? Or was it the whole idea of having your face switched on by a machine,
+
+54
+00:03:49,060 --> 00:03:50,880
+which is quite funny in itself?
+
+55
+00:03:52,380 --> 00:03:55,280
+So what about the second half of my question?
+
+56
+00:03:55,540 --> 00:03:59,880
+Did anybody get happier? The paper doesn't answer that.
+
+57
+00:03:59,880 --> 00:04:05,080
+It has the word happiness in the title, with a question mark, and the question mark
+
+58
+00:04:05,080 --> 00:04:08,220
+stays. We didn't measure anyone's mood.
+
+59
+00:04:08,600 --> 00:04:14,420
+The paper describes that as the next step: first short experiments under controlled
+
+60
+00:04:14,420 --> 00:04:19,899
+conditions, the way psychologists do them, and only then longer ones in daily life.
+
+61
+00:04:20,480 --> 00:04:24,320
+It also doesn't tell you how the smiles would have looked with more time.
+
+62
+00:04:24,580 --> 00:04:29,660
+We found afterwards that about five minutes for placing the pads already helped.
+
+63
+00:04:29,880 --> 00:04:34,840
+So the eight out of twenty-three belong to a quick try at a busy event.
+
+64
+00:04:35,080 --> 00:04:38,040
+With a patient setup, the number might be different.
+
+65
+00:04:38,720 --> 00:04:41,020
+There was a practical snag as well.
+
+66
+00:04:41,220 --> 00:04:44,420
+The aim is to hide all this in a pair of glasses.
+
+67
+00:04:45,240 --> 00:04:50,420
+After the competition, we found another position for the second pad, on the lower cheek,
+
+68
+00:04:50,640 --> 00:04:54,400
+under the mouth. It seemed to be more reliable when you're in a hurry.
+
+69
+00:04:54,640 --> 00:04:57,120
+But glasses don't reach down there.
+
+70
+00:04:57,120 --> 00:05:02,200
+So we stayed with the spots near the cheekbones, because they fit better into a pair
+
+71
+00:05:02,200 --> 00:05:07,520
+of glasses. For now, the smart glasses in the paper are only sketches.
+
+72
+00:05:07,940 --> 00:05:13,960
+If you remember one thing from this, let it be how much work there is in the first step.
+
+73
+00:05:14,400 --> 00:05:19,580
+Before you can ask whether a borrowed smile makes people happy, you have to produce
+
+74
+00:05:19,580 --> 00:05:21,960
+one reliably, on different faces.
+
+75
+00:05:22,480 --> 00:05:25,700
+In this first round, that worked for eight people.
+
+76
+00:05:25,700 --> 00:05:30,060
+The paper is called "Eyewear to Make Me Smile".
+
+77
+00:05:30,780 --> 00:05:37,020
+Lai Yen-Chin led the work, with YuanLing Feng, Junichi Shimizu, Takuro Nakao and me,
+
+78
+00:05:37,020 --> 00:05:39,620
+at Keio University in Yokohama.
+
+79
+00:05:39,900 --> 00:05:45,720
+It's a short work-in-progress paper from twenty seventeen, from the conference on Tangible,
+
+80
+00:05:45,920 --> 00:05:47,920
+Embedded and Embodied Interaction.
+
+81
+00:05:48,140 --> 00:05:51,020
+The link is in the notes. Thanks for listening.
+

@@ -1,0 +1,344 @@
+1
+00:00:00,000 --> 00:00:03,820
+Could somebody tell what you're reading, just by watching your eyes?
+
+2
+00:00:04,040 --> 00:00:06,500
+Not the page, only the eyes.
+
+3
+00:00:07,000 --> 00:00:11,620
+I'm Kai Kunze, this is one of my papers, and it takes about five minutes.
+
+4
+00:00:11,920 --> 00:00:14,840
+You're listening to an AI copy of my voice.
+
+5
+00:00:15,260 --> 00:00:17,420
+Imagine you've agreed to read for us.
+
+6
+00:00:17,580 --> 00:00:22,480
+You get a pair of glasses that record where you're looking, and a laptop stores the
+
+7
+00:00:22,480 --> 00:00:26,340
+data. Then we hand you a novel, and send you to a coffee shop.
+
+8
+00:00:26,640 --> 00:00:29,680
+Sit however you like. Hold the book however you like.
+
+9
+00:00:30,000 --> 00:00:33,840
+Just read, the way you always do, for ten minutes or a bit more.
+
+10
+00:00:34,220 --> 00:00:38,780
+After that come a manga, which is a Japanese comic, a fashion magazine,
+
+11
+00:00:39,080 --> 00:00:40,820
+a newspaper and a textbook.
+
+12
+00:00:41,080 --> 00:00:42,920
+And the place changes as well.
+
+13
+00:00:43,120 --> 00:00:46,800
+There's an office, a library, a lecture hall, and a home.
+
+14
+00:00:47,360 --> 00:00:50,280
+Eight people did this, four women and four men.
+
+15
+00:00:50,600 --> 00:00:53,800
+All of them were Japanese, and so was everything they read.
+
+16
+00:00:54,160 --> 00:00:57,720
+That matters, because Japanese can be written in two directions.
+
+17
+00:00:58,199 --> 00:01:02,380
+The novels ran from top to bottom, in columns, starting on the right.
+
+18
+00:01:02,620 --> 00:01:05,600
+The textbook ran from left to right, like English.
+
+19
+00:01:06,240 --> 00:01:09,100
+Newspapers, magazines and comics mix the two.
+
+20
+00:01:10,540 --> 00:01:14,020
+When you read, your eyes don't slide along the line.
+
+21
+00:01:14,220 --> 00:01:16,680
+They stop, jump, and stop again.
+
+22
+00:01:16,960 --> 00:01:21,320
+If you draw those stops and jumps on paper, you get a sort of scribble.
+
+23
+00:01:21,620 --> 00:01:25,260
+For one of the novels, it's a row of tall, narrow zigzags.
+
+24
+00:01:25,260 --> 00:01:28,880
+For the textbook, it's flat lines, one below the other.
+
+25
+00:01:29,060 --> 00:01:31,060
+For the manga, it's a tangle.
+
+26
+00:01:31,440 --> 00:01:34,160
+The program we wrote never got to see the page.
+
+27
+00:01:34,320 --> 00:01:39,640
+It only got the jumps. It counted how many went up, down, left and right.
+
+28
+00:01:39,820 --> 00:01:44,380
+It checked how far the eyes travelled, and which way they drifted over time.
+
+29
+00:01:44,740 --> 00:01:47,340
+From that, it had to choose one of the five.
+
+30
+00:01:48,000 --> 00:01:53,060
+Why would you want this? Many people count their steps, and it gets them moving.
+
+31
+00:01:53,060 --> 00:01:56,360
+We wondered if something similar could work for the mind.
+
+32
+00:01:56,360 --> 00:01:59,200
+A reading log, which fills itself in.
+
+33
+00:01:59,380 --> 00:02:04,560
+How often you read a newspaper, or a textbook, says something about your interests and
+
+34
+00:02:04,560 --> 00:02:09,139
+your skills. If you read on a screen, the computer knows what it's showing you.
+
+35
+00:02:09,419 --> 00:02:11,500
+With paper, nobody keeps track.
+
+36
+00:02:11,820 --> 00:02:17,220
+Now the guess. The program has practised with seven people, and you're number eight.
+
+37
+00:02:17,480 --> 00:02:19,580
+It has never seen your eyes before.
+
+38
+00:02:19,580 --> 00:02:24,180
+It gets about one minute of your reading, and there are five things it could be.
+
+39
+00:02:24,380 --> 00:02:28,360
+How often is it right? And which of the five gives it the most trouble?
+
+40
+00:02:31,740 --> 00:02:34,820
+It was right about three times out of four.
+
+41
+00:02:35,840 --> 00:02:41,080
+Seventy-four percent. The novel and the textbook were easy, with almost nine out of
+
+42
+00:02:41,080 --> 00:02:46,800
+ten. That makes sense, because you read them line by line, and the lines run in different
+
+43
+00:02:46,800 --> 00:02:50,680
+directions. The hard one was the fashion magazine.
+
+44
+00:02:51,000 --> 00:02:53,840
+There, it was right less than half of the time.
+
+45
+00:02:54,420 --> 00:02:56,400
+Quite often, it said textbook.
+
+46
+00:02:56,900 --> 00:03:00,060
+It seems that this was only a problem with the men.
+
+47
+00:03:00,340 --> 00:03:04,080
+They ran down the text quickly, and rarely looked at the pictures.
+
+48
+00:03:04,420 --> 00:03:09,740
+The paper offers a possible reason: maybe they weren't that interested in what was in
+
+49
+00:03:09,740 --> 00:03:11,420
+it. That's a guess, though.
+
+50
+00:03:11,760 --> 00:03:15,480
+What the mistake does show is what the program looks at.
+
+51
+00:03:15,480 --> 00:03:17,800
+It doesn't recognise the magazine.
+
+52
+00:03:18,000 --> 00:03:23,400
+It recognises a way of reading, and you can read a magazine as if it were something
+
+53
+00:03:23,400 --> 00:03:26,940
+else. If you give it more time, it gets better.
+
+54
+00:03:27,240 --> 00:03:32,620
+With the whole ten minutes, and a vote over all the pieces, it got thirty-six out of
+
+55
+00:03:32,620 --> 00:03:36,900
+forty right. And if it was allowed to practise with your own eyes first,
+
+56
+00:03:37,160 --> 00:03:39,720
+it was right ninety-nine percent of the time.
+
+57
+00:03:40,340 --> 00:03:44,240
+One reader's magazine looked like everybody else's textbook.
+
+58
+00:03:44,240 --> 00:03:49,020
+But next to that reader's own textbook, you could still tell them apart.
+
+59
+00:03:50,940 --> 00:03:53,580
+So could you use this at home tomorrow?
+
+60
+00:03:54,060 --> 00:03:55,780
+Not from what we have here.
+
+61
+00:03:56,020 --> 00:04:00,360
+There were eight readers, between twenty-one and thirty-two years old.
+
+62
+00:04:00,560 --> 00:04:06,080
+There was only one manga and one textbook, so we can't say much about other comics or
+
+63
+00:04:06,080 --> 00:04:10,240
+other schoolbooks. The program always had to pick one of the five.
+
+64
+00:04:10,739 --> 00:04:14,760
+We didn't test what it does with a cookbook, or a letter from the tax office.
+
+65
+00:04:15,120 --> 00:04:17,180
+And then there's the question of English.
+
+66
+00:04:17,519 --> 00:04:22,540
+A lot of the information came from the direction of the text, and in English almost
+
+67
+00:04:22,540 --> 00:04:24,220
+everything runs the same way.
+
+68
+00:04:24,520 --> 00:04:30,580
+We did one quick test. Three more people read a scientific paper, which has two columns,
+
+69
+00:04:30,780 --> 00:04:33,520
+and the program learned that as a sixth kind.
+
+70
+00:04:33,820 --> 00:04:37,300
+When it knew the reader, it stayed at ninety-nine percent.
+
+71
+00:04:37,300 --> 00:04:40,640
+That's a hint that the layout may be enough.
+
+72
+00:04:41,230 --> 00:04:46,260
+The paper says more experiments are needed for languages like English, and that's where
+
+73
+00:04:46,260 --> 00:04:49,240
+it stops. There's also a nice side to it.
+
+74
+00:04:49,440 --> 00:04:54,060
+A camera that films your page also films everything else in front of you,
+
+75
+00:04:54,120 --> 00:04:57,640
+and the paper names privacy as one of the problems with that.
+
+76
+00:04:58,060 --> 00:05:00,160
+This method doesn't need the picture.
+
+77
+00:05:00,420 --> 00:05:05,920
+On the other hand, it also means that your eye movements alone say something about what's
+
+78
+00:05:05,920 --> 00:05:11,260
+in your hands. The next time you're reading on paper, try to catch your own eyes at
+
+79
+00:05:11,260 --> 00:05:17,600
+it. A novel and a magazine are different work for them, and in this study a single minute
+
+80
+00:05:17,600 --> 00:05:19,220
+was often enough to see it.
+
+81
+00:05:19,440 --> 00:05:26,260
+I wrote this paper with Yuzuko Utsumi, Yuki Shiga and Koichi Kise, at Osaka Prefecture
+
+82
+00:05:26,260 --> 00:05:32,060
+University, and Andreas Bulling, at the Max Planck Institute for Informatics in Germany.
+
+83
+00:05:32,380 --> 00:05:37,240
+It's called "I know what you are reading", and it was published in twenty thirteen,
+
+84
+00:05:37,240 --> 00:05:40,980
+at the International Symposium on Wearable Computers.
+
+85
+00:05:41,100 --> 00:05:42,520
+You'll find it in the notes.
+
+86
+00:05:42,760 --> 00:05:43,800
+Thanks for listening.
+

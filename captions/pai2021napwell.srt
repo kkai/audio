@@ -1,0 +1,340 @@
+1
+00:00:00,000 --> 00:00:03,700
+Could you fall asleep with a virtual reality headset on your face?
+
+2
+00:00:04,120 --> 00:00:06,520
+This is an AI copy of my voice.
+
+3
+00:00:06,780 --> 00:00:11,900
+The real one belongs to me, Kai Kunze, and I worked on the paper you're about to hear
+
+4
+00:00:11,900 --> 00:00:14,100
+about. It takes about six minutes.
+
+5
+00:00:15,100 --> 00:00:17,880
+It's the middle of the day, and you're in an office.
+
+6
+00:00:18,240 --> 00:00:23,160
+The light is on. There's a big chair, tilted back, and you're allowed to use it.
+
+7
+00:00:23,500 --> 00:00:25,920
+You have up to one hour for a nap.
+
+8
+00:00:26,440 --> 00:00:28,300
+There's one small job, though.
+
+9
+00:00:28,740 --> 00:00:33,300
+A phone is strapped to your hand, and you keep tapping on the screen with your finger,
+
+10
+00:00:33,460 --> 00:00:37,000
+at your own speed. That's how we find out when you're gone.
+
+11
+00:00:37,340 --> 00:00:40,240
+When you get drowsy, the taps slow down.
+
+12
+00:00:40,740 --> 00:00:44,320
+When there hasn't been a tap for five minutes, you count as asleep.
+
+13
+00:00:44,980 --> 00:00:46,940
+Nobody sits next to you and watches.
+
+14
+00:00:47,300 --> 00:00:51,860
+The taps are sent to another device, so we can follow them from outside the room.
+
+15
+00:00:52,460 --> 00:00:57,100
+You come back on four different days, and each time the nap is a bit different.
+
+16
+00:00:57,639 --> 00:00:59,960
+Once, you just lie there with nothing on.
+
+17
+00:01:00,460 --> 00:01:02,160
+Once, you get a sleeping mask.
+
+18
+00:01:02,460 --> 00:01:06,800
+And twice, you get a light headset made of soft fabric, and headphones.
+
+19
+00:01:07,360 --> 00:01:11,620
+On one of those two days, the headset shows you the room you're already in.
+
+20
+00:01:11,780 --> 00:01:13,940
+The same office, only as a video.
+
+21
+00:01:14,460 --> 00:01:17,260
+On the other, you can choose where you'd like to be.
+
+22
+00:01:17,700 --> 00:01:23,120
+There's a beach, a wooden lodge in the forest, a hotel room, a place up in the clouds.
+
+23
+00:01:23,520 --> 00:01:28,980
+Or it's your own bedroom. If you want that one, we lend you a camera that films in all
+
+24
+00:01:28,980 --> 00:01:32,360
+directions, and you record it at home, with its sounds.
+
+25
+00:01:34,020 --> 00:01:36,020
+That list came from a survey.
+
+26
+00:01:37,200 --> 00:01:40,760
+A hundred and fifty-seven people told us where they could fall asleep more quickly.
+
+27
+00:01:41,220 --> 00:01:44,480
+Almost three quarters said: in my own room.
+
+28
+00:01:44,800 --> 00:01:48,620
+But why put a screen in front of somebody who's supposed to be sleeping?
+
+29
+00:01:48,980 --> 00:01:52,180
+A nap can make you more alert, and lift your mood.
+
+30
+00:01:52,600 --> 00:01:57,180
+The trouble is the place. It's hard to nap at work, or at an airport.
+
+31
+00:01:57,640 --> 00:02:00,480
+Many of us try to imagine that we're somewhere else.
+
+32
+00:02:00,800 --> 00:02:05,280
+There's research showing that this can help people with insomnia, because a picture
+
+33
+00:02:05,280 --> 00:02:07,680
+in your head leaves less room for worries.
+
+34
+00:02:08,000 --> 00:02:10,199
+A headset could supply the picture.
+
+35
+00:02:11,260 --> 00:02:14,300
+Twenty people took part, all of them in their twenties.
+
+36
+00:02:14,660 --> 00:02:18,840
+With nothing on, eight of the twenty managed to fall asleep within the hour.
+
+37
+00:02:19,100 --> 00:02:21,060
+So here's what I'd like you to guess.
+
+38
+00:02:21,280 --> 00:02:23,720
+How many fell asleep with the headset?
+
+39
+00:02:23,720 --> 00:02:28,280
+And which was better, the place they had chosen, or the plain old office?
+
+40
+00:02:31,800 --> 00:02:38,160
+Seventeen out of twenty. And it was seventeen for both, the chosen place and the office.
+
+41
+00:02:38,500 --> 00:02:40,340
+They also got there faster.
+
+42
+00:02:40,700 --> 00:02:44,420
+With nothing on, it took about forty-three minutes on average.
+
+43
+00:02:44,600 --> 00:02:46,900
+With the headset, it was around twenty.
+
+44
+00:02:47,220 --> 00:02:51,620
+If somebody didn't fall asleep at all, that was counted as the full hour,
+
+45
+00:02:51,620 --> 00:02:54,900
+so these averages include the people who just lay there.
+
+46
+00:02:55,200 --> 00:03:00,420
+The office on the screen came out at eighteen minutes, and the favourite place at twenty.
+
+47
+00:03:00,860 --> 00:03:03,620
+That's a small gap, and it could be chance.
+
+48
+00:03:03,880 --> 00:03:08,420
+We had also expected that people who picked their own bedroom would drop off faster
+
+49
+00:03:08,420 --> 00:03:10,780
+than the others. We didn't find that either.
+
+50
+00:03:11,600 --> 00:03:14,760
+And the sleeping mask? It was somewhere in the middle.
+
+51
+00:03:15,160 --> 00:03:19,640
+Thirteen people fell asleep with it, and it took thirty-three minutes on average.
+
+52
+00:03:19,640 --> 00:03:24,060
+That looks slower than the headset, and faster than nothing at all.
+
+53
+00:03:24,240 --> 00:03:26,780
+But both of those differences could be chance.
+
+54
+00:03:27,180 --> 00:03:31,380
+So the paper can say that the headset beat having nothing at all.
+
+55
+00:03:31,520 --> 00:03:34,880
+It can't say that it beats a mask you can put in your pocket.
+
+56
+00:03:35,560 --> 00:03:37,800
+One person gave a hint about why.
+
+57
+00:03:38,200 --> 00:03:43,200
+The headset felt a bit like a sleeping mask, they said, so they mostly kept their eyes
+
+58
+00:03:43,200 --> 00:03:47,800
+closed. And when the picture is the same room you're lying in, there's nothing new to
+
+59
+00:03:47,800 --> 00:03:52,740
+look at. Three people did say that the scenery helped them imagine being there.
+
+60
+00:03:52,920 --> 00:03:56,580
+And two said it was the background sound that let them sleep longer.
+
+61
+00:03:56,960 --> 00:03:58,660
+That leaves an open question.
+
+62
+00:03:59,020 --> 00:04:03,720
+The headset blocks the light, it shows a picture, and it comes with sound.
+
+63
+00:04:03,940 --> 00:04:06,140
+The mask only blocks the light.
+
+64
+00:04:06,420 --> 00:04:11,520
+The study compared whole devices, the way you'd use them, so it can't tell you which
+
+65
+00:04:11,520 --> 00:04:14,860
+part does the work. There are other things it leaves open.
+
+66
+00:04:15,260 --> 00:04:19,459
+These were naps in an office, and nobody was tested through a whole night.
+
+67
+00:04:19,740 --> 00:04:23,340
+People came rested, after at least seven hours of sleep.
+
+68
+00:04:23,560 --> 00:04:27,800
+It was a young group. Falling asleep was measured with a tapping finger,
+
+69
+00:04:27,800 --> 00:04:31,640
+and not in a sleep lab. And comfort is a real issue.
+
+70
+00:04:32,080 --> 00:04:37,040
+One person found the headset heavy, and three loosened the strap because the sensors
+
+71
+00:04:37,040 --> 00:04:40,680
+pressed on their face. Those sensors were there for a reason.
+
+72
+00:04:40,680 --> 00:04:45,680
+They pick up eye movements, so that one day the headset could notice by itself that
+
+73
+00:04:45,680 --> 00:04:47,820
+you're asleep, and switch the picture off.
+
+74
+00:04:48,020 --> 00:04:52,500
+In our tests, a program got that right about seventy percent of the time.
+
+75
+00:04:52,780 --> 00:04:56,520
+That's a start, but you'd want better before you throw away the tapping.
+
+76
+00:04:57,220 --> 00:04:59,180
+I'd take away something quite modest.
+
+77
+00:04:59,700 --> 00:05:04,520
+In a bright office, more people fell asleep with a headset on than with nothing at all,
+
+78
+00:05:04,700 --> 00:05:06,040
+and they got there sooner.
+
+79
+00:05:06,240 --> 00:05:08,300
+A dream beach wasn't needed for that.
+
+80
+00:05:08,300 --> 00:05:11,020
+The same boring office did the job.
+
+81
+00:05:11,300 --> 00:05:17,520
+The paper is called "NapWell", and it was led by Yun Suen Pai at Keio University,
+
+82
+00:05:17,950 --> 00:05:21,640
+with colleagues in Korea, the United States and New Zealand.
+
+83
+00:05:21,900 --> 00:05:27,600
+It was published in twenty twenty-one, in a journal that's simply called Virtual Reality.
+
+84
+00:05:27,900 --> 00:05:30,560
+If you want to read it, there's a link in the notes.
+
+85
+00:05:30,860 --> 00:05:33,580
+Thanks for listening, and sleep well.
+

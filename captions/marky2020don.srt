@@ -1,0 +1,348 @@
+1
+00:00:00,000 --> 00:00:03,580
+You're visiting a friend, and there's a smart speaker on the shelf.
+
+2
+00:00:03,900 --> 00:00:07,540
+Is it listening to you, and what could you do about it?
+
+3
+00:00:07,880 --> 00:00:12,780
+I'm Kai Kunze, and this is a paper I worked on, in a bit more than five minutes.
+
+4
+00:00:13,080 --> 00:00:16,000
+The voice you hear is an AI copy of mine.
+
+5
+00:00:16,360 --> 00:00:19,480
+We interviewed forty-two people about homes like that.
+
+6
+00:00:19,740 --> 00:00:21,660
+Let me put you in one of the interviews.
+
+7
+00:00:21,960 --> 00:00:24,680
+We've told you that it's about smart devices.
+
+8
+00:00:25,040 --> 00:00:30,020
+We haven't told you that it's really about privacy, because then you'd be thinking about
+
+9
+00:00:30,020 --> 00:00:34,080
+it from the start. There are two groups, and you're in the first one.
+
+10
+00:00:34,220 --> 00:00:38,820
+You own the place. In front of you is a board with the rooms of your home,
+
+11
+00:00:38,820 --> 00:00:41,740
+and a stack of cards. A smart speaker.
+
+12
+00:00:42,100 --> 00:00:44,800
+A TV. A mirror with a screen in it.
+
+13
+00:00:45,180 --> 00:00:47,060
+Light bulbs. A control panel.
+
+14
+00:00:47,520 --> 00:00:51,100
+Pin them up wherever you'd like to have them, and tell us what you're thinking while
+
+15
+00:00:51,100 --> 00:00:54,960
+you do it. After that, you decide what each of them may show.
+
+16
+00:00:55,280 --> 00:00:57,880
+Your calendar, your messages, the news.
+
+17
+00:00:59,180 --> 00:01:01,440
+The second group gets the other side.
+
+18
+00:01:01,700 --> 00:01:06,420
+They think about the same kind of home as somebody who comes to visit, or who lives
+
+19
+00:01:06,420 --> 00:01:07,860
+there but didn't set it up.
+
+20
+00:01:08,060 --> 00:01:09,780
+What's good about it for you?
+
+21
+00:01:09,940 --> 00:01:13,380
+What isn't? And would you do anything to protect yourself?
+
+22
+00:01:13,760 --> 00:01:17,560
+We wanted both sides, because it can go wrong in both directions.
+
+23
+00:01:17,900 --> 00:01:20,900
+The guest says something, and a device picks it up.
+
+24
+00:01:21,160 --> 00:01:24,220
+Or the device says something, and the guest picks it up.
+
+25
+00:01:24,220 --> 00:01:29,340
+Imagine your speaker reminds you out loud to check your email for your medical results,
+
+26
+00:01:29,340 --> 00:01:31,480
+while your visitors are sitting on the sofa.
+
+27
+00:01:31,720 --> 00:01:33,680
+So here are two things to guess.
+
+28
+00:01:34,140 --> 00:01:36,420
+Twenty-one people pinned up their devices.
+
+29
+00:01:36,660 --> 00:01:39,920
+How many of them thought about privacy while they did it?
+
+30
+00:01:40,080 --> 00:01:44,700
+And the guests: what do you think they'd do about a speaker that might be recording
+
+31
+00:01:44,700 --> 00:01:50,020
+them? Let's start with the owners.
+
+32
+00:01:50,740 --> 00:01:55,560
+Fifteen of the twenty-one didn't think about privacy when they chose a place.
+
+33
+00:01:55,760 --> 00:02:00,520
+They thought about what the thing can do, and which old device it would replace.
+
+34
+00:02:00,860 --> 00:02:05,400
+A few did. One person wanted no microphone in the bedroom.
+
+35
+00:02:05,840 --> 00:02:09,840
+Another one would hang the smart mirror in the bathroom and the bedroom,
+
+36
+00:02:09,840 --> 00:02:12,340
+because there's an extra toilet for guests.
+
+37
+00:02:12,980 --> 00:02:16,160
+Then we showed them a list of people who might come by.
+
+38
+00:02:16,580 --> 00:02:19,740
+Parents, friends, someone who repairs things.
+
+39
+00:02:20,020 --> 00:02:21,900
+And now they had opinions.
+
+40
+00:02:22,320 --> 00:02:24,480
+The weather, anybody can see.
+
+41
+00:02:24,700 --> 00:02:30,500
+The dishwasher, fine. But sixteen of them wanted to keep their messages to themselves,
+
+42
+00:02:30,900 --> 00:02:36,580
+even from a partner. As one person said, an email could come in about a secret present.
+
+43
+00:02:38,200 --> 00:02:43,940
+Now the guests. For some it came down to trust: if they know the host well,
+
+44
+00:02:44,140 --> 00:02:48,280
+they feel protected. Some would ask to have the device switched off.
+
+45
+00:02:48,780 --> 00:02:52,700
+But two of the five who brought that up said they wouldn't really do it.
+
+46
+00:02:53,340 --> 00:02:57,900
+Three wanted a way to have their data deleted, and one of them would like to look at
+
+47
+00:02:57,900 --> 00:03:02,980
+the recordings first. Three talked about jamming the thing with some kind of signal,
+
+48
+00:03:03,240 --> 00:03:05,760
+though that was also called a bit too much.
+
+49
+00:03:06,040 --> 00:03:10,180
+And some would simply watch what they say, or not come so often.
+
+50
+00:03:10,660 --> 00:03:15,540
+One person put it like this: "I don't know how I could protect myself.
+
+51
+00:03:15,540 --> 00:03:20,140
+If there was something to do I would do it, but I simply don't know how."
+
+52
+00:03:20,980 --> 00:03:22,780
+That's where the title comes from.
+
+53
+00:03:23,240 --> 00:03:27,480
+Some guests weren't worried, and for a reason that doesn't hold up.
+
+54
+00:03:27,640 --> 00:03:31,400
+They thought that a smart home is stupid when it comes to visitors.
+
+55
+00:03:31,680 --> 00:03:35,180
+It doesn't know me, I'm not registered, so I'm anonymous.
+
+56
+00:03:35,780 --> 00:03:39,360
+It's true that the device can't put a name to you right away.
+
+57
+00:03:39,400 --> 00:03:44,940
+But the paper points out that the data can grow over time, and can be matched with other
+
+58
+00:03:44,940 --> 00:03:46,860
+sources, like social networks.
+
+59
+00:03:47,220 --> 00:03:49,860
+Coming only once doesn't protect you either.
+
+60
+00:03:50,420 --> 00:03:53,720
+What both sides asked for was a visitor mode.
+
+61
+00:03:53,960 --> 00:03:57,840
+When friends are there, the calendar disappears from the screen, for example.
+
+62
+00:03:58,360 --> 00:04:03,600
+That sounds easy. But then you need it for every device in the home, and the owner and
+
+63
+00:04:03,600 --> 00:04:05,660
+the guest may not want the same thing.
+
+64
+00:04:06,200 --> 00:04:11,160
+The paper describes this as an open problem, and doesn't offer a finished solution.
+
+65
+00:04:11,880 --> 00:04:14,120
+You should know who was talking here.
+
+66
+00:04:14,360 --> 00:04:19,820
+They were twenty-six years old on average, and more than half had never used smart devices
+
+67
+00:04:19,820 --> 00:04:21,279
+that are connected to each other.
+
+68
+00:04:21,540 --> 00:04:24,360
+We didn't talk to children who live in such homes.
+
+69
+00:04:24,760 --> 00:04:26,380
+And these were interviews.
+
+70
+00:04:26,700 --> 00:04:29,000
+We heard what people think they would do.
+
+71
+00:04:29,160 --> 00:04:34,660
+We didn't sit in a living room to see if anybody really asks the host to pull the plug.
+
+72
+00:04:34,880 --> 00:04:40,440
+The numbers I gave you tell you what came up in these conversations, and you can't turn
+
+73
+00:04:40,440 --> 00:04:42,280
+them into percentages for everybody.
+
+74
+00:04:42,680 --> 00:04:44,240
+It's also from twenty twenty.
+
+75
+00:04:44,720 --> 00:04:48,180
+Back then, most of these devices were easy to spot.
+
+76
+00:04:48,600 --> 00:04:53,740
+The paper expected that they'd become harder to see, and then a guest may not even know
+
+77
+00:04:53,740 --> 00:04:55,300
+that there's something to ask about.
+
+78
+00:04:55,620 --> 00:04:59,720
+So if you have one of these at home, you could make it easy for people,
+
+79
+00:04:59,720 --> 00:05:01,760
+and just mention it when they come in.
+
+80
+00:05:01,940 --> 00:05:05,340
+One of the guests in the study asked for exactly that.
+
+81
+00:05:05,600 --> 00:05:09,580
+"I'd like to know," they said, and then, "I could live with it."
+
+82
+00:05:10,140 --> 00:05:14,620
+It takes one sentence, and your visitor doesn't have to be the one who brings it up.
+
+83
+00:05:15,180 --> 00:05:20,120
+Karola Marky led this work at the Technical University of Darmstadt, with Alexandra
+
+84
+00:05:20,120 --> 00:05:24,640
+Voit, Alina Stöver, Svenja Schröder, Max Mühlhäuser and me.
+
+85
+00:05:24,940 --> 00:05:30,100
+The title is "I don't know how to protect myself", and it was published in twenty twenty,
+
+86
+00:05:30,100 --> 00:05:33,340
+at the Nordic Conference on Human-Computer Interaction.
+
+87
+00:05:33,620 --> 00:05:36,020
+The link's in the notes. Thanks for listening.
+

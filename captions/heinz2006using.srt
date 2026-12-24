@@ -1,0 +1,308 @@
+1
+00:00:00,000 --> 00:00:03,720
+Can a sensor on your neck tell whether you're any good at kung fu?
+
+2
+00:00:04,120 --> 00:00:08,960
+I'm Kai Kunze, and what you're hearing is an AI copy of my voice.
+
+3
+00:00:09,220 --> 00:00:14,580
+This paper is from two thousand and six, and I was one of the two people being measured.
+
+4
+00:00:15,020 --> 00:00:18,700
+Picture a room with a wooden floor and some office partitions.
+
+5
+00:00:19,020 --> 00:00:24,120
+You're in socks and a black T-shirt, and somebody is strapping little boxes to you.
+
+6
+00:00:24,560 --> 00:00:30,640
+One goes on each wrist. One sits above each knee, and one on each leg just above the
+
+7
+00:00:30,640 --> 00:00:34,620
+foot. Then there's one at your neck, and one at the back of your hip.
+
+8
+00:00:34,860 --> 00:00:38,560
+That's eight boxes, and every one of them has a cable.
+
+9
+00:00:38,800 --> 00:00:44,400
+The cables all run to a control unit on your right hip, and from there the data goes
+
+10
+00:00:44,400 --> 00:00:46,960
+by radio to a small mobile computer.
+
+11
+00:00:47,240 --> 00:00:49,860
+And now, please, do some kung fu.
+
+12
+00:00:50,140 --> 00:00:52,300
+The style is called Wing Chun.
+
+13
+00:00:52,300 --> 00:00:58,380
+What you perform is a fixed sequence of moves with the name Chum Kiu, which means something
+
+14
+00:00:58,380 --> 00:01:00,960
+like "seeking a bridge" to your opponent.
+
+15
+00:01:01,340 --> 00:01:05,840
+There are side steps, turns with the whole body, punches and kicks.
+
+16
+00:01:06,200 --> 00:01:07,740
+It takes about two minutes.
+
+17
+00:01:08,020 --> 00:01:11,120
+You do it five times, and we film you as well.
+
+18
+00:01:12,600 --> 00:01:14,760
+Why would anybody do this?
+
+19
+00:01:14,960 --> 00:01:17,220
+We were thinking about video games.
+
+20
+00:01:17,660 --> 00:01:22,620
+If you play a martial arts game, your own punch should count, with your own arm.
+
+21
+00:01:22,860 --> 00:01:26,000
+For that, the game has to know what your body is doing.
+
+22
+00:01:26,560 --> 00:01:30,960
+Professional athletes already had cameras and motion capture for this kind of thing.
+
+23
+00:01:31,100 --> 00:01:36,280
+But that was expensive and slow, and quite often a trainer still had to go through the
+
+24
+00:01:36,280 --> 00:01:40,720
+recordings by hand. Nobody is going to set that up at home for a game.
+
+25
+00:01:40,960 --> 00:01:44,800
+So the idea was to use small, cheap motion sensors.
+
+26
+00:01:45,340 --> 00:01:48,480
+One kind notices when you speed up or slow down.
+
+27
+00:01:48,680 --> 00:01:52,080
+The other kind, a gyroscope, notices when you rotate.
+
+28
+00:01:52,620 --> 00:01:57,380
+One day they could sit in your clothes, or in a watch, and you could move around freely
+
+29
+00:01:57,380 --> 00:02:03,120
+without any cameras. We had two test subjects, and both of them are authors of the paper.
+
+30
+00:02:03,640 --> 00:02:08,400
+Matthias Gruber was the expert, and he'd been practising Wing Chun for a long time.
+
+31
+00:02:08,780 --> 00:02:14,000
+The other one was me. The paper calls me an amateur, with about two and a half years
+
+32
+00:02:14,000 --> 00:02:19,520
+of training, on and off. It then adds that you must not mistake me for an absolute beginner,
+
+33
+00:02:19,800 --> 00:02:25,640
+of course. At one point in the sequence there are six special turns, three in one direction
+
+34
+00:02:25,640 --> 00:02:26,980
+and then three in the other.
+
+35
+00:02:27,440 --> 00:02:31,540
+Let's take only the sensor at the neck, and only the signal for rotation.
+
+36
+00:02:31,820 --> 00:02:37,060
+You get one curve from the expert, and one from me, each from a single performance.
+
+37
+00:02:37,380 --> 00:02:39,280
+So here's the question for you.
+
+38
+00:02:39,420 --> 00:02:43,260
+Could you tell which curve is whose, just by looking at them?
+
+39
+00:02:43,260 --> 00:02:46,060
+And if you could, what would give me away?
+
+40
+00:02:49,380 --> 00:02:55,480
+You could tell. The paper calls the difference "quite stunning", and it isn't in my
+
+41
+00:02:55,480 --> 00:03:00,380
+favour. The expert's curve goes up and down like a row of fence posts.
+
+42
+00:03:00,760 --> 00:03:05,700
+The peaks are clear, they come at regular intervals, and they all have about the same
+
+43
+00:03:05,700 --> 00:03:11,820
+height. My curve has fewer peaks, they're irregular, and they get smaller as I go along.
+
+44
+00:03:12,480 --> 00:03:15,620
+The curve also tells you which way somebody turns.
+
+45
+00:03:15,980 --> 00:03:21,180
+If you turn left first, it starts out in one direction, and if you turn right first,
+
+46
+00:03:21,360 --> 00:03:26,300
+it starts in the other. Then we looked at the legs.
+
+47
+00:03:26,640 --> 00:03:33,120
+In martial arts it matters how explosive a movement is, so how suddenly the force arrives.
+
+48
+00:03:33,420 --> 00:03:37,600
+You can estimate that from how much power there is in the sensor's signal.
+
+49
+00:03:37,600 --> 00:03:43,160
+At the lower left leg, the expert's peaks were much higher than mine for most of the
+
+50
+00:03:43,160 --> 00:03:46,300
+sequence. And the other body parts looked very similar.
+
+51
+00:03:46,700 --> 00:03:50,360
+Wherever we had put a box, you could see who was the expert.
+
+52
+00:03:51,360 --> 00:03:56,880
+We also ran a few quick trials with programs that learn from examples, and the paper
+
+53
+00:03:56,880 --> 00:04:02,160
+reports that they worked. So the answer to the opening question is a careful yes,
+
+54
+00:04:02,480 --> 00:04:03,920
+at least for the two of us.
+
+55
+00:04:04,580 --> 00:04:08,660
+And "the two of us" is the main thing to know about this study.
+
+56
+00:04:08,960 --> 00:04:13,180
+It was one expert and one amateur, with five rounds each.
+
+57
+00:04:13,600 --> 00:04:16,720
+The curves can show that Matthias and I move differently.
+
+58
+00:04:17,120 --> 00:04:21,899
+Whether they'd sort a whole kung fu class by skill is something we'd have needed the
+
+59
+00:04:21,899 --> 00:04:27,540
+class for. The paper says so too: it asks for more people, at different levels,
+
+60
+00:04:27,540 --> 00:04:32,080
+and for other sequences. There was also no game yet.
+
+61
+00:04:32,080 --> 00:04:37,580
+We mostly looked at the recordings afterwards, by hand, and worked out what a program
+
+62
+00:04:37,580 --> 00:04:43,260
+could use. Recognising the moves live, while you play, was the plan for later.
+
+63
+00:04:43,660 --> 00:04:48,000
+The title calls it "an initial experiment", and that's what it was.
+
+64
+00:04:48,380 --> 00:04:51,460
+The paper does say what a game could do with this.
+
+65
+00:04:51,660 --> 00:04:54,720
+It could have a training mode that looks at how you move.
+
+66
+00:04:54,940 --> 00:04:59,620
+Or it could adjust the computer opponent, so that it's about as good as you are.
+
+67
+00:05:00,560 --> 00:05:04,300
+If you take one thing away, take the fence posts.
+
+68
+00:05:04,620 --> 00:05:09,720
+You might expect that skill shows in how fast or how hard somebody hits,
+
+69
+00:05:09,880 --> 00:05:15,600
+and some of it did. But in the performance we plotted, it also showed in how evenly
+
+70
+00:05:15,600 --> 00:05:21,040
+the expert repeated a turn, and a single sensor at the neck was enough to see that.
+
+71
+00:05:21,960 --> 00:05:28,040
+The paper is called "Using Wearable Sensors for Real-time Recognition Tasks in Games
+
+72
+00:05:28,040 --> 00:05:30,540
+of Martial Arts: An Initial Experiment".
+
+73
+00:05:30,900 --> 00:05:36,940
+The first author is Ernst Heinz, and the others are Matthias Gruber, David Bannach,
+
+74
+00:05:37,260 --> 00:05:44,240
+Paul Lukowicz and me. We were at UMIT, a university in Hall in Tyrol, in Austria.
+
+75
+00:05:44,520 --> 00:05:50,920
+It came out in two thousand and six, at the IEEE Symposium on Computational Intelligence
+
+76
+00:05:50,920 --> 00:05:53,420
+and Games. The link is in the notes.
+
+77
+00:05:53,720 --> 00:05:54,860
+Thank you for listening.
+

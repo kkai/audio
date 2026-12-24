@@ -1,0 +1,340 @@
+1
+00:00:00,000 --> 00:00:03,180
+What if you could look behind you without turning around?
+
+2
+00:00:03,540 --> 00:00:08,760
+I'm Kai Kunze, and in the next six minutes I'll tell you about a paper I worked on.
+
+3
+00:00:09,000 --> 00:00:11,660
+The voice is an AI copy of mine.
+
+4
+00:00:12,220 --> 00:00:14,000
+Try this, if you're not driving.
+
+5
+00:00:14,600 --> 00:00:18,480
+Keep your shoulders still, and turn your head as far as it goes.
+
+6
+00:00:18,740 --> 00:00:21,360
+You probably get to about seventy degrees.
+
+7
+00:00:21,780 --> 00:00:24,640
+That's a little short of looking over your own shoulder.
+
+8
+00:00:24,900 --> 00:00:29,480
+For anything further back, you have to twist your body, and that takes time.
+
+9
+00:00:30,000 --> 00:00:35,760
+We built a second neck. It sits on top of a helmet, and it has three small motors,
+
+10
+00:00:36,080 --> 00:00:38,040
+one for each way you can move your head.
+
+11
+00:00:38,400 --> 00:00:43,260
+On top of that is a camera with two lenses, about as far apart as your eyes.
+
+12
+00:00:43,420 --> 00:00:48,640
+You wear a virtual reality headset, and what you see in it is what the camera sees.
+
+13
+00:00:48,800 --> 00:00:53,220
+So your view of the room comes from almost half a metre above your eyes.
+
+14
+00:00:53,460 --> 00:00:58,240
+Now the trick. The robot neck adds to whatever your own neck does.
+
+15
+00:00:58,560 --> 00:01:02,400
+Turn your head by thirty degrees, and the camera turns by sixty.
+
+16
+00:01:02,760 --> 00:01:06,400
+Turn it by seventy, and you're already looking well behind you.
+
+17
+00:01:06,620 --> 00:01:08,660
+The picture itself stays normal.
+
+18
+00:01:08,980 --> 00:01:10,820
+Nothing is stretched or squeezed.
+
+19
+00:01:11,040 --> 00:01:13,440
+It only moves twice as far as you do.
+
+20
+00:01:15,060 --> 00:01:18,560
+Why would you want that? There are other ways to see more.
+
+21
+00:01:18,760 --> 00:01:24,060
+You can put a very wide lens in front of the eyes, or squeeze the whole room into one
+
+22
+00:01:24,060 --> 00:01:28,540
+picture. But that distorts things, and people need time to get used to it.
+
+23
+00:01:28,640 --> 00:01:32,140
+We wanted to leave the eyes alone, and change the neck.
+
+24
+00:01:32,340 --> 00:01:37,100
+So you sit down on a chair, with the helmet on and a controller in each hand.
+
+25
+00:01:37,520 --> 00:01:40,000
+Somewhere around you, a yellow ball appears.
+
+26
+00:01:40,440 --> 00:01:43,680
+It might be in front of you, or a bit higher, behind your back.
+
+27
+00:01:44,060 --> 00:01:45,960
+Arrows tell you left or right.
+
+28
+00:01:46,160 --> 00:01:49,980
+You look until the ball is in the middle of your view, and press a button.
+
+29
+00:01:50,200 --> 00:01:53,160
+Then you go back to the front, and the next one comes.
+
+30
+00:01:53,520 --> 00:01:57,880
+Eighty balls with the robot neck switched on, and eighty with it switched off.
+
+31
+00:01:58,200 --> 00:02:03,280
+Fourteen people did this. With the robot neck switched on, they needed about a fifth
+
+32
+00:02:03,280 --> 00:02:07,480
+less time. The gain came mostly from the balls far behind them.
+
+33
+00:02:07,660 --> 00:02:10,259
+For the ones in front, there was no clear difference.
+
+34
+00:02:10,500 --> 00:02:12,180
+Your own neck gets you there anyway.
+
+35
+00:02:12,460 --> 00:02:17,380
+In a questionnaire, which we have from ten of them, people also reported less strain
+
+36
+00:02:17,380 --> 00:02:19,400
+on their own neck when the motors were on.
+
+37
+00:02:19,540 --> 00:02:24,000
+And that's with half a kilo of helmet and motors on their head, both times.
+
+38
+00:02:24,540 --> 00:02:26,400
+Then we made it a little harder.
+
+39
+00:02:26,660 --> 00:02:29,100
+Now you don't only have to look at the ball.
+
+40
+00:02:29,240 --> 00:02:34,460
+You have to touch it. You see your hands as two white balls, and they move with your
+
+41
+00:02:34,460 --> 00:02:37,300
+real hands. Six people tried this version.
+
+42
+00:02:37,580 --> 00:02:41,480
+So what's your guess? You can still look behind you faster.
+
+43
+00:02:41,840 --> 00:02:44,660
+Does that help you to reach behind you faster?
+
+44
+00:02:48,000 --> 00:02:51,900
+No. With hands involved, the advantage was gone.
+
+45
+00:02:52,280 --> 00:02:57,600
+People took forty-nine seconds with the robot neck off, and fifty with it on.
+
+46
+00:02:57,920 --> 00:03:00,240
+That's a difference that could be chance.
+
+47
+00:03:00,560 --> 00:03:02,540
+We'd expected it to help here too.
+
+48
+00:03:03,020 --> 00:03:09,220
+What did we get wrong? The paper offers an explanation, and calls it a possible one.
+
+49
+00:03:09,700 --> 00:03:14,620
+Your brain keeps track of where your body parts are, even with your eyes closed.
+
+50
+00:03:14,880 --> 00:03:19,700
+Your hand tells it one thing about where the ball is, and your doubled view tells it
+
+51
+00:03:19,700 --> 00:03:25,120
+another. You turn your head a little, the world moves a lot, and your hand is suddenly
+
+52
+00:03:25,120 --> 00:03:29,320
+in the wrong place. There was one more version.
+
+53
+00:03:29,700 --> 00:03:31,360
+We doubled the hands as well.
+
+54
+00:03:31,720 --> 00:03:36,060
+Move your hand by ten centimetres, and the white ball moves by twenty.
+
+55
+00:03:36,440 --> 00:03:39,040
+That sounds as if it should make everything worse.
+
+56
+00:03:39,360 --> 00:03:45,480
+It did the opposite. The time went down to forty seconds, clearly faster than in both
+
+57
+00:03:45,480 --> 00:03:49,560
+other versions, and people rated the task as about half as demanding.
+
+58
+00:03:50,060 --> 00:03:54,860
+So the neck and the hand could both be wrong, as long as they were wrong in the same
+
+59
+00:03:54,860 --> 00:04:01,280
+way. What don't we know? Only six people took part in the version with the hands,
+
+60
+00:04:01,620 --> 00:04:06,380
+all of them men. Everybody in the first part had used virtual reality before.
+
+61
+00:04:06,800 --> 00:04:11,040
+They were all sitting down, and one session took about three quarters of an hour.
+
+62
+00:04:11,340 --> 00:04:16,779
+We didn't test walking around with it, or wearing it for a day, and we didn't use real
+
+63
+00:04:16,779 --> 00:04:20,420
+objects. The balls were virtual, and so were the hands.
+
+64
+00:04:20,820 --> 00:04:25,740
+We also can't tell whether it was the neck or the hand that mattered more in that last
+
+65
+00:04:25,740 --> 00:04:28,500
+version. And it isn't always pleasant.
+
+66
+00:04:28,820 --> 00:04:30,860
+Nobody felt severely sick.
+
+67
+00:04:31,120 --> 00:04:35,960
+On average the sickness scores were a bit higher with the motors on, but that could
+
+68
+00:04:35,960 --> 00:04:41,360
+be chance. But looking up and down was harder on people than looking left and right.
+
+69
+00:04:41,580 --> 00:04:46,340
+If you tip your head far enough back, the doubled view goes all the way over,
+
+70
+00:04:46,380 --> 00:04:48,020
+and the room is upside down.
+
+71
+00:04:48,600 --> 00:04:53,920
+The paper talks about driving, about sport and games, and about rehabilitation.
+
+72
+00:04:54,440 --> 00:04:56,080
+Those are ideas for later.
+
+73
+00:04:56,180 --> 00:05:00,720
+None of them were tried. The version that didn't work tells you something,
+
+74
+00:05:00,720 --> 00:05:06,520
+too. If we'd only tested looking, you'd now hear about a faster neck, and that would
+
+75
+00:05:06,520 --> 00:05:12,060
+be it. Once people had to reach for what they saw, the faster neck didn't help any more,
+
+76
+00:05:12,200 --> 00:05:14,080
+until the hands were changed too.
+
+77
+00:05:14,560 --> 00:05:20,920
+The paper says it like this: to some degree, coordination mattered more than augmentation.
+
+78
+00:05:21,500 --> 00:05:26,720
+So if somebody shows you a gadget that improves one part of the body, ask how the rest
+
+79
+00:05:26,720 --> 00:05:28,120
+of the body gets on with it.
+
+80
+00:05:28,300 --> 00:05:34,280
+The paper is called "Visuomotor Influence of Attached Robotic Neck Augmentation".
+
+81
+00:05:34,840 --> 00:05:38,560
+Visuomotor just means seeing and moving together.
+
+82
+00:05:39,340 --> 00:05:45,360
+Lichao Shen led the work at Keio University, with Yamen Saraiji, Kouta Minamizawa,
+
+83
+00:05:45,800 --> 00:05:52,240
+Roshan Peiris and me. It came out in twenty twenty, at the Symposium on Spatial User
+
+84
+00:05:52,240 --> 00:05:54,680
+Interaction. The link is in the notes.
+
+85
+00:05:54,680 --> 00:05:55,860
+Thanks for listening.
+
