@@ -1,17 +1,17 @@
 1
-00:00:00,000 --> 00:00:03,780
+00:00:00,000 --> 00:00:03,800
 What does somebody over eighty do with a computer on their glasses?
 
 2
-00:00:04,300 --> 00:00:09,020
+00:00:04,320 --> 00:00:09,020
 I'm Kai Kunze, and this is one of my papers, in about six minutes.
 
 3
-00:00:09,700 --> 00:00:12,840
+00:00:09,400 --> 00:00:12,840
 What you're hearing is an AI copy of my voice.
 
 4
-00:00:13,420 --> 00:00:17,320
+00:00:13,140 --> 00:00:17,320
 In twenty fourteen, there was a lot of talk about Google Glass.
 
 5
@@ -23,11 +23,11 @@ You may remember the pictures.
 A thin metal band across the forehead, a camera, and a tiny screen above the right eye.
 
 7
-00:00:25,660 --> 00:00:29,240
+00:00:26,130 --> 00:00:29,280
 It was made for people who like to have new things first.
 
 8
-00:00:29,680 --> 00:00:33,200
+00:00:30,000 --> 00:00:33,200
 As far as we knew, nobody had tried it with older people.
 
 9
@@ -35,11 +35,11 @@ As far as we knew, nobody had tried it with older people.
 So we asked three of them to try it.
 
 10
-00:00:36,320 --> 00:00:40,740
+00:00:36,340 --> 00:00:40,740
 A woman over sixty, a woman over eighty, and a man over eighty.
 
 11
-00:00:41,160 --> 00:00:46,420
+00:00:41,240 --> 00:00:46,420
 Three people. I'm saying that right at the start, because you won't hear any percentages
 
 12
@@ -47,7 +47,7 @@ Three people. I'm saying that right at the start, because you won't hear any per
 in this episode. What you'll get is a close look at three people's days.
 
 13
-00:00:53,519 --> 00:00:58,180
+00:00:53,560 --> 00:00:58,180
 They wore the glasses for around eight hours a day, while they did what they always
 
 14
@@ -55,31 +55,31 @@ They wore the glasses for around eight hours a day, while they did what they alw
 do. They cooked, cleaned, and worked in the garden.
 
 15
-00:01:01,740 --> 00:01:03,500
+00:01:01,720 --> 00:01:03,520
 There was a wood workshop too.
 
 16
-00:01:03,900 --> 00:01:07,560
+00:01:03,840 --> 00:01:07,560
 And two of them went shopping in a bigger city, and we came along.
 
 17
-00:01:08,000 --> 00:01:10,540
+00:01:08,080 --> 00:01:10,540
 The glasses could do quite a few things.
 
 18
-00:01:10,800 --> 00:01:15,920
+00:01:10,760 --> 00:01:15,920
 They could show the weather, give directions, search the internet, and translate a sign.
 
 19
-00:01:16,220 --> 00:01:18,280
+00:01:16,180 --> 00:01:18,280
 They had a timer and recipes.
 
 20
-00:01:18,680 --> 00:01:20,620
+00:01:18,580 --> 00:01:20,600
 They could take photos and videos.
 
 21
-00:01:21,220 --> 00:01:25,960
+00:01:20,960 --> 00:01:25,960
 You could control them with a touch on the side, or by tilting your head back and talking
 
 22
@@ -87,270 +87,258 @@ You could control them with a touch on the side, or by tilting your head back an
 to them, in English. So have a guess.
 
 23
-00:01:29,560 --> 00:01:32,520
+00:01:29,580 --> 00:01:32,500
 Which of these did all three use the most?
 
 24
-00:01:35,720 --> 00:01:40,560
+00:01:35,720 --> 00:01:40,860
 The camera. But mostly not for the kind of picture you'd take on holiday.
 
 25
-00:01:41,000 --> 00:01:44,080
+00:01:41,260 --> 00:01:44,480
 They took photos of things they didn't want to forget.
 
 26
-00:01:44,480 --> 00:01:46,400
+00:01:44,840 --> 00:01:46,820
 For example, their medication.
 
 27
-00:01:46,800 --> 00:01:49,560
+00:01:47,260 --> 00:01:50,080
 You take your pill, you take a photo of it.
 
 28
-00:01:50,119 --> 00:01:54,200
+00:01:50,440 --> 00:01:54,860
 Later in the day, when you're wondering if you've had it already, you look at the photo.
 
 29
-00:01:54,580 --> 00:01:56,260
+00:01:55,250 --> 00:01:56,860
 It even has the time on it.
 
 30
-00:01:56,720 --> 00:01:59,220
+00:01:57,620 --> 00:02:00,300
 That wasn't on our list of things to try.
 
 31
-00:01:59,500 --> 00:02:01,760
+00:02:00,600 --> 00:02:02,840
 The list only said: take a picture.
 
 32
-00:02:02,240 --> 00:02:06,120
+00:02:03,320 --> 00:02:07,300
 In everyday use, it became a way to leave a note for yourself.
 
 33
-00:02:07,640 --> 00:02:12,400
+00:02:08,919 --> 00:02:14,020
 A lot of small things got in the way, and some of them are quite instructive.
 
 34
-00:02:12,760 --> 00:02:14,420
+00:02:14,340 --> 00:02:16,060
 Take the letters on the screen.
 
 35
-00:02:14,780 --> 00:02:17,960
+00:02:16,480 --> 00:02:19,780
 You'd think that older eyes just need bigger letters.
 
 36
-00:02:18,680 --> 00:02:21,320
+00:02:20,260 --> 00:02:23,140
 Size did matter, but so did contrast.
 
 37
-00:02:21,920 --> 00:02:25,780
+00:02:23,720 --> 00:02:27,800
 White on black was fine for everybody, from a certain size up.
 
 38
-00:02:26,140 --> 00:02:31,320
+00:02:28,120 --> 00:02:33,640
 Some of the built-in screens used a light grey, and two of the three had trouble reading
 
 39
-00:02:31,320 --> 00:02:35,080
+00:02:33,640 --> 00:02:37,540
 that. Pale grey text looks elegant to a designer.
 
 40
-00:02:35,320 --> 00:02:38,160
+00:02:37,840 --> 00:02:40,860
 I'd say this is a good reason to use less of it.
 
 41
-00:02:38,420 --> 00:02:43,960
+00:02:41,200 --> 00:02:46,820
 Or the touch control. To go back, you had to swipe down on the side of the glasses,
 
 42
-00:02:44,240 --> 00:02:47,160
+00:02:47,080 --> 00:02:50,080
 and for the two older people, that often didn't work.
 
 43
-00:02:47,630 --> 00:02:51,500
+00:02:50,080 --> 00:02:54,540
 We suspected dry skin, since fingers get drier with age.
 
 44
-00:02:51,720 --> 00:02:54,640
+00:02:54,740 --> 00:02:57,760
 It could also be that they weren't used to touch screens.
 
 45
-00:02:54,640 --> 00:03:00,080
+00:02:58,060 --> 00:03:03,660
 We didn't test either. But imagine a door handle that only works for some hands.
 
 46
-00:03:00,360 --> 00:03:02,340
+00:03:03,940 --> 00:03:05,900
 And then the camera itself.
 
 47
-00:03:02,860 --> 00:03:07,360
+00:03:06,280 --> 00:03:10,980
 They'd look at something in their hands, take a photo, and get a picture of whatever
 
 48
-00:03:07,360 --> 00:03:10,380
+00:03:10,980 --> 00:03:13,940
 was above it. The camera looks straight ahead.
 
 49
-00:03:10,600 --> 00:03:12,500
+00:03:13,980 --> 00:03:16,200
 It doesn't look where your eyes look.
 
 50
-00:03:12,720 --> 00:03:14,660
+00:03:16,400 --> 00:03:18,420
 That's fine for a church tower.
 
 51
-00:03:14,660 --> 00:03:17,440
+00:03:18,420 --> 00:03:21,380
 It's bad for a box of pills in your hand.
 
 52
-00:03:17,640 --> 00:03:19,700
+00:03:21,660 --> 00:03:23,780
 It took them a while to work that out.
 
 53
-00:03:20,200 --> 00:03:24,720
+00:03:24,500 --> 00:03:29,260
 They liked talking to the glasses at home, even though it only worked in English.
 
 54
-00:03:25,120 --> 00:03:27,200
+00:03:29,520 --> 00:03:31,780
 In town, they went back to touching.
 
 55
-00:03:27,680 --> 00:03:29,280
+00:03:32,260 --> 00:03:33,840
 The paper doesn't say why.
 
 56
-00:03:29,520 --> 00:03:32,620
+00:03:34,120 --> 00:03:37,300
 My guess is that you'd do the same, with people around.
 
 57
-00:03:33,160 --> 00:03:37,040
+00:03:38,060 --> 00:03:42,000
 All three also said that the glasses couldn't do enough yet.
 
 58
-00:03:37,240 --> 00:03:40,300
+00:03:42,260 --> 00:03:45,240
 The two older ones got stuck in some of the menus.
 
 59
-00:03:40,320 --> 00:03:43,460
+00:03:45,240 --> 00:03:48,540
 And one was worried, because the thing got really hot.
 
 60
-00:03:44,019 --> 00:03:47,840
+00:03:48,860 --> 00:03:52,960
 They had wishes, too. More than one timer at a time.
 
 61
-00:03:48,000 --> 00:03:52,640
+00:03:53,120 --> 00:03:58,060
 And instructions for things they don't do very often, in the garden or in the workshop,
 
 62
-00:03:52,880 --> 00:03:56,580
+00:03:58,360 --> 00:04:02,060
 so they wouldn't have to stop and clean their hands to turn a page.
 
 63
-00:03:57,020 --> 00:04:01,120
+00:04:02,400 --> 00:04:06,740
 One idea was to look up, years later, how they'd done something.
 
 64
-00:04:01,300 --> 00:04:03,420
+00:04:06,920 --> 00:04:09,120
 How did I bake that apple cake?
 
 65
-00:04:03,960 --> 00:04:07,200
+00:04:09,860 --> 00:04:13,180
 Now, how much can you conclude from three people?
 
 66
-00:04:07,580 --> 00:04:10,220
+00:04:13,640 --> 00:04:16,300
 You can't say what "older people" want.
 
 67
-00:04:10,520 --> 00:04:15,340
+00:04:16,600 --> 00:04:21,540
 These three were all used to wearing glasses, and they were willing to spend days with
 
 68
-00:04:15,340 --> 00:04:17,880
+00:04:21,540 --> 00:04:24,220
 a computer on their face. That's not everyone.
 
 69
-00:04:18,220 --> 00:04:19,940
+00:04:24,560 --> 00:04:26,300
 They had help from us, too.
 
 70
-00:04:20,240 --> 00:04:25,140
+00:04:26,540 --> 00:04:31,520
 The internet connection was poor for two of them, because they live in a small village,
 
 71
-00:04:25,320 --> 00:04:28,500
+00:04:31,720 --> 00:04:34,880
 so some functions never had a fair chance.
 
 72
-00:04:28,920 --> 00:04:30,700
-And it was a matter of days.
+00:04:35,140 --> 00:04:37,000
+And it was only three days.
 
 73
-00:04:31,120 --> 00:04:34,660
+00:04:37,160 --> 00:04:40,720
 We don't know if the photo trick would have lasted for a year.
 
 74
-00:04:35,060 --> 00:04:38,880
-The paper isn't even consistent about how many days it was.
-
-75
-00:04:39,540 --> 00:04:42,980
-Mostly it says two, but in one place it says three.
-
-76
-00:04:43,500 --> 00:04:47,580
-That's our mistake, and I can't clear it up for you from the text.
-
-77
-00:04:48,000 --> 00:04:52,200
+00:04:40,720 --> 00:04:45,320
 But a small study can do something that a big one often can't.
 
-78
-00:04:52,380 --> 00:04:55,420
+75
+00:04:45,460 --> 00:04:48,580
 It can show you a use that you hadn't thought of.
 
-79
-00:04:55,800 --> 00:05:01,800
+76
+00:04:48,900 --> 00:04:54,780
 If we'd sent out a questionnaire with a list of functions, "a photo of my pills" wouldn't
 
-80
-00:05:01,800 --> 00:05:04,860
+77
+00:04:54,780 --> 00:04:57,860
 have been on it. We'd have had to know about it first.
 
-81
-00:05:05,520 --> 00:05:11,060
+78
+00:04:58,300 --> 00:05:04,080
 So when you hear that older people don't like new technology, ask what they were offered,
 
-82
-00:05:11,060 --> 00:05:13,560
+79
+00:05:04,100 --> 00:05:06,620
 and if anybody watched what they did with it.
 
-83
-00:05:13,920 --> 00:05:19,700
+80
+00:05:07,220 --> 00:05:12,540
 These three found a good use within days, on a device that wasn't made with them in
 
-84
-00:05:19,700 --> 00:05:26,480
+81
+00:05:12,540 --> 00:05:19,240
 mind. The paper is called "Wearable Computing for Older Adults: Initial Insights into
 
-85
-00:05:26,480 --> 00:05:28,260
+82
+00:05:19,240 --> 00:05:21,060
 Head-Mounted Display Usage".
 
-86
-00:05:28,340 --> 00:05:31,600
+83
+00:05:21,200 --> 00:05:24,420
 I wrote it with Niels Henze and Koichi Kise.
 
-87
-00:05:31,600 --> 00:05:36,880
+84
+00:05:24,760 --> 00:05:29,720
 It came out in twenty fourteen, in the companion volume of the UbiComp conference.
 
-88
-00:05:37,180 --> 00:05:38,820
+85
+00:05:30,080 --> 00:05:31,620
 You'll find the link in the notes.
 
-89
-00:05:39,120 --> 00:05:40,100
+86
+00:05:31,900 --> 00:05:32,940
 Thanks for listening.
 
