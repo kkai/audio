@@ -1,0 +1,352 @@
+1
+00:00:00,000 --> 00:00:02,780
+Is it too late to learn electronics at seventy?
+
+2
+00:00:03,120 --> 00:00:09,340
+I'm Kai Kunze, you're listening to an AI copy of my voice, and this paper takes us to
+
+3
+00:00:09,340 --> 00:00:13,360
+a community centre near Tokyo, a few weeks before New Year.
+
+4
+00:00:13,620 --> 00:00:17,280
+You're sitting at a big table, with thirteen other women.
+
+5
+00:00:17,480 --> 00:00:22,260
+You're all between seventy and eighty, and you live in the same housing complex.
+
+6
+00:00:22,580 --> 00:00:28,900
+In front of you there's coloured card, scissors, stickers, and pictures cut out of magazines.
+
+7
+00:00:29,540 --> 00:00:33,440
+You're making a New Year card, which is an old tradition in Japan.
+
+8
+00:00:33,960 --> 00:00:38,320
+Next year is the year of the dragon, so there are a lot of dragons.
+
+9
+00:00:38,700 --> 00:00:41,440
+In the middle of the table there's something else.
+
+10
+00:00:41,880 --> 00:00:46,760
+Small lights, little motors, batteries, and a roll of silver tape.
+
+11
+00:00:47,180 --> 00:00:52,500
+Nobody touches those yet. One of the women asks if it's going to be a problem that she
+
+12
+00:00:52,500 --> 00:00:54,620
+has no experience with technology.
+
+13
+00:00:54,960 --> 00:00:58,260
+None of the fourteen had ever built anything electronic.
+
+14
+00:00:58,900 --> 00:01:03,280
+Six of them had arthritis, which made it hard to work with small things.
+
+15
+00:01:03,560 --> 00:01:08,200
+And six had a smartphone, mostly for calls, messages and photos.
+
+16
+00:01:10,040 --> 00:01:12,220
+It started with conversations.
+
+17
+00:01:12,740 --> 00:01:17,340
+Women at the centre had told our team that they'd like to learn more about technology,
+
+18
+00:01:17,340 --> 00:01:20,420
+but not necessarily on a phone or a tablet.
+
+19
+00:01:20,740 --> 00:01:22,500
+They found those isolating.
+
+20
+00:01:22,960 --> 00:01:25,460
+What they liked was making things.
+
+21
+00:01:25,860 --> 00:01:27,940
+Sewing, knitting, painting.
+
+22
+00:01:28,620 --> 00:01:34,320
+So we brought a kit. It's made of foam blocks wrapped in tape that conducts electricity.
+
+23
+00:01:34,660 --> 00:01:37,600
+You push the blocks together, and a light goes on.
+
+24
+00:01:37,940 --> 00:01:42,760
+It was first developed for people with intellectual disabilities, and it's very easy
+
+25
+00:01:42,760 --> 00:01:47,520
+to use. The women who were there that day played with it, and quickly found out how
+
+26
+00:01:47,520 --> 00:01:50,300
+it works. But nobody wanted to make one.
+
+27
+00:01:50,720 --> 00:01:54,820
+"Children would like to make them," they said, "but it is not for grandmas."
+
+28
+00:01:55,420 --> 00:01:57,720
+One of them explained what she'd like instead.
+
+29
+00:01:58,340 --> 00:02:03,420
+She sews her own clothes and handbags, and she could imagine a handbag with lights.
+
+30
+00:02:03,800 --> 00:02:05,340
+Something to give to somebody.
+
+31
+00:02:05,620 --> 00:02:11,360
+So we kept the tape and dropped the blocks, and the result was a card that lights up.
+
+32
+00:02:11,560 --> 00:02:15,920
+It works like this. You make the front first, as a collage.
+
+33
+00:02:16,300 --> 00:02:18,560
+Then you decide where the lights should go.
+
+34
+00:02:18,900 --> 00:02:24,000
+On a second piece of cardboard, behind the front, you stick down strips of the silver
+
+35
+00:02:24,000 --> 00:02:27,100
+tape, from the battery to the light and back again.
+
+36
+00:02:27,500 --> 00:02:32,200
+The tape is the wire. If you get it wrong, you peel it off and move it.
+
+37
+00:02:32,560 --> 00:02:38,860
+Things did go wrong. One woman wanted two blue lights, for the eyes of her seahorses.
+
+38
+00:02:39,080 --> 00:02:44,360
+Only one of them worked, while somebody else had two red ones, and both were on.
+
+39
+00:02:44,620 --> 00:02:48,060
+It turns out that two blue lights need two batteries.
+
+40
+00:02:48,400 --> 00:02:50,740
+The workshop took about three hours.
+
+41
+00:02:51,300 --> 00:02:54,640
+At the end, all fourteen had a card to show.
+
+42
+00:02:55,280 --> 00:02:57,760
+What do you think some of these women did next?
+
+43
+00:03:01,160 --> 00:03:06,880
+They went into teaching. Four of them came to us, and said they wanted to run the workshop
+
+44
+00:03:06,880 --> 00:03:10,720
+themselves, for the children who come to the centre after school.
+
+45
+00:03:11,380 --> 00:03:16,600
+Three of the four manage the centre from day to day, so they were used to organising
+
+46
+00:03:16,600 --> 00:03:19,760
+things. But electronics was new to them too.
+
+47
+00:03:20,560 --> 00:03:24,540
+The second workshop took place just three days after the first.
+
+48
+00:03:25,080 --> 00:03:28,540
+We were asked to bring the material, and to help if they got stuck.
+
+49
+00:03:29,580 --> 00:03:34,520
+Fifteen children made cards that afternoon, between nine and fifteen years old.
+
+50
+00:03:34,780 --> 00:03:37,380
+A few others preferred to play their own games.
+
+51
+00:03:37,820 --> 00:03:40,000
+And the women had changed the plan.
+
+52
+00:03:40,340 --> 00:03:44,460
+We had begun with an overview, and explained how a circuit works.
+
+53
+00:03:44,820 --> 00:03:50,100
+They left that out. They held up a finished card, and asked: do you want to make something
+
+54
+00:03:50,100 --> 00:03:55,740
+like this? After that it went as before: first the picture, and then the lights.
+
+55
+00:03:56,280 --> 00:04:02,520
+One of them told us why. Starting from scratch is tough, she said, when you're not sure
+
+56
+00:04:02,520 --> 00:04:08,260
+what to do. If you begin with a template, you don't get confused, and you can ask questions
+
+57
+00:04:08,260 --> 00:04:09,500
+if you want to learn more.
+
+58
+00:04:11,660 --> 00:04:16,060
+When a child had a problem, they decided quickly whether they could solve it,
+
+59
+00:04:16,060 --> 00:04:17,680
+or whether to call one of us.
+
+60
+00:04:17,940 --> 00:04:20,300
+They knew where their own knowledge ended.
+
+61
+00:04:21,080 --> 00:04:25,460
+So what had they learned? They didn't have the technical words.
+
+62
+00:04:25,660 --> 00:04:30,460
+But one of them could tell you that the long leg of the light has to go to the red wire,
+
+63
+00:04:30,460 --> 00:04:34,920
+or it won't work. Another one said that if you connect too many lights,
+
+64
+00:04:35,080 --> 00:04:40,860
+they flicker and go dull. It was enough to get going, but we didn't give anybody a test,
+
+65
+00:04:40,860 --> 00:04:44,080
+so I can't tell you how much each of them understood.
+
+66
+00:04:44,600 --> 00:04:48,200
+I also can't tell you how much they still knew a month later.
+
+67
+00:04:48,980 --> 00:04:52,440
+The paper follows one group, through two workshops.
+
+68
+00:04:52,440 --> 00:04:54,380
+And it was a special group.
+
+69
+00:04:54,740 --> 00:04:58,120
+In Japan, many older people enjoy crafts.
+
+70
+00:04:58,500 --> 00:05:02,240
+The centre is run by residents, and people there know each other.
+
+71
+00:05:02,700 --> 00:05:07,660
+Our team had been working with them for more than five years, and the paper says that
+
+72
+00:05:07,660 --> 00:05:13,240
+this mattered a lot. With strangers, the women might have been too polite to tell us
+
+73
+00:05:13,240 --> 00:05:14,680
+that they didn't want the blocks.
+
+74
+00:05:15,320 --> 00:05:19,560
+Then we'd have run a workshop that was easy to follow, and that nobody cared about.
+
+75
+00:05:20,020 --> 00:05:22,760
+And there were always several of us in the room to help.
+
+76
+00:05:23,080 --> 00:05:26,720
+The remark about the grandmas changed the whole project.
+
+77
+00:05:27,100 --> 00:05:29,140
+The first kit was easy enough.
+
+78
+00:05:29,200 --> 00:05:33,140
+It just didn't lead to anything they wanted to have, or to give away.
+
+79
+00:05:33,500 --> 00:05:39,340
+So if you'd like to show somebody older a piece of technology, you could ask first what
+
+80
+00:05:39,340 --> 00:05:44,040
+they enjoy making. The women didn't take their cards home straight away,
+
+81
+00:05:44,200 --> 00:05:49,100
+by the way. They left them on display in the community centre until New Year was over,
+
+82
+00:05:49,100 --> 00:05:51,200
+so that everybody could see them.
+
+83
+00:05:51,420 --> 00:05:57,140
+"They'd definitely think, wow, you can make something like that!", one of them said.
+
+84
+00:05:57,880 --> 00:06:02,400
+The paper is called "Sticking With Electronics for Crafting Practices".
+
+85
+00:06:02,989 --> 00:06:09,260
+Giulia Barbareschi led the work at Keio University, with Chihiro Sato, Seray Senyer,
+
+86
+00:06:09,580 --> 00:06:16,380
+Michael Pan Junpeng, Jianrui Zhao, Dunya Chen, Kirsten Ellis from Monash University
+
+87
+00:06:16,380 --> 00:06:22,820
+in Australia, and me. It came out in twenty twenty-five, at the CHI conference in Yokohama.
+
+88
+00:06:23,060 --> 00:06:25,660
+The link is in the notes. Thanks for listening.
+

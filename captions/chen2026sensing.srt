@@ -1,0 +1,328 @@
+1
+00:00:00,000 --> 00:00:03,740
+Can you learn to sing by watching the muscles in your own throat?
+
+2
+00:00:04,180 --> 00:00:08,480
+That's the question in this paper, and I'm one of the people who wrote it.
+
+3
+00:00:08,740 --> 00:00:14,440
+My name is Kai Kunze, and what's speaking here is an AI copy of my voice.
+
+4
+00:00:14,680 --> 00:00:21,040
+It won't sing, I promise. Put a finger on your Adam's apple, and slide it down a little,
+
+5
+00:00:21,040 --> 00:00:22,960
+until you feel a small dip.
+
+6
+00:00:23,440 --> 00:00:26,320
+Now hum a low note, and go up.
+
+7
+00:00:27,099 --> 00:00:30,220
+Somewhere under your finger, a small muscle is at work.
+
+8
+00:00:30,440 --> 00:00:35,580
+It helps to tighten your vocal cords, and when they get tighter, the note goes up.
+
+9
+00:00:35,900 --> 00:00:38,780
+If you learn the piano, you can look at your hands.
+
+10
+00:00:39,080 --> 00:00:40,880
+A singer can't look at anything.
+
+11
+00:00:41,120 --> 00:00:45,400
+You hear the note, you hear that it's wrong, and then you try something else.
+
+12
+00:00:45,660 --> 00:00:49,560
+A teacher can help, but the teacher can't see the muscle either.
+
+13
+00:00:51,300 --> 00:00:53,980
+We tried two ways of making it visible.
+
+14
+00:00:54,530 --> 00:00:59,300
+The first is a pair of small sensors, stuck to the skin on the front of the neck.
+
+15
+00:00:59,580 --> 00:01:04,340
+They pick up the tiny electrical signals that a muscle gives off when it works,
+
+16
+00:01:04,340 --> 00:01:07,320
+and you see them as a moving curve on a screen.
+
+17
+00:01:07,720 --> 00:01:12,380
+The second is ultrasound, the same kind of picture you may know from a doctor.
+
+18
+00:01:12,700 --> 00:01:17,480
+You hold the probe against your throat, and on the screen you see your vocal cords,
+
+19
+00:01:17,480 --> 00:01:19,240
+in grainy black and white.
+
+20
+00:01:19,920 --> 00:01:24,160
+First we had to find out whether a good singer looks different from the inside.
+
+21
+00:01:24,900 --> 00:01:27,320
+Sixteen people sang scales for us.
+
+22
+00:01:27,760 --> 00:01:32,220
+Three of them had more than ten years of professional training, and three were amateurs
+
+23
+00:01:32,220 --> 00:01:37,260
+who knew the basics. The rest were beginners, and most beginners couldn't hit the notes
+
+24
+00:01:37,260 --> 00:01:39,920
+properly, so we compared the other two groups.
+
+25
+00:01:40,260 --> 00:01:44,140
+In the professionals, the muscle signal was clearly steadier.
+
+26
+00:01:44,340 --> 00:01:49,320
+In the ultrasound pictures, we measured how long the vocal cords were, and there the
+
+27
+00:01:49,320 --> 00:01:51,360
+difference between the groups could be chance.
+
+28
+00:01:51,600 --> 00:01:56,820
+That gave us recordings of how it looks when an expert does it, and something to copy.
+
+29
+00:01:57,180 --> 00:02:03,020
+Now it's your turn. You like karaoke, and you've never had any professional training.
+
+30
+00:02:03,240 --> 00:02:06,620
+That describes all twelve people in the second study.
+
+31
+00:02:06,840 --> 00:02:09,960
+You practise for five minutes, three times.
+
+32
+00:02:10,360 --> 00:02:12,540
+Once you only listen to the expert.
+
+33
+00:02:12,840 --> 00:02:17,600
+Once you also see the curve of your muscle, and try to match it to the expert's.
+
+34
+00:02:17,600 --> 00:02:21,160
+And once, you watch your vocal cords on the ultrasound.
+
+35
+00:02:21,600 --> 00:02:25,360
+Before and after, we measure how steady your muscle is.
+
+36
+00:02:25,660 --> 00:02:31,500
+So what's your guess? After five minutes of practice with the curve, is the muscle steadier
+
+37
+00:02:31,500 --> 00:02:37,760
+than before? No. It was less steady.
+
+38
+00:02:38,020 --> 00:02:41,640
+And here's the odd part. People felt the opposite.
+
+39
+00:02:42,100 --> 00:02:47,300
+They were asked how much they agreed with the sentence "I am in full control of what
+
+40
+00:02:47,300 --> 00:02:51,940
+I do", and they agreed more after the curve than after the ultrasound.
+
+41
+00:02:52,500 --> 00:02:57,300
+One of them said that following the chart helped, and made the voice less tired.
+
+42
+00:02:57,980 --> 00:03:00,400
+The paper offers two explanations.
+
+43
+00:03:00,960 --> 00:03:06,280
+Watching a wobbly line while you sing is a lot to do at once, and it may simply have
+
+44
+00:03:06,280 --> 00:03:11,940
+distracted them. Or it's what happens when you start to control something on purpose
+
+45
+00:03:11,940 --> 00:03:13,720
+that used to run by itself.
+
+46
+00:03:14,100 --> 00:03:17,060
+It can get worse for a while before it gets better.
+
+47
+00:03:17,560 --> 00:03:20,100
+Five minutes can't tell you which one is right.
+
+48
+00:03:20,820 --> 00:03:23,380
+With the ultrasound, it was a bit different.
+
+49
+00:03:23,780 --> 00:03:28,720
+The vocal cords looked slightly longer after practice, but that could be chance.
+
+50
+00:03:29,260 --> 00:03:32,740
+People also found it clearly more effort than the curve.
+
+51
+00:03:33,120 --> 00:03:37,480
+One said it was hard to bring the voice to the exact position they wanted.
+
+52
+00:03:40,540 --> 00:03:44,880
+We also played the recordings to three people who know music well.
+
+53
+00:03:45,240 --> 00:03:50,720
+Their scores went up slightly after the ultrasound, and down slightly after the curve.
+
+54
+00:03:51,000 --> 00:03:54,060
+The changes were small, though, and they could be chance.
+
+55
+00:03:55,180 --> 00:03:59,580
+Later we asked six of the twelve to come back and sing Little Star.
+
+56
+00:04:00,000 --> 00:04:02,280
+This time the curve came out ahead.
+
+57
+00:04:02,540 --> 00:04:07,740
+They were closer to the right notes, by about eight hertz on average, and the gain with
+
+58
+00:04:07,740 --> 00:04:12,660
+ultrasound was smaller. But that's six people, so it could be chance.
+
+59
+00:04:12,940 --> 00:04:15,640
+The paper doesn't say how much later that was.
+
+60
+00:04:16,600 --> 00:04:19,839
+Then we took the sensors to people who really sing.
+
+61
+00:04:20,339 --> 00:04:25,480
+Fifteen boys between thirteen and seventeen, all with some training, were rehearsing
+
+62
+00:04:25,480 --> 00:04:30,520
+a musical. The ultrasound stayed at home, because it's too bulky if you want to move.
+
+63
+00:04:30,900 --> 00:04:36,020
+They sang a passage, got feedback from a vocal coach, and then looked at their curves
+
+64
+00:04:36,020 --> 00:04:40,440
+together. They liked that they could see exactly where something went wrong.
+
+65
+00:04:40,760 --> 00:04:44,940
+One of the basses saw how steady his curve was, and was relieved.
+
+66
+00:04:45,320 --> 00:04:51,520
+But they had doubts too. One said, "When the machine thinks it's good, everyone thinks
+
+67
+00:04:51,520 --> 00:04:55,820
+it's good." And another one: "A human being is not a machine."
+
+68
+00:04:56,280 --> 00:04:59,640
+The coach tells you what to try next, and the curve doesn't.
+
+69
+00:04:59,800 --> 00:05:04,520
+So they wanted both. There's a catch in that last study.
+
+70
+00:05:04,840 --> 00:05:09,520
+The boys were compared with a grown woman, because the song was written for a soprano.
+
+71
+00:05:09,960 --> 00:05:13,780
+Their throats are built differently, and their voices were still changing.
+
+72
+00:05:14,240 --> 00:05:18,440
+Some of the gap between the curves may come from that, and not from skill.
+
+73
+00:05:18,760 --> 00:05:24,900
+And apart from the six who came back, nobody was followed over time, so we can't say
+
+74
+00:05:24,900 --> 00:05:26,700
+what a month of practice would do.
+
+75
+00:05:27,020 --> 00:05:29,780
+I'd remember the twelve karaoke singers.
+
+76
+00:05:30,020 --> 00:05:33,960
+They felt in control while their muscle was getting less steady.
+
+77
+00:05:34,320 --> 00:05:40,100
+If you ever learn with a screen like this, enjoy the curve, and let somebody with good
+
+78
+00:05:40,100 --> 00:05:47,280
+ears listen as well. The paper is called "Sensing Your Vocals", and Kanyu Chen at Keio
+
+79
+00:05:47,280 --> 00:05:51,740
+University in Tokyo led the work, with colleagues in Japan and Germany.
+
+80
+00:05:51,740 --> 00:05:56,740
+It came out in twenty twenty-six, at the CHI conference in Barcelona.
+
+81
+00:05:57,020 --> 00:05:58,680
+You'll find the link in the notes.
+
+82
+00:05:58,940 --> 00:05:59,920
+Thanks for listening.
+

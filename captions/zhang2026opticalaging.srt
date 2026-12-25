@@ -1,0 +1,316 @@
+1
+00:00:00,000 --> 00:00:05,740
+What does it feel like when small print stops being sharp, and your arms get too short
+
+2
+00:00:05,740 --> 00:00:12,420
+to read? I'm Kai Kunze, you're hearing an AI copy of my voice, and this paper is about
+
+3
+00:00:12,420 --> 00:00:15,820
+trying on older eyes. I'm one of its authors.
+
+4
+00:00:16,140 --> 00:00:17,740
+It takes about six minutes.
+
+5
+00:00:18,400 --> 00:00:20,360
+Rest your chin on a table.
+
+6
+00:00:20,680 --> 00:00:26,340
+In front of you is a small board with printed text on it, and the text is nonsense,
+
+7
+00:00:26,340 --> 00:00:28,220
+so you can't guess the words.
+
+8
+00:00:28,779 --> 00:00:31,080
+The board slowly comes closer.
+
+9
+00:00:31,400 --> 00:00:37,460
+As soon as the letters stay blurry, you say so, the board stops, and we note how far
+
+10
+00:00:37,460 --> 00:00:43,280
+away it is. You do this four times, and you're wearing a pair of black glasses with
+
+11
+00:00:43,280 --> 00:00:49,440
+two small round lenses. In one round they only correct your eyesight, if you need that.
+
+12
+00:00:49,720 --> 00:00:54,780
+In the other three, they make you see as if you were in your forties, your fifties,
+
+13
+00:00:54,800 --> 00:01:01,000
+or your sixties. When you look at something close, the lens inside your eye has to bend
+
+14
+00:01:01,000 --> 00:01:05,480
+a little. With age it gets stiffer, and then it can't bend enough.
+
+15
+00:01:05,700 --> 00:01:12,020
+That's called presbyopia. It usually starts to show after forty, and hardly anybody
+
+16
+00:01:12,020 --> 00:01:17,800
+escapes it. The lenses in these glasses can change their strength while you wear them.
+
+17
+00:01:18,160 --> 00:01:22,960
+Between them sits a sensor that measures how far away the thing in front of you is.
+
+18
+00:01:22,960 --> 00:01:28,040
+If it's closer than a certain distance, the lenses change, and it goes blurry.
+
+19
+00:01:28,460 --> 00:01:31,080
+Hold it further away, and it's sharp again.
+
+20
+00:01:31,500 --> 00:01:37,560
+The glasses are a real product, made to help people see clearly both near and far.
+
+21
+00:01:37,860 --> 00:01:40,020
+We used them the other way round.
+
+22
+00:01:42,580 --> 00:01:45,620
+Why would you want to make somebody's eyes worse?
+
+23
+00:01:46,200 --> 00:01:48,640
+Think of the label on a medicine bottle.
+
+24
+00:01:48,640 --> 00:01:54,120
+The person who designs it may be young, and may never have had to hold a bottle at arm's
+
+25
+00:01:54,120 --> 00:01:58,940
+length. Designers do get rules, like a minimum size for the letters.
+
+26
+00:01:59,180 --> 00:02:03,100
+But a rule doesn't tell you what the label looks like to your parents.
+
+27
+00:02:03,400 --> 00:02:09,380
+You can simulate bad eyesight in virtual reality too, but there it's hard to pick up
+
+28
+00:02:09,380 --> 00:02:11,340
+the real bottle and turn it around.
+
+29
+00:02:12,020 --> 00:02:16,760
+Nineteen people tried the glasses, and they were between eighteen and thirty-five.
+
+30
+00:02:17,380 --> 00:02:22,310
+Without the ageing effect, they could typically bring the text as close as thirteen
+
+31
+00:02:22,310 --> 00:02:24,080
+centimetres before it blurred.
+
+32
+00:02:24,600 --> 00:02:26,880
+Now switch the glasses to sixty.
+
+33
+00:02:27,260 --> 00:02:29,580
+How far away does the page have to be?
+
+34
+00:02:34,060 --> 00:02:34,860
+Seventy-eight centimetres.
+
+35
+00:02:35,200 --> 00:02:38,600
+For many of us, that's about as far as the arm goes.
+
+36
+00:02:38,880 --> 00:02:41,440
+In the fifties setting, it was thirty-eight.
+
+37
+00:02:42,100 --> 00:02:44,480
+These distances weren't a discovery.
+
+38
+00:02:44,480 --> 00:02:49,280
+We had set the glasses that way, using published averages for each age,
+
+39
+00:02:49,400 --> 00:02:52,260
+and the test checked that they do what they're told.
+
+40
+00:02:52,600 --> 00:02:56,700
+They did, and the results were very similar from person to person.
+
+41
+00:02:57,120 --> 00:02:59,080
+Then came the second part.
+
+42
+00:02:59,440 --> 00:03:04,940
+Everyone kept the glasses on for twenty minutes, set to fifty, and did ordinary things.
+
+43
+00:03:05,180 --> 00:03:10,460
+They read food packaging, posters and medicine bottles, and they answered messages on
+
+44
+00:03:10,460 --> 00:03:15,740
+their phones. To make sure they really read everything, they had to say some of it out
+
+45
+00:03:15,740 --> 00:03:19,240
+loud, such as an allergy warning or an expiry date.
+
+46
+00:03:19,620 --> 00:03:22,460
+Many were astonished at how hard it was.
+
+47
+00:03:22,860 --> 00:03:27,800
+One said, "my hands become sore after holding items away for a few minutes."
+
+48
+00:03:28,300 --> 00:03:33,560
+There was also a worry about the future: "If it will be like that, then I'm worried."
+
+49
+00:03:34,000 --> 00:03:39,440
+Before they started, people rated what they knew about presbyopia, and the typical answer
+
+50
+00:03:39,440 --> 00:03:44,800
+was two out of seven. Afterwards we asked how confident they were that they understood
+
+51
+00:03:44,800 --> 00:03:47,320
+it, and the typical answer was six.
+
+52
+00:03:49,320 --> 00:03:54,200
+We also gave the glasses to a professional product designer and a design student.
+
+53
+00:03:54,620 --> 00:03:59,260
+Both had to design a medicine bottle and its label for people with presbyopia,
+
+54
+00:03:59,520 --> 00:04:02,860
+first in their usual way, and then with the glasses on.
+
+55
+00:04:03,160 --> 00:04:07,920
+The student had already picked larger letters, and then made them larger still.
+
+56
+00:04:07,920 --> 00:04:12,100
+The professional made the whole bottle bigger, and the print with it.
+
+57
+00:04:12,320 --> 00:04:14,880
+The student also found a handy trick.
+
+58
+00:04:15,040 --> 00:04:20,240
+With one eye closed, everything looked normal again, so you can compare without taking
+
+59
+00:04:20,240 --> 00:04:26,180
+the glasses off. That's two people and one bottle, so it's a first look and no more.
+
+60
+00:04:26,320 --> 00:04:30,320
+And the paper doesn't report how older people got on with the new bottles.
+
+61
+00:04:30,980 --> 00:04:33,700
+The glasses don't get everything right, either.
+
+62
+00:04:34,299 --> 00:04:39,400
+Before the study, we talked to four people in their fifties and sixties who have presbyopia.
+
+63
+00:04:39,720 --> 00:04:44,320
+Some of them described something like a double image, or a ghost of the letters.
+
+64
+00:04:44,560 --> 00:04:47,240
+The glasses only make an even blur.
+
+65
+00:04:47,540 --> 00:04:52,140
+You also see less of the room through them, and some people found that uncomfortable.
+
+66
+00:04:52,820 --> 00:04:56,340
+And twenty minutes of blur isn't the same as living with it.
+
+67
+00:04:56,680 --> 00:05:00,100
+People get used to things, and they find their own ways around them.
+
+68
+00:05:00,720 --> 00:05:05,440
+Researchers who study disability have warned that a simulation can leave you thinking
+
+69
+00:05:05,440 --> 00:05:07,460
+you understand more than you do.
+
+70
+00:05:07,720 --> 00:05:09,740
+The paper takes that seriously.
+
+71
+00:05:10,080 --> 00:05:15,160
+It says the glasses should come on top of talking to people who have presbyopia,
+
+72
+00:05:15,160 --> 00:05:20,420
+and shouldn't replace it. So if you make things that other people have to read,
+
+73
+00:05:20,680 --> 00:05:24,520
+a pair like this could help you catch the worst mistakes early.
+
+74
+00:05:24,820 --> 00:05:29,120
+After that, hand the bottle to somebody who's sixty, and ask.
+
+75
+00:05:29,120 --> 00:05:36,300
+The paper is called "OpticalAging: Real-time Presbyopia Simulation for Inclusive Design
+
+76
+00:05:36,300 --> 00:05:41,700
+via Tunable Lenses". Qing Zhang at the University of Tokyo led the work.
+
+77
+00:05:41,900 --> 00:05:46,400
+It was published in twenty twenty-six, at the Augmented Humans conference,
+
+78
+00:05:46,700 --> 00:05:48,180
+and the link is in the notes.
+
+79
+00:05:48,460 --> 00:05:49,460
+Thanks for listening.
+

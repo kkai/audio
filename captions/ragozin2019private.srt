@@ -1,0 +1,328 @@
+1
+00:00:00,000 --> 00:00:02,680
+How do you stop people reading over your shoulder?
+
+2
+00:00:03,180 --> 00:00:06,800
+I'm Kai Kunze, and this is about a paper I worked on.
+
+3
+00:00:07,000 --> 00:00:11,580
+It takes about six minutes, and the voice is an AI copy of mine.
+
+4
+00:00:11,940 --> 00:00:16,460
+You've come with another person, and the two of you sit down side by side,
+
+5
+00:00:16,660 --> 00:00:18,240
+as close as you would on a train.
+
+6
+00:00:18,620 --> 00:00:20,960
+You get a tablet with a text on it.
+
+7
+00:00:21,200 --> 00:00:23,560
+The other person gets the unpleasant job.
+
+8
+00:00:23,780 --> 00:00:26,260
+They have to spy on you, and read along.
+
+9
+00:00:26,839 --> 00:00:31,280
+Afterwards, you both answer the same questions about the text, separately.
+
+10
+00:00:31,520 --> 00:00:36,660
+So we can see how much you understood, and also how much your neighbour got out of it.
+
+11
+00:00:37,060 --> 00:00:42,520
+You read three texts. Along the bottom edge of the tablet there's a thin black bar.
+
+12
+00:00:42,760 --> 00:00:46,540
+That's an eye tracker, a sensor that follows where you're looking.
+
+13
+00:00:46,800 --> 00:00:50,820
+The first text is easy to describe: it's a normal page.
+
+14
+00:00:51,300 --> 00:00:55,960
+With the other two, the tablet shows you the real words only in the place you're looking
+
+15
+00:00:55,960 --> 00:00:59,500
+at, in a circle a bit less than four centimetres wide.
+
+16
+00:00:59,840 --> 00:01:02,660
+Move your eyes, and the circle moves with them.
+
+17
+00:01:02,960 --> 00:01:05,120
+So what's on the rest of the page?
+
+18
+00:01:05,400 --> 00:01:11,000
+We tried two things. In one version, all the other letters turn into underscores,
+
+19
+00:01:11,000 --> 00:01:13,420
+so the page is mostly empty lines.
+
+20
+00:01:13,700 --> 00:01:17,320
+In the other version, the whole rest of the text is scrambled.
+
+21
+00:01:17,320 --> 00:01:22,940
+It still looks like a full page, but every word outside the circle looks like a bunch
+
+22
+00:01:22,940 --> 00:01:27,920
+of random letters. The idea behind it is simple.
+
+23
+00:01:28,180 --> 00:01:32,980
+You and your neighbour are looking at the same screen, but only you decide where the
+
+24
+00:01:32,980 --> 00:01:37,800
+eyes go next. Usually, when people talk about eye tracking and privacy,
+
+25
+00:01:38,080 --> 00:01:40,060
+they worry about what it gives away.
+
+26
+00:01:40,540 --> 00:01:43,320
+Here, we wanted to use it to protect somebody.
+
+27
+00:01:43,320 --> 00:01:47,080
+And it's hard to stop people next to you from catching a glimpse.
+
+28
+00:01:47,660 --> 00:01:53,080
+Earlier research found that people who do it like text best, more than pictures or games.
+
+29
+00:01:53,440 --> 00:01:55,360
+Most of them don't mean any harm.
+
+30
+00:01:55,480 --> 00:01:59,640
+They're curious. But it still doesn't feel good when it happens to you.
+
+31
+00:02:00,080 --> 00:02:04,220
+There are filters you can stick on a screen, which block the view from the side.
+
+32
+00:02:04,680 --> 00:02:08,340
+They also take away some of the light, and that can make reading harder.
+
+33
+00:02:08,820 --> 00:02:11,620
+With software, you could leave the screen as it is.
+
+34
+00:02:12,260 --> 00:02:14,780
+Twelve people took part, two at a time.
+
+35
+00:02:15,120 --> 00:02:18,340
+Now put yourself in the other chair, and be the spy.
+
+36
+00:02:18,620 --> 00:02:21,920
+You're trying to follow a text on somebody else's tablet.
+
+37
+00:02:22,300 --> 00:02:27,200
+Which page would annoy you more: the one that's mostly empty, or the one that's full
+
+38
+00:02:27,200 --> 00:02:33,100
+of nonsense? It was the nonsense.
+
+39
+00:02:33,100 --> 00:02:39,800
+And by a long way. We asked the spies to rate how frustrating it was, on a scale up
+
+40
+00:02:39,800 --> 00:02:43,980
+to a hundred. With the normal page, they were a little under fifty.
+
+41
+00:02:44,320 --> 00:02:47,160
+With the scrambled one, they were above eighty.
+
+42
+00:02:47,580 --> 00:02:50,420
+They also said that it took a lot more effort.
+
+43
+00:02:51,040 --> 00:02:54,160
+The empty page did something we hadn't wanted.
+
+44
+00:02:54,580 --> 00:02:58,680
+On average, the spies found it less work than the normal page.
+
+45
+00:02:59,100 --> 00:03:02,860
+That difference could be chance, but they could tell us why.
+
+46
+00:03:03,300 --> 00:03:08,740
+If there's only one readable spot on the whole page, you know exactly where to look.
+
+47
+00:03:09,170 --> 00:03:12,460
+You can see when the reader starts, and how fast they go.
+
+48
+00:03:12,840 --> 00:03:18,660
+One of them said, "It's easy to spy as it's easy to see where the user is looking at."
+
+49
+00:03:19,940 --> 00:03:23,300
+Now for the part that matters most if you've got a secret.
+
+50
+00:03:23,660 --> 00:03:25,960
+Did the spies understand less?
+
+51
+00:03:26,460 --> 00:03:30,720
+With the normal page, they got roughly three quarters of the questions right.
+
+52
+00:03:31,040 --> 00:03:34,600
+With both of our versions, it was a bit over sixty percent.
+
+53
+00:03:35,240 --> 00:03:37,520
+That's lower, but it could be chance.
+
+54
+00:03:37,520 --> 00:03:41,440
+And sixty percent is still a lot, if you were hoping for zero.
+
+55
+00:03:41,860 --> 00:03:46,380
+So we can say that the scrambled page made spying harder work.
+
+56
+00:03:46,520 --> 00:03:49,000
+We can't say that it stopped anybody.
+
+57
+00:03:49,580 --> 00:03:53,000
+To be fair to the tablet, our spies had it easy.
+
+58
+00:03:53,220 --> 00:03:57,200
+They knew when the reading started, and they could give it their full attention.
+
+59
+00:03:57,720 --> 00:04:01,140
+Somebody on a train looks over late, and looks away again.
+
+60
+00:04:01,400 --> 00:04:06,680
+With the moving circle, whatever they missed is gone, and they can't go back and read
+
+61
+00:04:06,680 --> 00:04:08,780
+it. And what about the reader?
+
+62
+00:04:09,120 --> 00:04:14,255
+The reading speed was nearly the same in all three versions, around two hundred and
+
+63
+00:04:14,255 --> 00:04:19,160
+fifty words a minute. People did take a minute or two longer with our versions,
+
+64
+00:04:19,339 --> 00:04:21,480
+on average, but that could be chance.
+
+65
+00:04:21,980 --> 00:04:27,640
+But on average, the readers also rated the scrambled page as more frustrating than the
+
+66
+00:04:27,640 --> 00:04:30,240
+normal one. That could be chance as well.
+
+67
+00:04:30,700 --> 00:04:35,120
+Two people even liked the page with the underscores better than normal reading.
+
+68
+00:04:35,740 --> 00:04:40,460
+One reader said it helped with concentrating, because all the other words were gone.
+
+69
+00:04:41,120 --> 00:04:45,100
+There are some things you should know before you ask for this on your phone.
+
+70
+00:04:45,500 --> 00:04:50,620
+It was a tablet and not a phone, and the bar with the eye tracker was longer than the
+
+71
+00:04:50,620 --> 00:04:56,380
+tablet itself. The tablet got uncomfortably hot when we tried to record the eye movements,
+
+72
+00:04:56,600 --> 00:05:01,720
+so we left that out. For some people, the tracker didn't quite hit the right spot.
+
+73
+00:05:02,460 --> 00:05:05,800
+All of them read in English, and none of them had grown up with it.
+
+74
+00:05:05,960 --> 00:05:09,060
+And we did this in a room, not on a real train.
+
+75
+00:05:09,420 --> 00:05:14,420
+If you ever design something like this, try it out with somebody who really wants to
+
+76
+00:05:14,420 --> 00:05:20,200
+peek. The empty page looks like the safer choice, and it was a spy who could tell us
+
+77
+00:05:20,200 --> 00:05:25,940
+what's wrong with it. Kirill Ragozin led this work at Keio University, with colleagues
+
+78
+00:05:25,940 --> 00:05:29,540
+in Osaka and at the University of Hagen in Germany.
+
+79
+00:05:29,540 --> 00:05:36,060
+The paper is called "Private Reader: Using Eye Tracking to Improve Reading Privacy in
+
+80
+00:05:36,060 --> 00:05:42,660
+Public Spaces", and it was presented in twenty nineteen at MobileHCI, a conference about
+
+81
+00:05:42,660 --> 00:05:45,500
+mobile devices. The link is in the notes.
+
+82
+00:05:45,740 --> 00:05:49,280
+Thanks for listening, on the train or anywhere else.
+

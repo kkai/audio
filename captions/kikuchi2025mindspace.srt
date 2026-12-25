@@ -1,0 +1,344 @@
+1
+00:00:00,000 --> 00:00:05,680
+Would a short break do you more good if something soft lay on your chest and breathed?
+
+2
+00:00:06,040 --> 00:00:10,520
+I'm Kai Kunze, and you're listening to an AI copy of my voice.
+
+3
+00:00:10,860 --> 00:00:14,860
+For the next six minutes or so, it's about a paper I worked on.
+
+4
+00:00:15,500 --> 00:00:17,580
+First, you have to work a little.
+
+5
+00:00:17,880 --> 00:00:21,920
+You sit at a laptop, and names of colours appear on the screen.
+
+6
+00:00:22,520 --> 00:00:24,900
+Sometimes the word and the ink match.
+
+7
+00:00:25,280 --> 00:00:29,700
+Sometimes they don't, so you might get the word "green" in red letters.
+
+8
+00:00:30,000 --> 00:00:33,020
+You have to answer quickly and not get mixed up.
+
+9
+00:00:33,260 --> 00:00:38,780
+It's called a Stroop test, and here it stands in for a demanding piece of work.
+
+10
+00:00:39,340 --> 00:00:45,020
+Then you get a break. You lie down in one of those reclining garden chairs that lift
+
+11
+00:00:45,020 --> 00:00:48,540
+your legs. You put on headphones that keep the noise out.
+
+12
+00:00:48,820 --> 00:00:53,020
+There are small sensors on your fingers, for your pulse and your skin.
+
+13
+00:00:53,500 --> 00:00:57,640
+And then we wrap a thick, soft arm around your upper chest.
+
+14
+00:00:58,180 --> 00:01:01,520
+It's covered in grey fabric, and it has some weight to it.
+
+15
+00:01:01,880 --> 00:01:07,400
+Inside is a long cushion made of silicone, and a hose runs from it to a pump.
+
+16
+00:01:07,780 --> 00:01:13,000
+For nine seconds, the cushion slowly fills with air, and presses against you.
+
+17
+00:01:13,220 --> 00:01:15,800
+For another nine seconds, it lets go.
+
+18
+00:01:16,060 --> 00:01:20,020
+Then it starts again. That goes on for six minutes.
+
+19
+00:01:20,500 --> 00:01:22,600
+Afterwards you go back to the colours.
+
+20
+00:01:24,460 --> 00:01:26,780
+There are two ideas behind this.
+
+21
+00:01:27,300 --> 00:01:30,480
+One is that slow breathing calms people down.
+
+22
+00:01:30,700 --> 00:01:35,840
+The other is firm pressure, the kind you get from a hug or a weighted blanket.
+
+23
+00:01:36,220 --> 00:01:39,920
+Both have been studied for a long time, but mostly separately.
+
+24
+00:01:40,260 --> 00:01:45,940
+We wanted to put them together for a very ordinary moment, the few minutes between two
+
+25
+00:01:45,940 --> 00:01:49,820
+pieces of work. Anyone can stop working for six minutes.
+
+26
+00:01:50,120 --> 00:01:52,920
+Getting your head to stop as well is harder.
+
+27
+00:01:53,560 --> 00:01:58,540
+The pump, by the way, is four big syringes, pushed and pulled by a motor.
+
+28
+00:01:58,800 --> 00:02:01,480
+An earlier version ran on a bicycle pump.
+
+29
+00:02:01,740 --> 00:02:07,140
+And in a small test beforehand, ten people helped to find the right spot for the cushion.
+
+30
+00:02:07,560 --> 00:02:11,980
+They liked it better on the upper chest than around the torso, or on the forehead.
+
+31
+00:02:12,440 --> 00:02:14,840
+Twenty-two people came to the main study.
+
+32
+00:02:15,200 --> 00:02:18,140
+Each of them had two breaks, in a random order.
+
+33
+00:02:18,500 --> 00:02:20,220
+One was with the breathing arm.
+
+34
+00:02:20,220 --> 00:02:25,180
+The other was in the same chair, with the same headphones, and nothing on the chest.
+
+35
+00:02:25,580 --> 00:02:30,040
+Now, your guess. We measured the heart, and we measured the skin.
+
+36
+00:02:30,300 --> 00:02:35,860
+When you get excited, your skin sweats a tiny bit, and a sensor can pick that up as
+
+37
+00:02:35,860 --> 00:02:41,760
+a little peak. So, with the arm breathing on their chest, did people's hearts and their
+
+38
+00:02:41,760 --> 00:02:48,140
+skin both calm down? The heart did.
+
+39
+00:02:48,720 --> 00:02:53,260
+During the plain break it went at about eighty-four beats a minute on average,
+
+40
+00:02:53,460 --> 00:02:55,820
+and with the device at about eighty-one.
+
+41
+00:02:56,380 --> 00:02:59,380
+Both were well below where people had started.
+
+42
+00:02:59,780 --> 00:03:01,660
+The skin did the opposite.
+
+43
+00:03:02,140 --> 00:03:06,360
+With the device, there were more of those little peaks than in the plain break,
+
+44
+00:03:06,500 --> 00:03:08,200
+and more than at the beginning.
+
+45
+00:03:08,440 --> 00:03:11,240
+So the body wasn't simply shutting down.
+
+46
+00:03:11,560 --> 00:03:15,800
+In the paper, we describe it as alert, yet relaxed.
+
+47
+00:03:16,000 --> 00:03:17,420
+That's our interpretation.
+
+48
+00:03:18,140 --> 00:03:23,220
+It does fit with what some people told us, that they were very aware of what was happening
+
+49
+00:03:23,220 --> 00:03:30,680
+around their chest. In the interviews, twenty of the twenty-two said that the device
+
+50
+00:03:30,680 --> 00:03:36,460
+had relaxed them. One person said it felt like an animal, and that it was calming because
+
+51
+00:03:36,460 --> 00:03:40,680
+it felt alive. Another one said it was really like a hug.
+
+52
+00:03:40,940 --> 00:03:46,300
+And somebody noticed, after drifting off for a while, that their own breathing had started
+
+53
+00:03:46,300 --> 00:03:50,340
+to follow the cushion. What about the work afterwards?
+
+54
+00:03:51,100 --> 00:03:55,760
+People answered faster after both breaks, with the arm or without it.
+
+55
+00:03:56,100 --> 00:03:58,060
+The mistakes are more interesting.
+
+56
+00:03:58,520 --> 00:04:02,040
+After the plain break, people made more of them than before.
+
+57
+00:04:02,580 --> 00:04:05,040
+After the break with the device, they didn't.
+
+58
+00:04:05,340 --> 00:04:08,960
+The numbers even went down slightly, but that could be chance.
+
+59
+00:04:09,300 --> 00:04:14,500
+They also rated the colour task as less of a burden after the break with the device.
+
+60
+00:04:14,980 --> 00:04:17,820
+After the plain break, there was no clear change.
+
+61
+00:04:18,880 --> 00:04:20,800
+It wasn't right for everyone.
+
+62
+00:04:21,120 --> 00:04:23,840
+Two people found it hard to get going again.
+
+63
+00:04:24,100 --> 00:04:29,260
+One of them said they'd become so calm that they had to wake up and force themselves
+
+64
+00:04:29,260 --> 00:04:34,800
+to concentrate. And somebody else wanted to be squeezed harder, because the light pressure
+
+65
+00:04:34,800 --> 00:04:38,780
+made them itch. There's a lot we don't know yet.
+
+66
+00:04:39,020 --> 00:04:42,940
+This was one short break of each kind, in a quiet lab.
+
+67
+00:04:43,200 --> 00:04:47,140
+The work was a test on a laptop, and not somebody's real job.
+
+68
+00:04:47,140 --> 00:04:49,080
+Most of the people were students.
+
+69
+00:04:49,420 --> 00:04:54,400
+For four of the twenty-two, the measurements weren't complete, so the numbers come from
+
+70
+00:04:54,400 --> 00:04:57,900
+eighteen. We also didn't control for things like coffee.
+
+71
+00:04:58,200 --> 00:05:01,120
+And we tested the whole thing in one go.
+
+72
+00:05:01,480 --> 00:05:05,000
+Nobody lay there with a cushion that was heavy but didn't move.
+
+73
+00:05:05,140 --> 00:05:10,240
+So I can't tell you how much comes from the breathing, and how much from having a weight
+
+74
+00:05:10,240 --> 00:05:14,060
+on your chest. The rhythm was fixed, too.
+
+75
+00:05:14,060 --> 00:05:19,320
+It came out at a bit more than three breaths a minute, for everybody, because that was
+
+76
+00:05:19,320 --> 00:05:20,820
+the best the motor could do.
+
+77
+00:05:21,100 --> 00:05:23,800
+Your own comfortable rhythm may be a different one.
+
+78
+00:05:24,000 --> 00:05:27,120
+A later version could listen to your body and adjust.
+
+79
+00:05:27,700 --> 00:05:31,640
+If you try something from this at home, you don't need the syringes.
+
+80
+00:05:31,940 --> 00:05:37,120
+Lie down properly for six minutes, away from the screen, with your ears covered.
+
+81
+00:05:37,400 --> 00:05:42,860
+That was our plain break, and in this study even that brought the heart rate down.
+
+82
+00:05:43,460 --> 00:05:49,580
+This paper goes by the name "MindSpace", with a very long subtitle about breathing movement
+
+83
+00:05:49,580 --> 00:05:55,760
+and deep touch pressure. Misaki Kikuchi led the work at Keio University in Japan,
+
+84
+00:05:56,060 --> 00:06:00,100
+together with colleagues there and at the Ruhr University in Bochum.
+
+85
+00:06:00,240 --> 00:06:05,420
+It was published in twenty twenty-five, at the German conference Mensch und Computer.
+
+86
+00:06:05,780 --> 00:06:10,420
+The link is in the notes. Thanks for listening, and enjoy your next break.
+

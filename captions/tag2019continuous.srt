@@ -1,0 +1,344 @@
+1
+00:00:00,000 --> 00:00:02,160
+Can your glasses tell when you're tired?
+
+2
+00:00:02,520 --> 00:00:06,680
+This is a paper I worked on, and I'll need about six minutes for it.
+
+3
+00:00:06,960 --> 00:00:11,000
+I'm Kai Kunze, and the voice you hear is an AI copy of mine.
+
+4
+00:00:11,440 --> 00:00:16,180
+When you get up tomorrow, you put on a pair of glasses, and you keep them on until you
+
+5
+00:00:16,180 --> 00:00:19,500
+go to bed. You take them off for the shower, or for swimming.
+
+6
+00:00:19,920 --> 00:00:21,860
+Otherwise you do what you always do.
+
+7
+00:00:22,160 --> 00:00:24,880
+That's the study, and it lasts two weeks.
+
+8
+00:00:25,280 --> 00:00:27,140
+The glasses look almost normal.
+
+9
+00:00:27,140 --> 00:00:31,580
+But there are three small pieces of metal where the frame touches your nose.
+
+10
+00:00:31,840 --> 00:00:36,140
+Your eyes have a weak electrical charge, and it shifts when they move.
+
+11
+00:00:36,400 --> 00:00:40,780
+When you blink, they move too, a little bit down and towards the nose.
+
+12
+00:00:41,100 --> 00:00:43,740
+The metal picks that up. There's no camera.
+
+13
+00:00:44,000 --> 00:00:48,720
+We also give you a phone. About every two hours, it wants something from you.
+
+14
+00:00:48,900 --> 00:00:51,500
+How sleepy do you feel, from one to nine?
+
+15
+00:00:51,920 --> 00:00:53,620
+Have you had a coffee, or a nap?
+
+16
+00:00:53,820 --> 00:00:57,620
+Then comes a small test. You look at the screen and wait.
+
+17
+00:00:57,880 --> 00:01:02,440
+After a few seconds, a pattern appears, and you tap as fast as you can.
+
+18
+00:01:02,620 --> 00:01:04,940
+You do that ten to fifteen times.
+
+19
+00:01:05,220 --> 00:01:08,680
+And if you ignore the phone, it asks again five minutes later.
+
+20
+00:01:10,180 --> 00:01:14,980
+The tapping is there because it's one of the standard ways to measure how alert somebody
+
+21
+00:01:14,980 --> 00:01:18,200
+is. The more tired you are, the slower you react.
+
+22
+00:01:18,420 --> 00:01:23,180
+That matters if you drive home late, or if you're a doctor at the end of a long shift.
+
+23
+00:01:23,180 --> 00:01:26,280
+But nobody can do a tapping test while they're driving.
+
+24
+00:01:26,520 --> 00:01:30,940
+And if you want to follow somebody's body clock in a sleep lab, that can mean measuring
+
+25
+00:01:30,940 --> 00:01:34,000
+their temperature with a probe, and not under the arm.
+
+26
+00:01:34,160 --> 00:01:38,900
+So it would be handy to have a sign of tiredness that you give off all the time,
+
+27
+00:01:39,140 --> 00:01:41,860
+without doing anything. Blinking is a candidate.
+
+28
+00:01:42,140 --> 00:01:45,740
+You need only about a third of your blinks to keep your eyes clean.
+
+29
+00:01:45,960 --> 00:01:50,560
+The rest have to do with other things, and earlier studies had found that people blink
+
+30
+00:01:50,560 --> 00:01:55,220
+more when they're tired. Most of those studies were short, and they took place in a
+
+31
+00:01:55,220 --> 00:01:59,260
+lab. We wanted to see if it also holds on a normal Tuesday.
+
+32
+00:01:59,900 --> 00:02:03,340
+Sixteen people took part, twenty-eight years old on average.
+
+33
+00:02:03,820 --> 00:02:08,460
+Together, they recorded two thousand eight hundred and sixty hours of eye movements.
+
+34
+00:02:08,780 --> 00:02:13,420
+For each tapping test, we looked at the ten minutes just before it, and counted the
+
+35
+00:02:13,420 --> 00:02:18,920
+blinks. Now make a guess. We had several things that could go together with slow reactions.
+
+36
+00:02:19,320 --> 00:02:20,940
+There was the number of blinks.
+
+37
+00:02:20,940 --> 00:02:23,160
+There was the coffee, and the nap.
+
+38
+00:02:23,300 --> 00:02:27,400
+And there was the simplest one: how sleepy people said they were.
+
+39
+00:02:27,560 --> 00:02:29,160
+Which of these would you trust?
+
+40
+00:02:32,380 --> 00:02:38,960
+The blinks. In the ten minutes before a slow test, people tended to blink more often.
+
+41
+00:02:39,160 --> 00:02:45,120
+And reactions got slower as the day went on, by a bit more than two thousandths of a
+
+42
+00:02:45,120 --> 00:02:49,960
+second for each hour. For the other things, we found no clear link.
+
+43
+00:02:50,520 --> 00:02:53,660
+Any effect of the coffee or the nap could be chance.
+
+44
+00:02:53,920 --> 00:02:57,420
+And so could the link with how sleepy people said they felt.
+
+45
+00:02:57,740 --> 00:03:03,340
+That one may surprise you, but other researchers had seen before that what people say
+
+46
+00:03:03,340 --> 00:03:08,280
+about their sleepiness, and how fast they react, go together only weakly.
+
+47
+00:03:08,580 --> 00:03:13,060
+It's a hard question to answer about yourself, especially when you're tired.
+
+48
+00:03:13,680 --> 00:03:15,580
+These are small effects, though.
+
+49
+00:03:15,960 --> 00:03:21,100
+One more blink per minute went together with a reaction that was less than two thousandths
+
+50
+00:03:21,100 --> 00:03:23,860
+of a second slower. You wouldn't notice that.
+
+51
+00:03:24,100 --> 00:03:27,460
+It only shows up when you put hundreds of tests together.
+
+52
+00:03:27,800 --> 00:03:32,680
+So if you blink a lot right now, that alone doesn't mean you should lie down.
+
+53
+00:03:34,100 --> 00:03:36,440
+Blinks also depend on what you're doing.
+
+54
+00:03:36,900 --> 00:03:38,880
+When you read, you blink less.
+
+55
+00:03:39,080 --> 00:03:41,040
+When you talk, you blink more.
+
+56
+00:03:41,600 --> 00:03:44,300
+Dry air makes a difference, and so does the light.
+
+57
+00:03:45,000 --> 00:03:49,460
+We didn't know what people were doing at any moment, because we'd asked them to just
+
+58
+00:03:49,460 --> 00:03:52,720
+live their lives. And real life is messy.
+
+59
+00:03:53,040 --> 00:03:58,060
+People touched their faces, or turned their heads quickly, and the signal got noisy.
+
+60
+00:03:58,700 --> 00:04:02,740
+Sometimes the glasses lost the connection to the phone, and nobody noticed.
+
+61
+00:04:03,140 --> 00:04:07,820
+For about a third of the tests, there was no recording of the ten minutes before.
+
+62
+00:04:08,380 --> 00:04:13,240
+Two people had such slow reaction times that we left them out, because something had
+
+63
+00:04:13,240 --> 00:04:15,620
+probably gone wrong with the phone or the test.
+
+64
+00:04:16,220 --> 00:04:18,279
+And the glasses missed some blinks.
+
+65
+00:04:18,620 --> 00:04:23,820
+On average they counted about eleven a minute, and fifteen to twenty would be normal.
+
+66
+00:04:24,400 --> 00:04:28,620
+We checked the blink counter against video, but only with one person.
+
+67
+00:04:28,960 --> 00:04:34,600
+While walking, that person blinked eighty-four times in five minutes, and the program
+
+68
+00:04:34,600 --> 00:04:38,780
+found eighty-one. While sitting, it counted a few too many.
+
+69
+00:04:39,600 --> 00:04:42,120
+There's something else the study doesn't do.
+
+70
+00:04:42,320 --> 00:04:45,280
+It finds a pattern across a group of people.
+
+71
+00:04:45,620 --> 00:04:49,800
+It doesn't show that the glasses can look at you, at three in the afternoon,
+
+72
+00:04:49,800 --> 00:04:52,220
+and say that you're too tired to drive.
+
+73
+00:04:52,660 --> 00:04:56,160
+For that, you'd need a lot more data from each person.
+
+74
+00:04:56,740 --> 00:05:01,200
+Older people weren't part of it either, and the body clock changes with age.
+
+75
+00:05:01,900 --> 00:05:05,540
+The paper has plenty of ideas for what could come of this.
+
+76
+00:05:05,780 --> 00:05:09,040
+A car could take over when the driver gets too tired.
+
+77
+00:05:09,260 --> 00:05:14,140
+A calendar could put the important meeting where you're awake, and the hairdresser where
+
+78
+00:05:14,140 --> 00:05:17,820
+you're not. For now, I'd use a much simpler rule.
+
+79
+00:05:17,960 --> 00:05:21,580
+Don't rely only on how fit you feel late in the day.
+
+80
+00:05:21,800 --> 00:05:25,860
+Look at the clock as well, and think about how long you've been up.
+
+81
+00:05:26,320 --> 00:05:32,400
+In this study, reactions got slower with the hours, and people's own ratings didn't
+
+82
+00:05:32,400 --> 00:05:37,840
+clearly show it. The title of the paper is "Continuous Alertness Assessments".
+
+83
+00:05:38,400 --> 00:05:44,000
+Benjamin Tag led the work at Keio University, with colleagues in Kyoto and Melbourne.
+
+84
+00:05:44,620 --> 00:05:50,800
+It was published in twenty nineteen at CHI, the big conference on how people and computers
+
+85
+00:05:50,800 --> 00:05:53,000
+get along. It's linked in the notes.
+
+86
+00:05:53,380 --> 00:05:56,340
+Thanks for listening, and get some sleep tonight.
+
